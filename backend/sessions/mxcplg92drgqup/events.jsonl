@@ -1,0 +1,160 @@
+{"client_ts": 1796614012587, "kind": "connect", "server_ts": 1796614012591}
+{"client_ts": 1796614073066, "kind": "connect", "server_ts": 1796614073067}
+{"client_ts": 1796614210650, "kind": "connect", "server_ts": 1796614210650}
+{"client_ts": 1796614253791, "kind": "connect", "server_ts": 1796614253792}
+{"client_ts": 1796614273123, "kind": "connect", "server_ts": 1796614273124}
+{"client_ts": 1796614279941, "kind": "connect", "server_ts": 1796614279943}
+{"n": 1, "client_id": 0, "client_ts": 1796614294714, "w": 640, "h": 480, "bytes": 30915, "file": "frames/000001.jpg", "kind": "frame", "server_ts": 1796614294750}
+{"n": 2, "client_id": 1, "client_ts": 1796614295213, "w": 640, "h": 480, "bytes": 30822, "file": "frames/000002.jpg", "kind": "frame", "server_ts": 1796614295235}
+{"n": 3, "client_id": 2, "client_ts": 1796614295712, "w": 640, "h": 480, "bytes": 28324, "file": "frames/000003.jpg", "kind": "frame", "server_ts": 1796614295730}
+{"n": 4, "client_id": 3, "client_ts": 1796614296206, "w": 640, "h": 480, "bytes": 33341, "file": "frames/000004.jpg", "kind": "frame", "server_ts": 1796614296227}
+{"n": 5, "client_id": 4, "client_ts": 1796614296707, "w": 640, "h": 480, "bytes": 31814, "file": "frames/000005.jpg", "kind": "frame", "server_ts": 1796614296728}
+{"n": 6, "client_id": 5, "client_ts": 1796614297213, "w": 640, "h": 480, "bytes": 30960, "file": "frames/000006.jpg", "kind": "frame", "server_ts": 1796614297232}
+{"n": 7, "client_id": 6, "client_ts": 1796614297707, "w": 640, "h": 480, "bytes": 31031, "file": "frames/000007.jpg", "kind": "frame", "server_ts": 1796614297720}
+{"client_ts": 1796614297859, "mime": "audio/webm;codecs=opus", "file": "audio_1.webm", "kind": "audio_start", "server_ts": 1796614297860}
+{"n": 8, "client_id": 7, "client_ts": 1796614298212, "w": 640, "h": 480, "bytes": 32172, "file": "frames/000008.jpg", "kind": "frame", "server_ts": 1796614298225}
+{"seq": 0, "client_ts": 1796614298433, "bytes": 1, "kind": "audio_chunk", "server_ts": 1796614298434}
+{"n": 9, "client_id": 8, "client_ts": 1796614298714, "w": 640, "h": 480, "bytes": 24352, "file": "frames/000009.jpg", "kind": "frame", "server_ts": 1796614298738}
+{"seq": 1, "client_ts": 1796614298735, "bytes": 4991, "kind": "audio_chunk", "server_ts": 1796614298740}
+{"seq": 2, "client_ts": 1796614299034, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614299036}
+{"n": 10, "client_id": 9, "client_ts": 1796614299213, "w": 640, "h": 480, "bytes": 27404, "file": "frames/000010.jpg", "kind": "frame", "server_ts": 1796614299233}
+{"seq": 3, "client_ts": 1796614299333, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614299335}
+{"seq": 4, "client_ts": 1796614299633, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614299635}
+{"n": 11, "client_id": 10, "client_ts": 1796614299713, "w": 640, "h": 480, "bytes": 27759, "file": "frames/000011.jpg", "kind": "frame", "server_ts": 1796614299735}
+{"seq": 5, "client_ts": 1796614299934, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614299936}
+{"n": 12, "client_id": 11, "client_ts": 1796614300213, "w": 640, "h": 480, "bytes": 27906, "file": "frames/000012.jpg", "kind": "frame", "server_ts": 1796614300244}
+{"seq": 6, "client_ts": 1796614300233, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614300246}
+{"seq": 7, "client_ts": 1796614300532, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614300533}
+{"n": 13, "client_id": 12, "client_ts": 1796614300713, "w": 640, "h": 480, "bytes": 22334, "file": "frames/000013.jpg", "kind": "frame", "server_ts": 1796614300744}
+{"seq": 8, "client_ts": 1796614300833, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614300835}
+{"seq": 9, "client_ts": 1796614301133, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614301136}
+{"n": 14, "client_id": 13, "client_ts": 1796614301213, "w": 640, "h": 480, "bytes": 21068, "file": "frames/000014.jpg", "kind": "frame", "server_ts": 1796614301231}
+{"seq": 10, "client_ts": 1796614301433, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614301436}
+{"n": 15, "client_id": 14, "client_ts": 1796614301711, "w": 640, "h": 480, "bytes": 21133, "file": "frames/000015.jpg", "kind": "frame", "server_ts": 1796614301729}
+{"seq": 11, "client_ts": 1796614301733, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614301735}
+{"seq": 12, "client_ts": 1796614302032, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614302034}
+{"n": 16, "client_id": 15, "client_ts": 1796614302213, "w": 640, "h": 480, "bytes": 16596, "file": "frames/000016.jpg", "kind": "frame", "server_ts": 1796614302234}
+{"seq": 13, "client_ts": 1796614302333, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614302335}
+{"seq": 14, "client_ts": 1796614302632, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614302635}
+{"n": 17, "client_id": 16, "client_ts": 1796614302710, "w": 640, "h": 480, "bytes": 20948, "file": "frames/000017.jpg", "kind": "frame", "server_ts": 1796614302725}
+{"seq": 15, "client_ts": 1796614302933, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614302935}
+{"n": 18, "client_id": 17, "client_ts": 1796614303212, "w": 640, "h": 480, "bytes": 19558, "file": "frames/000018.jpg", "kind": "frame", "server_ts": 1796614303242}
+{"seq": 16, "client_ts": 1796614303234, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614303244}
+{"seq": 17, "client_ts": 1796614303532, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614303533}
+{"n": 19, "client_id": 18, "client_ts": 1796614303710, "w": 640, "h": 480, "bytes": 18700, "file": "frames/000019.jpg", "kind": "frame", "server_ts": 1796614303736}
+{"seq": 18, "client_ts": 1796614303832, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614303834}
+{"seq": 19, "client_ts": 1796614304133, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614304135}
+{"n": 20, "client_id": 19, "client_ts": 1796614304210, "w": 640, "h": 480, "bytes": 21546, "file": "frames/000020.jpg", "kind": "frame", "server_ts": 1796614304238}
+{"seq": 20, "client_ts": 1796614304433, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614304435}
+{"n": 21, "client_id": 20, "client_ts": 1796614304711, "w": 640, "h": 480, "bytes": 26516, "file": "frames/000021.jpg", "kind": "frame", "server_ts": 1796614304722}
+{"seq": 21, "client_ts": 1796614304731, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614304733}
+{"seq": 22, "client_ts": 1796614305033, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614305035}
+{"n": 22, "client_id": 21, "client_ts": 1796614305211, "w": 640, "h": 480, "bytes": 29910, "file": "frames/000022.jpg", "kind": "frame", "server_ts": 1796614305236}
+{"seq": 23, "client_ts": 1796614305333, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614305334}
+{"seq": 24, "client_ts": 1796614305633, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614305635}
+{"n": 23, "client_id": 22, "client_ts": 1796614305710, "w": 640, "h": 480, "bytes": 27579, "file": "frames/000023.jpg", "kind": "frame", "server_ts": 1796614305725}
+{"seq": 25, "client_ts": 1796614305933, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614305935}
+{"n": 24, "client_id": 23, "client_ts": 1796614306212, "w": 640, "h": 480, "bytes": 29133, "file": "frames/000024.jpg", "kind": "frame", "server_ts": 1796614306234}
+{"seq": 26, "client_ts": 1796614306232, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614306236}
+{"seq": 27, "client_ts": 1796614306533, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614306536}
+{"n": 25, "client_id": 24, "client_ts": 1796614306711, "w": 640, "h": 480, "bytes": 30977, "file": "frames/000025.jpg", "kind": "frame", "server_ts": 1796614306724}
+{"seq": 28, "client_ts": 1796614306833, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614306835}
+{"seq": 29, "client_ts": 1796614307132, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614307133}
+{"n": 26, "client_id": 25, "client_ts": 1796614307212, "w": 640, "h": 480, "bytes": 30667, "file": "frames/000026.jpg", "kind": "frame", "server_ts": 1796614307260}
+{"seq": 30, "client_ts": 1796614307433, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614307435}
+{"n": 27, "client_id": 26, "client_ts": 1796614307709, "w": 640, "h": 480, "bytes": 27759, "file": "frames/000027.jpg", "kind": "frame", "server_ts": 1796614307746}
+{"seq": 31, "client_ts": 1796614307734, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614307747}
+{"seq": 32, "client_ts": 1796614308033, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614308035}
+{"n": 28, "client_id": 27, "client_ts": 1796614308206, "w": 640, "h": 480, "bytes": 30618, "file": "frames/000028.jpg", "kind": "frame", "server_ts": 1796614308225}
+{"seq": 33, "client_ts": 1796614308333, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614308335}
+{"seq": 34, "client_ts": 1796614308632, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614308634}
+{"n": 29, "client_id": 28, "client_ts": 1796614308711, "w": 640, "h": 480, "bytes": 29614, "file": "frames/000029.jpg", "kind": "frame", "server_ts": 1796614308723}
+{"seq": 35, "client_ts": 1796614308934, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614308936}
+{"n": 30, "client_id": 29, "client_ts": 1796614309212, "w": 640, "h": 480, "bytes": 31461, "file": "frames/000030.jpg", "kind": "frame", "server_ts": 1796614309232}
+{"seq": 36, "client_ts": 1796614309233, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614309235}
+{"seq": 37, "client_ts": 1796614309533, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614309534}
+{"n": 31, "client_id": 30, "client_ts": 1796614309708, "w": 640, "h": 480, "bytes": 31511, "file": "frames/000031.jpg", "kind": "frame", "server_ts": 1796614309727}
+{"seq": 38, "client_ts": 1796614309835, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614309837}
+{"seq": 39, "client_ts": 1796614310133, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614310134}
+{"n": 32, "client_id": 31, "client_ts": 1796614310208, "w": 640, "h": 480, "bytes": 31764, "file": "frames/000032.jpg", "kind": "frame", "server_ts": 1796614310227}
+{"seq": 40, "client_ts": 1796614310433, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614310435}
+{"n": 33, "client_id": 32, "client_ts": 1796614310712, "w": 640, "h": 480, "bytes": 30430, "file": "frames/000033.jpg", "kind": "frame", "server_ts": 1796614310728}
+{"seq": 41, "client_ts": 1796614310734, "bytes": 4845, "kind": "audio_chunk", "server_ts": 1796614310746}
+{"chunks": 42, "file": "audio_1.webm", "kind": "audio_stop", "server_ts": 1796614310747}
+{"n": 34, "client_id": 33, "client_ts": 1796614311213, "w": 640, "h": 480, "bytes": 31141, "file": "frames/000034.jpg", "kind": "frame", "server_ts": 1796614311233}
+{"n": 35, "client_id": 34, "client_ts": 1796614311712, "w": 640, "h": 480, "bytes": 30056, "file": "frames/000035.jpg", "kind": "frame", "server_ts": 1796614311739}
+{"client_ts": 1796614317648, "label": "clap", "kind": "marker", "server_ts": 1796614317649}
+{"n": 36, "client_id": 0, "client_ts": 1796614348013, "w": 640, "h": 480, "bytes": 30966, "file": "frames/000036.jpg", "kind": "frame", "server_ts": 1796614348028}
+{"client_ts": 1796614348359, "mime": "audio/webm;codecs=opus", "file": "audio_2.webm", "kind": "audio_start", "server_ts": 1796614348367}
+{"n": 37, "client_id": 1, "client_ts": 1796614348514, "w": 640, "h": 480, "bytes": 31722, "file": "frames/000037.jpg", "kind": "frame", "server_ts": 1796614348536}
+{"seq": 0, "client_ts": 1796614348645, "bytes": 1780, "kind": "audio_chunk", "server_ts": 1796614348648}
+{"seq": 1, "client_ts": 1796614348947, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614348950}
+{"n": 38, "client_id": 2, "client_ts": 1796614349013, "w": 640, "h": 480, "bytes": 27706, "file": "frames/000038.jpg", "kind": "frame", "server_ts": 1796614349032}
+{"seq": 2, "client_ts": 1796614349246, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614349248}
+{"n": 39, "client_id": 3, "client_ts": 1796614349515, "w": 640, "h": 480, "bytes": 24767, "file": "frames/000039.jpg", "kind": "frame", "server_ts": 1796614349540}
+{"seq": 3, "client_ts": 1796614349545, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614349547}
+{"seq": 4, "client_ts": 1796614349846, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614349848}
+{"n": 40, "client_id": 4, "client_ts": 1796614350014, "w": 640, "h": 480, "bytes": 30987, "file": "frames/000040.jpg", "kind": "frame", "server_ts": 1796614350036}
+{"seq": 5, "client_ts": 1796614350147, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614350149}
+{"seq": 6, "client_ts": 1796614350446, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614350448}
+{"n": 41, "client_id": 5, "client_ts": 1796614350511, "w": 640, "h": 480, "bytes": 30058, "file": "frames/000041.jpg", "kind": "frame", "server_ts": 1796614350528}
+{"seq": 7, "client_ts": 1796614350746, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614350749}
+{"n": 42, "client_id": 6, "client_ts": 1796614351012, "w": 640, "h": 480, "bytes": 31274, "file": "frames/000042.jpg", "kind": "frame", "server_ts": 1796614351032}
+{"seq": 8, "client_ts": 1796614351044, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614351046}
+{"seq": 9, "client_ts": 1796614351346, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614351348}
+{"n": 43, "client_id": 7, "client_ts": 1796614351509, "w": 640, "h": 480, "bytes": 31500, "file": "frames/000043.jpg", "kind": "frame", "server_ts": 1796614351540}
+{"seq": 10, "client_ts": 1796614351646, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614351648}
+{"seq": 11, "client_ts": 1796614351945, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614351946}
+{"n": 44, "client_id": 8, "client_ts": 1796614352009, "w": 640, "h": 480, "bytes": 32368, "file": "frames/000044.jpg", "kind": "frame", "server_ts": 1796614352032}
+{"seq": 12, "client_ts": 1796614352248, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614352251}
+{"n": 45, "client_id": 9, "client_ts": 1796614352509, "w": 640, "h": 480, "bytes": 30794, "file": "frames/000045.jpg", "kind": "frame", "server_ts": 1796614352527}
+{"seq": 13, "client_ts": 1796614352547, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614352549}
+{"seq": 14, "client_ts": 1796614352846, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614352848}
+{"n": 46, "client_id": 10, "client_ts": 1796614353012, "w": 640, "h": 480, "bytes": 26897, "file": "frames/000046.jpg", "kind": "frame", "server_ts": 1796614353028}
+{"seq": 15, "client_ts": 1796614353144, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614353145}
+{"seq": 16, "client_ts": 1796614353446, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614353448}
+{"n": 47, "client_id": 11, "client_ts": 1796614353510, "w": 640, "h": 480, "bytes": 25216, "file": "frames/000047.jpg", "kind": "frame", "server_ts": 1796614353528}
+{"seq": 17, "client_ts": 1796614353747, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614353748}
+{"n": 48, "client_id": 12, "client_ts": 1796614354011, "w": 640, "h": 480, "bytes": 26635, "file": "frames/000048.jpg", "kind": "frame", "server_ts": 1796614354032}
+{"seq": 18, "client_ts": 1796614354045, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614354048}
+{"seq": 19, "client_ts": 1796614354346, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614354348}
+{"n": 49, "client_id": 13, "client_ts": 1796614354512, "w": 640, "h": 480, "bytes": 27257, "file": "frames/000049.jpg", "kind": "frame", "server_ts": 1796614354532}
+{"seq": 20, "client_ts": 1796614354645, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614354647}
+{"seq": 21, "client_ts": 1796614354950, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614354953}
+{"n": 50, "client_id": 14, "client_ts": 1796614355010, "w": 640, "h": 480, "bytes": 27355, "file": "frames/000050.jpg", "kind": "frame", "server_ts": 1796614355040}
+{"seq": 22, "client_ts": 1796614355245, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614355247}
+{"n": 51, "client_id": 15, "client_ts": 1796614355509, "w": 640, "h": 480, "bytes": 29917, "file": "frames/000051.jpg", "kind": "frame", "server_ts": 1796614355525}
+{"seq": 23, "client_ts": 1796614355545, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614355547}
+{"seq": 24, "client_ts": 1796614355847, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614355849}
+{"n": 52, "client_id": 16, "client_ts": 1796614356013, "w": 640, "h": 480, "bytes": 28954, "file": "frames/000052.jpg", "kind": "frame", "server_ts": 1796614356034}
+{"seq": 25, "client_ts": 1796614356145, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614356147}
+{"seq": 26, "client_ts": 1796614356445, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614356447}
+{"n": 53, "client_id": 17, "client_ts": 1796614356510, "w": 640, "h": 480, "bytes": 29591, "file": "frames/000053.jpg", "kind": "frame", "server_ts": 1796614356529}
+{"client_ts": 1796614356662, "label": "clap", "kind": "marker", "server_ts": 1796614356663}
+{"seq": 27, "client_ts": 1796614356746, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614356748}
+{"n": 54, "client_id": 18, "client_ts": 1796614357019, "w": 640, "h": 480, "bytes": 30125, "file": "frames/000054.jpg", "kind": "frame", "server_ts": 1796614357040}
+{"seq": 28, "client_ts": 1796614357045, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614357047}
+{"seq": 29, "client_ts": 1796614357346, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614357347}
+{"n": 55, "client_id": 19, "client_ts": 1796614357512, "w": 640, "h": 480, "bytes": 30179, "file": "frames/000055.jpg", "kind": "frame", "server_ts": 1796614357534}
+{"seq": 30, "client_ts": 1796614357646, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614357647}
+{"seq": 31, "client_ts": 1796614357945, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614357946}
+{"n": 56, "client_id": 20, "client_ts": 1796614358012, "w": 640, "h": 480, "bytes": 22831, "file": "frames/000056.jpg", "kind": "frame", "server_ts": 1796614358030}
+{"client_ts": 1796614358054, "label": "clap", "kind": "marker", "server_ts": 1796614358055}
+{"seq": 32, "client_ts": 1796614358246, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614358248}
+{"n": 57, "client_id": 21, "client_ts": 1796614358522, "w": 640, "h": 480, "bytes": 27744, "file": "frames/000057.jpg", "kind": "frame", "server_ts": 1796614358540}
+{"seq": 33, "client_ts": 1796614358546, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614358548}
+{"seq": 34, "client_ts": 1796614358846, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614358848}
+{"n": 58, "client_id": 22, "client_ts": 1796614359015, "w": 640, "h": 480, "bytes": 27193, "file": "frames/000058.jpg", "kind": "frame", "server_ts": 1796614359037}
+{"seq": 35, "client_ts": 1796614359146, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614359147}
+{"seq": 36, "client_ts": 1796614359447, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614359448}
+{"n": 59, "client_id": 23, "client_ts": 1796614359509, "w": 640, "h": 480, "bytes": 27378, "file": "frames/000059.jpg", "kind": "frame", "server_ts": 1796614359539}
+{"seq": 37, "client_ts": 1796614359747, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614359749}
+{"n": 60, "client_id": 24, "client_ts": 1796614360012, "w": 640, "h": 480, "bytes": 25516, "file": "frames/000060.jpg", "kind": "frame", "server_ts": 1796614360034}
+{"seq": 38, "client_ts": 1796614360045, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614360046}
+{"seq": 39, "client_ts": 1796614360345, "bytes": 4846, "kind": "audio_chunk", "server_ts": 1796614360346}
+{"n": 61, "client_id": 25, "client_ts": 1796614360512, "w": 640, "h": 480, "bytes": 28841, "file": "frames/000061.jpg", "kind": "frame", "server_ts": 1796614360526}
+{"seq": 40, "client_ts": 1796614360532, "bytes": 3879, "kind": "audio_chunk", "server_ts": 1796614360541}
+{"chunks": 41, "file": "audio_2.webm", "kind": "audio_stop", "server_ts": 1796614360543}
+{"n": 62, "client_id": 26, "client_ts": 1796614361009, "w": 640, "h": 480, "bytes": 30517, "file": "frames/000062.jpg", "kind": "frame", "server_ts": 1796614361027}
+{"n": 63, "client_id": 27, "client_ts": 1796614361509, "w": 640, "h": 480, "bytes": 28876, "file": "frames/000063.jpg", "kind": "frame", "server_ts": 1796614361527}
+{"client_ts": 1796623991405, "kind": "connect", "server_ts": 1796623991408}
