@@ -100,7 +100,7 @@ Identification, pricing and measurement are separate scripts with their own JSON
 | pycolmap (COLMAP) | camera poses for the room |
 | Depth Anything V2 Metric Indoor (Hugging Face) | metric depth for the room |
 | OpenCV | blur, motion, overlap, glare and occlusion checks |
-| Claude (Anthropic), as an AI coding assistant | design and code, reviewed and run by me |
+| Claude & ChatGPT, as AI coding assistants | design and code, reviewed and run by me |
 
 No model is trained or fine-tuned. Nothing is hardcoded about the test room: no catalogue,
 price list or dimensions.
