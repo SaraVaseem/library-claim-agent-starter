@@ -1,117 +1,180 @@
 import { useEffect, useRef, useState } from "react";
 import { startFrameLoop } from "./frameLoop";
+import { startAgentMic, createPlayer } from "./agentAudio";
+import FilmingGuide from "./FilmingGuide";
+import PhoneSetup, { looksLikePhone } from "./phoneSetup";
+import InventoryPanel from "./InventoryPanel";
+import PacketPanel from "./PacketPanel";
+import "./styles.css";
 
 const API_BASE = "http://127.0.0.1:8000";
 const WS_URL = "ws://127.0.0.1:8000/ws";
 
+// What the person sees when the camera check raises an issue (the agent says it too).
+const NOTE_TEXT = {
+  gap: "You skipped a bit. Go back a little.",
+  slow_down: "Slow down a little.",
+  hold_steady: "Hold steady. Rest the phone on your other hand.",
+  too_dark: "It's too dark. Turn on a light.",
+  glare: "Glare. Tilt the phone slightly or step to one side.",
+  occluded: "Something is covering part of the lens.",
+  step_closer: "Come closer: about a hand-span from the spines.",
+};
+
 export default function App() {
   const videoRef = useRef(null);
   const cameraStreamRef = useRef(null);
-  const micStreamRef = useRef(null);
-  const recorderRef = useRef(null);
-  const chunksRef = useRef([]);
   const socketRef = useRef(null);
+  const micRef = useRef(null);
+  const playerRef = useRef(null);
+  const transcriptEnd = useRef(null);
+  const sessionIdRef = useRef(Date.now().toString(36) + Math.random().toString(36).slice(2, 8));
+
+  const [connected, setConnected] = useState(false);
   const [cameraOn, setCameraOn] = useState(false);
-  const [micOn, setMicOn] = useState(false);
-  const [recordingUrl, setRecordingUrl] = useState("");
   const [cameraError, setCameraError] = useState("");
-  const [micError, setMicError] = useState("");
-  const [backendStatus, setBackendStatus] = useState("Checking...");
-  const [wsStatus, setWsStatus] = useState("Connecting...");
-  const [message, setMessage] = useState("hello backend");
-  const [reply, setReply] = useState("");
-  const [wsError, setWsError] = useState("");
-  const [lastAck, setLastAck] = useState(null);
-const [audioSummary, setAudioSummary] = useState(null);
-const sessionIdRef = useRef(Date.now().toString(36) + Math.random().toString(36).slice(2, 8));
-const [sessionId, setSessionId] = useState("");
-const seqRef = useRef(0);
+  const [cameraLabel, setCameraLabel] = useState("");
+  const [agentStatus, setAgentStatus] = useState("Off");
+  const [agentError, setAgentError] = useState("");
+  const [transcript, setTranscript] = useState([]);
+  const [locale, setLocale] = useState(null);
+  const [sweep, setSweep] = useState(null);
+  const [inventory, setInventory] = useState(null);
+  const [captureNote, setCaptureNote] = useState(null);
+  const [packet, setPacket] = useState(null);
+  const [, setTick] = useState(0);
 
-useEffect(() => {
-  let socket;
-  let retry = 0;
-  let timer;
-  let closedByUs = false;
+  // sweep timer
+  useEffect(() => {
+    if (sweep?.state !== "sweeping") return;
+    const t = setInterval(() => setTick((x) => x + 1), 1000);
+    return () => clearInterval(t);
+  }, [sweep?.state]);
 
-  function connect() {
-    setWsStatus(retry === 0 ? "Connecting..." : "Reconnecting...");
-    socket = new WebSocket(WS_URL);
-    socketRef.current = socket;
-
-socket.onopen = () => {
-  retry = 0;
-  socket.send(JSON.stringify({
-    type: "hello", session_id: sessionIdRef.current, client_ts: Date.now(),
-  }));
-  setWsError("");
-  setWsStatus("Connected");
-  checkBackend();
-};
-    socket.onmessage = (event) => {
-      try {
-        const d = JSON.parse(event.data);
-        if (d.type === "frame_ack" || d.type === "frame_error") return;
-        if (d.type === "audio_summary") {
-          setAudioSummary(d);
-          return;
-        } if (d.type === "session_ready") {
-  setSessionId(d.session_id);
-  return;
-}
-      } catch {}
-      setReply(event.data);
-    };
-    socket.onerror = () => setWsError("WebSocket error. Is the backend running?");
-    socket.onclose = () => {
-      setWsStatus("Disconnected");
-      if (closedByUs) return;
-      const delay = Math.min(1000 * 2 ** retry, 10000); // 1s, 2s, 4s, 8s, 10s...
-      retry += 1;
-      timer = setTimeout(connect, delay);
-    };
-  }
-
-  connect();
-
-  return () => {
-    closedByUs = true;
-    clearTimeout(timer);
-    socket?.close();
-    stopCamera();
-    stopMicrophone();
-  };
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-}, []);
+  // camera notes disappear after a few seconds
+  useEffect(() => {
+    if (!captureNote) return;
+    const t = setTimeout(() => setCaptureNote(null), 4000);
+    return () => clearTimeout(t);
+  }, [captureNote]);
 
   useEffect(() => {
-  if (!cameraOn || wsStatus !== "Connected") return;
-  const stop = startFrameLoop(videoRef.current, socketRef.current, setLastAck);
-  return stop;
-}, [cameraOn, wsStatus]);
+    transcriptEnd.current?.scrollIntoView({ block: "nearest" });
+  }, [transcript]);
 
-  async function checkBackend() {
-    try {
-      const response = await fetch(`${API_BASE}/health`);
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const data = await response.json();
-      setBackendStatus(data.status === "ok" ? "Connected" : "Unexpected response");
-    } catch {
-      setBackendStatus("Unavailable");
+  // one WebSocket for frames, agent audio and state, reconnecting with backoff
+  useEffect(() => {
+    let socket;
+    let retry = 0;
+    let timer;
+    let closedByUs = false;
+
+    function connect() {
+      socket = new WebSocket(WS_URL);
+      socket.binaryType = "arraybuffer";
+      socketRef.current = socket;
+
+      socket.onopen = () => {
+        retry = 0;
+        socket.send(JSON.stringify({
+          type: "hello", session_id: sessionIdRef.current, client_ts: Date.now(),
+          device: navigator.userAgent,
+        }));
+        setConnected(true);
+      };
+
+      socket.onmessage = (event) => {
+        if (typeof event.data !== "string") {
+          playerRef.current?.push(event.data); // agent audio
+          return;
+        }
+        let d;
+        try {
+          d = JSON.parse(event.data);
+        } catch {
+          return;
+        }
+        switch (d.type) {
+          case "capture_quality":
+            if (d.voice) setCaptureNote(d);
+            break;
+          case "agent_ready":
+            micRef.current?.setSending(true);
+            setAgentStatus("Listening");
+            break;
+          case "agent_error":
+            setAgentError(d.detail || "Agent error");
+            stopAgent();
+            break;
+          case "agent_interrupted":
+            playerRef.current?.flush();
+            break;
+          case "locale":
+            setLocale({ country: d.country, currency: d.currency });
+            break;
+          case "transcript":
+            setTranscript((prev) => {
+              const last = prev[prev.length - 1];
+              if (last && last.who === d.who) {
+                return [...prev.slice(0, -1), { who: last.who, text: last.text + d.text }];
+              }
+              return [...prev, { who: d.who, text: d.text }];
+            });
+            break;
+          case "sweep_state":
+            setSweep((prev) => (d.state === "sweeping"
+              ? { state: "sweeping", startedAt: Date.now() }
+              : { ...prev, state: d.state, duration: d.duration_s }));
+            break;
+          case "inventory":
+            setInventory(d);
+            break;
+          case "pipeline":
+          case "packet_ready":
+            setPacket(d);
+            break;
+          default:
+            break; // frame acks, session_ready and the rest need nothing here
+        }
+      };
+
+      socket.onclose = () => {
+        stopAgent();
+        setConnected(false);
+        if (closedByUs) return;
+        const delay = Math.min(1000 * 2 ** retry, 10000);
+        retry += 1;
+        timer = setTimeout(connect, delay);
+      };
     }
-  }
+
+    connect();
+    return () => {
+      closedByUs = true;
+      clearTimeout(timer);
+      socket?.close();
+      stopCamera();
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // frames go to the backend while the camera is on and the socket is open
+  useEffect(() => {
+    if (!cameraOn || !connected) return;
+    return startFrameLoop(videoRef.current, socketRef.current, () => {});
+  }, [cameraOn, connected]);
 
   async function startCamera() {
     setCameraError("");
     try {
       const stream = await navigator.mediaDevices.getUserMedia({
-        video: true,
+        video: { width: { ideal: 1280 }, height: { ideal: 720 }, facingMode: { ideal: "environment" } },
         audio: false,
       });
       cameraStreamRef.current = stream;
-      if (videoRef.current) {
-        videoRef.current.srcObject = stream;
-        await videoRef.current.play();
-      }
+      setCameraLabel(stream.getVideoTracks()[0]?.label || "");
+      videoRef.current.srcObject = stream;
+      await videoRef.current.play();
       setCameraOn(true);
     } catch (error) {
       setCameraError(describeMediaError(error));
@@ -126,193 +189,117 @@ socket.onopen = () => {
     setCameraOn(false);
   }
 
-  async function startMicrophone() {
-    setMicError("");
+  async function startAgent() {
+    setAgentError("");
+    setTranscript([]);
+    setLocale(null);
+    setSweep(null);
+    setPacket(null);
     try {
-      const stream = await navigator.mediaDevices.getUserMedia({
-        audio: true,
-        video: false,
-      });
-      micStreamRef.current = stream;
-      chunksRef.current = [];
-
-      const options = {};
-      if (MediaRecorder.isTypeSupported("audio/webm;codecs=opus")) {
-        options.mimeType = "audio/webm;codecs=opus";
-      }
-      const recorder = new MediaRecorder(stream, options);
-      recorderRef.current = recorder;
-
-const sock = () => socketRef.current;
-const open = () => sock()?.readyState === WebSocket.OPEN;
-
-recorder.ondataavailable = (event) => {
-  if (event.data.size === 0) return;
-  chunksRef.current.push(event.data); // local copy for playback
-  if (open()) {
-    sock().send(JSON.stringify({
-      type: "audio_chunk", seq: seqRef.current++, ts: Date.now(),
-    }));
-    sock().send(event.data);
-  }
-};
-
-recorder.onstop = () => {
-  const type = recorder.mimeType || "audio/webm";
-  const blob = new Blob(chunksRef.current, { type });
-  if (recordingUrl) URL.revokeObjectURL(recordingUrl);
-  setRecordingUrl(URL.createObjectURL(blob));
-  micStreamRef.current?.getTracks().forEach((track) => track.stop());
-  micStreamRef.current = null;
-  if (open()) {
-    sock().send(JSON.stringify({ type: "audio_stop", chunks: seqRef.current }));
-  }
-};
-
-seqRef.current = 0;
-setAudioSummary(null);
-if (open()) {
-sock().send(JSON.stringify({ type: "audio_start", mime: recorder.mimeType, ts: Date.now() }));
-}
-recorder.start(250);
-setMicOn(true);
-      setMicOn(true);
+      playerRef.current = createPlayer(); // created inside the click, so audio is allowed
+      micRef.current = await startAgentMic(() => socketRef.current);
+      socketRef.current.send(JSON.stringify({ type: "agent_start", ts: Date.now() }));
+      setAgentStatus("Connecting...");
     } catch (error) {
-      setMicError(describeMediaError(error));
-      setMicOn(false);
+      setAgentError(describeMediaError(error));
+      stopAgent();
     }
   }
 
-  function stopMicrophone() {
-    if (recorderRef.current?.state === "recording") {
-      recorderRef.current.stop();
-    } else {
-      micStreamRef.current?.getTracks().forEach((track) => track.stop());
-      micStreamRef.current = null;
+  function stopAgent() {
+    if (socketRef.current?.readyState === WebSocket.OPEN) {
+      socketRef.current.send(JSON.stringify({ type: "agent_stop" }));
     }
-    setMicOn(false);
+    micRef.current?.stop();
+    micRef.current = null;
+    playerRef.current?.close();
+    playerRef.current = null;
+    setAgentStatus("Off");
+    setSweep((s) => (s?.state === "sweeping" ? { ...s, state: "interrupted" } : s));
   }
 
-  function sendTestMessage(event) {
-    event.preventDefault();
-    if (socketRef.current?.readyState === WebSocket.OPEN && message.trim()) {
-      setWsError("");
-      socketRef.current.send(message.trim());
-    } else {
-      setWsError("WebSocket is not connected.");
-    }
-  }
-
-  function sendMarker() {
-  if (socketRef.current?.readyState === WebSocket.OPEN) {
-    socketRef.current.send(JSON.stringify({ type: "marker", label: "clap", ts: Date.now() }));
-  }
-}
+  const sweeping = sweep?.state === "sweeping";
+  const elapsed = sweeping ? Math.floor((Date.now() - sweep.startedAt) / 1000) : 0;
+  const sweepText = !sweep ? "not started"
+    : sweeping ? `recording ${fmt(elapsed)}`
+    : sweep.state === "complete" ? `complete (${fmt(Math.round(sweep.duration || 0))})`
+    : "interrupted";
 
   return (
-    <main className="page">
-      <header className="header">
-        <div>
-          <p className="eyebrow">MILESTONE 01 · MEDIA FOUNDATION</p>
-          <h1>Library Claim Agent</h1>
-          <p className="subtitle">Local camera, microphone and backend connectivity test.</p>
-        </div>
-        <div className="status-stack">
-          <Status label="API" value={backendStatus} />
-          <Status label="WebSocket" value={wsStatus} />
-        </div>
-      </header>
+    <main className="lc-page">
+      <div className="lc-wrap">
+        <header className="lc-top">
+          <h1>Library contents claim</h1>
+          <span className={connected ? "lc-conn on" : "lc-conn"}><i />{connected ? "Connected" : "Connecting..."}</span>
+        </header>
 
-      <section className="panel">
-        <div className="section-heading">
-          <div>
-            <p className="eyebrow">01 / CAMERA</p>
-            <h2>Live camera preview</h2>
-          </div>
-          <Status label="Camera" value={cameraOn ? "Streaming locally" : "Off"} />
-        </div>
-        <div className="video-frame">
-          <video ref={videoRef} autoPlay muted playsInline />
-          {!cameraOn && <div className="video-placeholder">Camera preview will appear here</div>}
-        </div>
-        <div className="controls">
-          <button onClick={startCamera} disabled={cameraOn}>Start camera</button>
-          <button className="secondary" onClick={stopCamera} disabled={!cameraOn}>Stop camera</button>
-        </div>
-        {lastAck && (
-  <p className="helper">
-    Last ack: frame {lastAck.id} ({lastAck.w}×{lastAck.h})
-  </p>
-)}
-        {cameraError && <p className="error">{cameraError}</p>}
-        
-      </section>
-      <section className="panel">
-        <div className="section-heading">
-          <div>
-            <p className="eyebrow">02 / MICROPHONE</p>
-            <h2>Audio recording test</h2>
-          </div>
-          <Status label="Microphone" value={micOn ? "Recording" : "Off"} />
-        </div>
-        <p className="helper">Record a short sentence, stop, then play it back to verify capture.</p>
-        <div className="controls">
-          <button onClick={startMicrophone} disabled={micOn}>Start microphone</button>
-          <button className="secondary" onClick={stopMicrophone} disabled={!micOn}>Stop & save recording</button>
-        </div>
-        {recordingUrl && <audio className="audio-player" controls src={recordingUrl} />}
-        {micError && <p className="error">{micError}</p>}
-        {audioSummary && (
-  <p className="helper">
-    Backend got {audioSummary.chunks}/{audioSummary.client_chunks} chunks,{" "}
-    {audioSummary.bytes} bytes, {audioSummary.gaps.length} gaps. Saved to {audioSummary.file}
-  </p>
-)}
-      </section>
+        <div className="lc-grid">
+          <div className="lc-col">
+            <section className="lc-card lc-o1">
+              <div className="lc-video">
+                <video ref={videoRef} autoPlay muted playsInline />
+                {!cameraOn && <div className="lc-video-empty">Start the camera, then start the assistant. It will guide you through the sweep.</div>}
+                <div className="lc-badges">
+                  {sweeping ? <span className="lc-badge rec"><i />{fmt(elapsed)}</span> : <span />}
+                  {locale && <span className="lc-badge">{locale.country} · {locale.currency}</span>}
+                </div>
+                {captureNote && <div className="lc-note" role="status">{NOTE_TEXT[captureNote.issue] || captureNote.issue}</div>}
+              </div>
+              <div className="lc-controls">
+                {!cameraOn
+                  ? <button className="lc-btn" onClick={startCamera}>Start camera</button>
+                  : <button className="lc-btn secondary" onClick={stopCamera} disabled={sweeping}>Stop camera</button>}
+                {agentStatus === "Off"
+                  ? <button className="lc-btn" onClick={startAgent} disabled={!connected}>Start assistant</button>
+                  : <button className="lc-btn secondary" onClick={stopAgent}>Stop assistant</button>}
+              </div>
+              <div className="lc-facts">
+                <span>Assistant: <strong>{agentStatus}</strong></span>
+                <span>Sweep: <strong>{sweepText}</strong></span>
+                {cameraOn && cameraLabel && <span>Camera: <strong>{cameraLabel}</strong></span>}
+              </div>
+              {cameraOn && cameraLabel && !looksLikePhone(cameraLabel) && (
+                <p className="lc-error">
+                  This looks like the laptop's own camera ({cameraLabel}). Choose your phone's camera in
+                  Chrome (see "Connect your phone" below), then reload the page.
+                </p>
+              )}
+              {cameraError && <p className="lc-error">{cameraError}</p>}
+              {agentError && <p className="lc-error">{agentError}</p>}
+              {agentStatus === "Off" && <p className="lc-muted">Use headphones if you can, so the assistant does not hear itself.</p>}
+            </section>
 
-      <section className="panel">
-        <div className="section-heading">
-          <div>
-            <p className="eyebrow">03 / BACKEND CONNECTION</p>
-            <h2>WebSocket echo test</h2>
+            <div className="lc-o1b"><PhoneSetup open={!cameraOn} /></div>
+            <section className="lc-card lc-o3">
+              <h2>Conversation</h2>
+              {transcript.length === 0
+                ? <p className="lc-muted">The assistant's questions and your answers appear here.</p>
+                : (
+                  <div className="lc-transcript">
+                    {transcript.map((t, i) => (
+                      <p key={i} className={`lc-turn ${t.who === "you" ? "you" : ""}`}>
+                        <b>{t.who === "you" ? "You" : "Assistant"}</b>{t.text}
+                      </p>
+                    ))}
+                    <span ref={transcriptEnd} />
+                  </div>
+                )}
+            </section>
           </div>
-          <Status label="Connection" value={wsStatus} />
-        </div>
-        <form className="message-form" onSubmit={sendTestMessage}>
-          <input value={message} onChange={(event) => setMessage(event.target.value)} aria-label="Test message" />
-          <button type="submit" disabled={wsStatus !== "Connected"}>Send message</button>
-        </form>
-        {reply && <p className="reply"><strong>Backend reply:</strong> {reply}</p>}
-        {wsError && <p className="error">{wsError}</p>}
-      </section>
-      
-<section className="panel">
-  <div className="section-heading">
-    <div>
-      <p className="eyebrow">04 / SESSION</p>
-      <h2>Combined session</h2>
-    </div>
-    <Status label="Session" value={sessionId ? "Connected" : "None"} />
-  </div>
-  <p className="helper">Session ID: {sessionId || "-"}</p>
-  <div className="controls">
-    <button onClick={sendMarker} disabled={wsStatus !== "Connected"}>Mark moment</button>
-  </div>
-</section>
 
-      <footer>Media stays in your browser in this milestone. No audio or video is sent to Python yet.</footer>
+          <div className="lc-col">
+            <div className="lc-o1c"><PacketPanel packet={packet} apiBase={API_BASE} /></div>
+            <div className="lc-o2"><FilmingGuide startOpen={!sweeping && !packet} /></div>
+            <div className="lc-o4"><InventoryPanel inventory={inventory} sweeping={sweeping} /></div>
+          </div>
+        </div>
+      </div>
     </main>
   );
 }
 
-function Status({ label, value }) {
-  const good = ["Connected", "Streaming locally", "Recording"].includes(value);
-  return (
-    <div className="status">
-      <span>{label}</span>
-      <strong className={good ? "good" : ""}>{value}</strong>
-    </div>
-  );
+function fmt(s) {
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 }
 
 function describeMediaError(error) {

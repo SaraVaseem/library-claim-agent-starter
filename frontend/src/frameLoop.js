@@ -42,7 +42,7 @@ export function startFrameLoop(video, ws, onAck) {
       "image/jpeg",
       0.8
     );
-  }, 500); // ~2 fps
+  }, 200); // ~5 fps
 
   return () => {
     clearInterval(timer);
