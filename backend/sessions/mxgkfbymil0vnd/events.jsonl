@@ -1,0 +1,511 @@
+{"client_ts": 1796847196730, "kind": "connect", "server_ts": 1796847196748}
+{"you": "agent_20261209-121318_you.wav", "agent": "agent_20261209-121318_agent.wav", "kind": "agent_audio_files", "server_ts": 1796847198694}
+{"model": "gemini-4-live", "kind": "agent_connected", "server_ts": 1796847199577}
+{"who": "agent", "text": "Hello! I am ", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796847200309}
+{"who": "agent", "text": "here to help", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796847200410}
+{"who": "agent", "text": " you document the contents", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796847201307}
+{"who": "agent", "text": " of your library", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796847202272}
+{"who": "agent", "text": " for an insurance claim.", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796847203263}
+{"kind": "agent_interrupted", "server_ts": 1796847203319}
+{"input": {"text": 2564}, "output": {"audio": 112}, "kind": "live_usage", "server_ts": 1796847203324}
+{"who": "you", "text": "USA and US dollars.", "kind": "transcript", "server_ts": 1796847206263}
+{"who": "agent", "text": "To confirm, you are ", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796847206623}
+{"since_voice_ms": 1834, "kind": "agent_first_audio", "server_ts": 1796847206624}
+{"who": "agent", "text": "in the United", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796847206754}
+{"who": "agent", "text": " States and want", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796847207411}
+{"who": "agent", "text": " values in US", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796847208411}
+{"who": "agent", "text": " dollars?", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796847209455}
+{"input": {"text": 2585, "audio": 169}, "output": {"audio": 111}, "kind": "live_usage", "server_ts": 1796847210849}
+{"who": "you", "text": "Yeah.", "kind": "transcript", "server_ts": 1796847212482}
+{"name": "set_locale", "args": {"country": "United States", "currency": "USD"}, "kind": "tool_call", "server_ts": 1796847212486}
+{"country": "United States", "currency": "USD", "kind": "locale", "server_ts": 1796847212486}
+{"input": {"text": 2604, "audio": 298}, "output": {"total": 19}, "kind": "live_usage", "server_ts": 1796847212493}
+{"who": "agent", "text": "Great. Please ", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796847213124}
+{"since_voice_ms": 1814, "kind": "agent_first_audio", "server_ts": 1796847213124}
+{"who": "agent", "text": "brace", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796847213266}
+{"who": "agent", "text": " the phone to keep", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796847213900}
+{"who": "agent", "text": " steady, as shake", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796847214888}
+{"who": "agent", "text": " blurs titles", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796847215894}
+{"kind": "agent_interrupted", "server_ts": 1796847216573}
+{"input": {"text": 2622, "audio": 298}, "output": {"audio": 123}, "kind": "live_usage", "server_ts": 1796847216574}
+{"who": "you", "text": "All right, I'm ready.", "kind": "transcript", "server_ts": 1796847218281}
+{"name": "start_sweep", "args": {}, "kind": "tool_call", "server_ts": 1796847218281}
+{"input": {"text": 2644, "audio": 432}, "output": {"total": 6}, "kind": "live_usage", "server_ts": 1796847218285}
+{"n": 1, "client_id": 0, "client_ts": 1796847218658, "w": 1280, "h": 720, "bytes": 149063, "file": "frames/000001.jpg", "blur": 601.8, "blur_thr": 60.0, "sharp": true, "dark": false, "shift": null, "keyframe": true, "kind": "frame", "server_ts": 1796847218738}
+{"n": 1, "kind": "agent_frame", "server_ts": 1796847218772}
+{"who": "agent", "text": "I cannot see ", "near_frame_n": 1, "kind": "transcript", "server_ts": 1796847218810}
+{"since_voice_ms": 21, "kind": "agent_first_audio", "server_ts": 1796847218811}
+{"kind": "agent_interrupted", "server_ts": 1796847218943}
+{"input": {"text": 2667, "audio": 432}, "output": {"audio": 25}, "kind": "live_usage", "server_ts": 1796847218943}
+{"n": 2, "client_id": 1, "client_ts": 1796847218866, "w": 1280, "h": 720, "bytes": 140472, "file": "frames/000002.jpg", "blur": 425.0, "blur_thr": 60.0, "sharp": true, "dark": false, "shift": 0.014, "keyframe": false, "kind": "frame", "server_ts": 1796847218949}
+{"n": 3, "client_id": 2, "client_ts": 1796847219065, "w": 1280, "h": 720, "bytes": 155200, "file": "frames/000003.jpg", "blur": 658.6, "blur_thr": 60.0, "sharp": true, "dark": false, "shift": 0.004, "keyframe": false, "kind": "frame", "server_ts": 1796847219125}
+{"n": 4, "client_id": 3, "client_ts": 1796847219266, "w": 1280, "h": 720, "bytes": 160395, "file": "frames/000004.jpg", "blur": 727.4, "blur_thr": 60.0, "sharp": true, "dark": false, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796847219317}
+{"n": 5, "client_id": 4, "client_ts": 1796847219466, "w": 1280, "h": 720, "bytes": 159389, "file": "frames/000005.jpg", "blur": 638.4, "blur_thr": 60.0, "sharp": true, "dark": false, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796847219518}
+{"n": 6, "client_id": 5, "client_ts": 1796847219655, "w": 1280, "h": 720, "bytes": 153680, "file": "frames/000006.jpg", "blur": 596.6, "blur_thr": 255.4, "sharp": true, "dark": false, "shift": 0.014, "keyframe": false, "kind": "frame", "server_ts": 1796847219738}
+{"n": 6, "kind": "agent_frame", "server_ts": 1796847219767}
+{"n": 7, "client_id": 6, "client_ts": 1796847219855, "w": 1280, "h": 720, "bytes": 151816, "file": "frames/000007.jpg", "blur": 600.5, "blur_thr": 248.1, "sharp": true, "dark": false, "shift": 0.012, "keyframe": false, "kind": "frame", "server_ts": 1796847219908}
+{"n": 8, "client_id": 7, "client_ts": 1796847220057, "w": 1280, "h": 720, "bytes": 154924, "file": "frames/000008.jpg", "blur": 595.9, "blur_thr": 240.7, "sharp": true, "dark": false, "shift": 0.008, "keyframe": false, "kind": "frame", "server_ts": 1796847220102}
+{"n": 9, "client_id": 8, "client_ts": 1796847220254, "w": 1280, "h": 720, "bytes": 71167, "file": "frames/000009.jpg", "blur": 73.7, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.066, "keyframe": false, "kind": "frame", "server_ts": 1796847220306}
+{"n": 10, "client_id": 9, "client_ts": 1796847220455, "w": 1280, "h": 720, "bytes": 76211, "file": "frames/000010.jpg", "blur": 96.6, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.127, "keyframe": false, "kind": "frame", "server_ts": 1796847220504}
+{"who": "you", "text": "I'm ready for the sweep.", "kind": "transcript", "server_ts": 1796847220508}
+{"who": "agent", "text": " anything yet. ", "near_frame_n": 10, "kind": "transcript", "server_ts": 1796847220511}
+{"since_voice_ms": 1192, "kind": "agent_first_audio", "server_ts": 1796847220511}
+{"who": "agent", "text": "Please", "near_frame_n": 10, "kind": "transcript", "server_ts": 1796847220569}
+{"n": 11, "client_id": 10, "client_ts": 1796847220660, "w": 1280, "h": 720, "bytes": 51314, "file": "frames/000011.jpg", "blur": 40.6, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.073, "keyframe": false, "kind": "frame", "server_ts": 1796847220697}
+{"n": 12, "client_id": 11, "client_ts": 1796847220858, "w": 1280, "h": 720, "bytes": 49989, "file": "frames/000012.jpg", "blur": 44.6, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.137, "keyframe": false, "kind": "frame", "server_ts": 1796847220891}
+{"n": 13, "client_id": 12, "client_ts": 1796847221064, "w": 1280, "h": 720, "bytes": 47031, "file": "frames/000013.jpg", "blur": 63.9, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.072, "keyframe": false, "kind": "frame", "server_ts": 1796847221096}
+{"n": 14, "client_id": 13, "client_ts": 1796847221256, "w": 1280, "h": 720, "bytes": 56330, "file": "frames/000014.jpg", "blur": 59.2, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.222, "keyframe": false, "kind": "frame", "server_ts": 1796847221297}
+{"who": "agent", "text": " start your camera so I", "near_frame_n": 14, "kind": "transcript", "server_ts": 1796847221316}
+{"n": 15, "client_id": 14, "client_ts": 1796847221465, "w": 1280, "h": 720, "bytes": 42329, "file": "frames/000015.jpg", "blur": 35.8, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.198, "keyframe": false, "kind": "frame", "server_ts": 1796847221509}
+{"n": 16, "client_id": 15, "client_ts": 1796847221658, "w": 1280, "h": 720, "bytes": 56379, "file": "frames/000016.jpg", "blur": 53.3, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.106, "keyframe": false, "kind": "frame", "server_ts": 1796847221693}
+{"who": "agent", "text": " can see the room.", "near_frame_n": 16, "kind": "transcript", "server_ts": 1796847222513}
+{"n": 17, "client_id": 16, "client_ts": 1796847221865, "w": 1280, "h": 720, "bytes": 52316, "file": "frames/000017.jpg", "blur": 27.3, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847223378}
+{"n": 17, "kind": "agent_frame", "server_ts": 1796847223397}
+{"n": 18, "client_id": 17, "client_ts": 1796847223455, "w": 1280, "h": 720, "bytes": 67629, "file": "frames/000018.jpg", "blur": 69.7, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.154, "keyframe": false, "kind": "frame", "server_ts": 1796847223494}
+{"n": 19, "client_id": 18, "client_ts": 1796847223657, "w": 1280, "h": 720, "bytes": 64112, "file": "frames/000019.jpg", "blur": 80.1, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.147, "keyframe": false, "kind": "frame", "server_ts": 1796847223695}
+{"n": 20, "client_id": 19, "client_ts": 1796847223858, "w": 1280, "h": 720, "bytes": 52060, "file": "frames/000020.jpg", "blur": 42.6, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.066, "keyframe": false, "kind": "frame", "server_ts": 1796847223894}
+{"n": 21, "client_id": 20, "client_ts": 1796847224054, "w": 1280, "h": 720, "bytes": 63729, "file": "frames/000021.jpg", "blur": 37.8, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.303, "keyframe": false, "kind": "frame", "server_ts": 1796847224092}
+{"n": 22, "client_id": 21, "client_ts": 1796847224257, "w": 1280, "h": 720, "bytes": 65939, "file": "frames/000022.jpg", "blur": 65.5, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.189, "keyframe": false, "kind": "frame", "server_ts": 1796847224295}
+{"n": 23, "client_id": 22, "client_ts": 1796847224461, "w": 1280, "h": 720, "bytes": 68984, "file": "frames/000023.jpg", "blur": 107.9, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.113, "keyframe": false, "kind": "frame", "server_ts": 1796847224495}
+{"input": {"text": 2694, "audio": 489, "image": 264}, "output": {"audio": 105}, "kind": "live_usage", "server_ts": 1796847224509}
+{"n": 24, "client_id": 23, "client_ts": 1796847224657, "w": 1280, "h": 720, "bytes": 59260, "file": "frames/000024.jpg", "blur": 107.1, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.142, "keyframe": false, "kind": "frame", "server_ts": 1796847224706}
+{"n": 25, "client_id": 24, "client_ts": 1796847224867, "w": 1280, "h": 720, "bytes": 67772, "file": "frames/000025.jpg", "blur": 113.3, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.202, "keyframe": false, "kind": "frame", "server_ts": 1796847224924}
+{"n": 26, "client_id": 25, "client_ts": 1796847225066, "w": 1280, "h": 720, "bytes": 58555, "file": "frames/000026.jpg", "blur": 78.5, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.035, "keyframe": false, "kind": "frame", "server_ts": 1796847225108}
+{"n": 27, "client_id": 26, "client_ts": 1796847225258, "w": 1280, "h": 720, "bytes": 56787, "file": "frames/000027.jpg", "blur": 77.6, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847225304}
+{"n": 28, "client_id": 27, "client_ts": 1796847225465, "w": 1280, "h": 720, "bytes": 53308, "file": "frames/000028.jpg", "blur": 72.1, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.13, "keyframe": false, "kind": "frame", "server_ts": 1796847225512}
+{"n": 29, "client_id": 28, "client_ts": 1796847225656, "w": 1280, "h": 720, "bytes": 48192, "file": "frames/000029.jpg", "blur": 83.4, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.08, "keyframe": false, "kind": "frame", "server_ts": 1796847225695}
+{"n": 30, "client_id": 29, "client_ts": 1796847225855, "w": 1280, "h": 720, "bytes": 49611, "file": "frames/000030.jpg", "blur": 130.7, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847225899}
+{"n": 30, "kind": "agent_frame", "server_ts": 1796847225918}
+{"n": 31, "client_id": 30, "client_ts": 1796847226056, "w": 1280, "h": 720, "bytes": 54872, "file": "frames/000031.jpg", "blur": 187.8, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847226118}
+{"n": 32, "client_id": 31, "client_ts": 1796847226259, "w": 1280, "h": 720, "bytes": 59996, "file": "frames/000032.jpg", "blur": 197.4, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.036, "keyframe": false, "kind": "frame", "server_ts": 1796847226320}
+{"n": 33, "client_id": 32, "client_ts": 1796847226458, "w": 1280, "h": 720, "bytes": 62815, "file": "frames/000033.jpg", "blur": 186.5, "blur_thr": 240.5, "sharp": false, "dark": false, "shift": 0.047, "keyframe": false, "kind": "frame", "server_ts": 1796847226496}
+{"n": 34, "client_id": 33, "client_ts": 1796847226659, "w": 1280, "h": 720, "bytes": 73175, "file": "frames/000034.jpg", "blur": 356.2, "blur_thr": 240.5, "sharp": true, "dark": false, "shift": 0.057, "keyframe": true, "kind": "frame", "server_ts": 1796847228564}
+{"sweeping": false, "issue": "gap", "n": 34, "client_ts": 1796847226659, "voice": true, "from_n": 9, "to_n": 33, "before_n": 8, "after_n": 34, "inliers": 7, "books_before": 0, "books_after": 7, "kind": "capture_quality", "server_ts": 1796847228565}
+{"n": 34, "kind": "agent_frame", "server_ts": 1796847228585}
+{"n": 35, "client_id": 34, "client_ts": 1796847228665, "w": 1280, "h": 720, "bytes": 70320, "file": "frames/000035.jpg", "blur": 417.6, "blur_thr": 240.2, "sharp": true, "dark": false, "shift": 0.118, "keyframe": false, "kind": "frame", "server_ts": 1796847228710}
+{"n": 36, "client_id": 35, "client_ts": 1796847228855, "w": 1280, "h": 720, "bytes": 69723, "file": "frames/000036.jpg", "blur": 350.8, "blur_thr": 239.4, "sharp": true, "dark": false, "shift": 0.006, "keyframe": false, "kind": "frame", "server_ts": 1796847228890}
+{"n": 37, "client_id": 36, "client_ts": 1796847229056, "w": 1280, "h": 720, "bytes": 63382, "file": "frames/000037.jpg", "blur": 266.1, "blur_thr": 238.6, "sharp": true, "dark": false, "shift": 0.042, "keyframe": false, "kind": "frame", "server_ts": 1796847229092}
+{"n": 38, "client_id": 37, "client_ts": 1796847229255, "w": 1280, "h": 720, "bytes": 61271, "file": "frames/000038.jpg", "blur": 301.5, "blur_thr": 238.5, "sharp": true, "dark": false, "shift": 0.034, "keyframe": false, "kind": "frame", "server_ts": 1796847229288}
+{"n": 39, "client_id": 38, "client_ts": 1796847229455, "w": 1280, "h": 720, "bytes": 62439, "file": "frames/000039.jpg", "blur": 393.7, "blur_thr": 238.3, "sharp": true, "dark": false, "shift": 0.016, "keyframe": false, "kind": "frame", "server_ts": 1796847229489}
+{"n": 39, "kind": "agent_frame", "server_ts": 1796847229507}
+{"n": 40, "client_id": 39, "client_ts": 1796847229656, "w": 1280, "h": 720, "bytes": 62956, "file": "frames/000040.jpg", "blur": 400.1, "blur_thr": 204.2, "sharp": true, "dark": false, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796847229688}
+{"n": 41, "client_id": 40, "client_ts": 1796847229855, "w": 1280, "h": 720, "bytes": 62906, "file": "frames/000041.jpg", "blur": 404.3, "blur_thr": 170.0, "sharp": true, "dark": false, "shift": 0.008, "keyframe": false, "kind": "frame", "server_ts": 1796847229911}
+{"n": 42, "client_id": 41, "client_ts": 1796847230055, "w": 1280, "h": 720, "bytes": 63429, "file": "frames/000042.jpg", "blur": 388.9, "blur_thr": 168.5, "sharp": true, "dark": false, "shift": 0.013, "keyframe": false, "kind": "frame", "server_ts": 1796847230104}
+{"n": 43, "client_id": 42, "client_ts": 1796847230254, "w": 1280, "h": 720, "bytes": 62413, "file": "frames/000043.jpg", "blur": 409.0, "blur_thr": 167.0, "sharp": true, "dark": false, "shift": 0.006, "keyframe": false, "kind": "frame", "server_ts": 1796847230312}
+{"n": 44, "client_id": 43, "client_ts": 1796847230455, "w": 1280, "h": 720, "bytes": 64186, "file": "frames/000044.jpg", "blur": 430.9, "blur_thr": 165.3, "sharp": true, "dark": false, "shift": 0.011, "keyframe": false, "kind": "frame", "server_ts": 1796847230500}
+{"n": 44, "kind": "agent_frame", "server_ts": 1796847230534}
+{"n": 45, "client_id": 44, "client_ts": 1796847230655, "w": 1280, "h": 720, "bytes": 64207, "file": "frames/000045.jpg", "blur": 370.3, "blur_thr": 167.0, "sharp": true, "dark": false, "shift": 0.009, "keyframe": false, "kind": "frame", "server_ts": 1796847230708}
+{"n": 46, "client_id": 45, "client_ts": 1796847230855, "w": 1280, "h": 720, "bytes": 65068, "file": "frames/000046.jpg", "blur": 301.5, "blur_thr": 165.3, "sharp": true, "dark": false, "shift": 0.021, "keyframe": false, "kind": "frame", "server_ts": 1796847230903}
+{"n": 47, "client_id": 46, "client_ts": 1796847231059, "w": 1280, "h": 720, "bytes": 67431, "file": "frames/000047.jpg", "blur": 409.1, "blur_thr": 163.6, "sharp": true, "dark": false, "shift": 0.008, "keyframe": false, "kind": "frame", "server_ts": 1796847231124}
+{"n": 48, "client_id": 47, "client_ts": 1796847231260, "w": 1280, "h": 720, "bytes": 61669, "file": "frames/000048.jpg", "blur": 249.5, "blur_thr": 163.6, "sharp": true, "dark": false, "shift": 0.035, "keyframe": true, "kind": "frame", "server_ts": 1796847231311}
+{"n": 49, "client_id": 48, "client_ts": 1796847231456, "w": 1280, "h": 720, "bytes": 56444, "file": "frames/000049.jpg", "blur": 339.7, "blur_thr": 163.6, "sharp": true, "dark": false, "shift": 0.064, "keyframe": false, "kind": "frame", "server_ts": 1796847231514}
+{"n": 49, "kind": "agent_frame", "server_ts": 1796847231545}
+{"n": 50, "client_id": 49, "client_ts": 1796847231659, "w": 1280, "h": 720, "bytes": 57980, "file": "frames/000050.jpg", "blur": 126.3, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.082, "keyframe": false, "kind": "frame", "server_ts": 1796847231701}
+{"n": 51, "client_id": 50, "client_ts": 1796847231854, "w": 1280, "h": 720, "bytes": 60656, "file": "frames/000051.jpg", "blur": 124.8, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.126, "keyframe": false, "kind": "frame", "server_ts": 1796847231909}
+{"n": 52, "client_id": 51, "client_ts": 1796847232055, "w": 1280, "h": 720, "bytes": 59563, "file": "frames/000052.jpg", "blur": 200.4, "blur_thr": 162.7, "sharp": true, "dark": false, "shift": 0.053, "keyframe": true, "kind": "frame", "server_ts": 1796847232207}
+{"n": 53, "client_id": 52, "client_ts": 1796847232255, "w": 1280, "h": 720, "bytes": 64730, "file": "frames/000053.jpg", "blur": 454.6, "blur_thr": 161.7, "sharp": true, "dark": false, "shift": 0.038, "keyframe": false, "kind": "frame", "server_ts": 1796847232307}
+{"n": 54, "client_id": 53, "client_ts": 1796847232455, "w": 1280, "h": 720, "bytes": 65821, "file": "frames/000054.jpg", "blur": 324.9, "blur_thr": 162.7, "sharp": true, "dark": false, "shift": 0.023, "keyframe": false, "kind": "frame", "server_ts": 1796847232503}
+{"n": 54, "kind": "agent_frame", "server_ts": 1796847232537}
+{"n": 55, "client_id": 54, "client_ts": 1796847232654, "w": 1280, "h": 720, "bytes": 69998, "file": "frames/000055.jpg", "blur": 504.1, "blur_thr": 161.7, "sharp": true, "dark": false, "shift": 0.009, "keyframe": false, "kind": "frame", "server_ts": 1796847232705}
+{"n": 56, "client_id": 55, "client_ts": 1796847232855, "w": 1280, "h": 720, "bytes": 68942, "file": "frames/000056.jpg", "blur": 403.2, "blur_thr": 162.7, "sharp": true, "dark": false, "shift": 0.016, "keyframe": false, "kind": "frame", "server_ts": 1796847232899}
+{"n": 57, "client_id": 56, "client_ts": 1796847233055, "w": 1280, "h": 720, "bytes": 69209, "file": "frames/000057.jpg", "blur": 497.6, "blur_thr": 161.7, "sharp": true, "dark": false, "shift": 0.012, "keyframe": false, "kind": "frame", "server_ts": 1796847233106}
+{"n": 58, "client_id": 57, "client_ts": 1796847233255, "w": 1280, "h": 720, "bytes": 70121, "file": "frames/000058.jpg", "blur": 496.7, "blur_thr": 162.7, "sharp": true, "dark": false, "shift": 0.009, "keyframe": false, "kind": "frame", "server_ts": 1796847233313}
+{"n": 59, "client_id": 58, "client_ts": 1796847233454, "w": 1280, "h": 720, "bytes": 68954, "file": "frames/000059.jpg", "blur": 479.4, "blur_thr": 162.7, "sharp": true, "dark": false, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796847233504}
+{"n": 59, "kind": "agent_frame", "server_ts": 1796847233533}
+{"n": 60, "client_id": 59, "client_ts": 1796847233656, "w": 1280, "h": 720, "bytes": 69439, "file": "frames/000060.jpg", "blur": 505.0, "blur_thr": 162.7, "sharp": true, "dark": false, "shift": 0.005, "keyframe": false, "kind": "frame", "server_ts": 1796847233703}
+{"n": 61, "client_id": 60, "client_ts": 1796847233856, "w": 1280, "h": 720, "bytes": 70177, "file": "frames/000061.jpg", "blur": 443.9, "blur_thr": 162.7, "sharp": true, "dark": false, "shift": 0.016, "keyframe": false, "kind": "frame", "server_ts": 1796847233911}
+{"n": 62, "client_id": 61, "client_ts": 1796847234055, "w": 1280, "h": 720, "bytes": 59949, "file": "frames/000062.jpg", "blur": 148.8, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.039, "keyframe": false, "kind": "frame", "server_ts": 1796847234102}
+{"n": 63, "client_id": 62, "client_ts": 1796847234255, "w": 1280, "h": 720, "bytes": 55270, "file": "frames/000063.jpg", "blur": 121.2, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.156, "keyframe": false, "kind": "frame", "server_ts": 1796847234307}
+{"n": 64, "client_id": 63, "client_ts": 1796847234460, "w": 1280, "h": 720, "bytes": 49439, "file": "frames/000064.jpg", "blur": 108.1, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.175, "keyframe": false, "kind": "frame", "server_ts": 1796847234515}
+{"n": 65, "client_id": 64, "client_ts": 1796847234656, "w": 1280, "h": 720, "bytes": 37983, "file": "frames/000065.jpg", "blur": 56.5, "blur_thr": 162.7, "sharp": false, "dark": true, "shift": 0.249, "keyframe": false, "kind": "frame", "server_ts": 1796847234702}
+{"n": 66, "client_id": 65, "client_ts": 1796847234855, "w": 1280, "h": 720, "bytes": 43191, "file": "frames/000066.jpg", "blur": 74.9, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.226, "keyframe": false, "kind": "frame", "server_ts": 1796847234908}
+{"n": 67, "client_id": 66, "client_ts": 1796847235054, "w": 1280, "h": 720, "bytes": 42898, "file": "frames/000067.jpg", "blur": 71.1, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.208, "keyframe": false, "kind": "frame", "server_ts": 1796847235104}
+{"n": 68, "client_id": 67, "client_ts": 1796847235255, "w": 1280, "h": 720, "bytes": 45472, "file": "frames/000068.jpg", "blur": 93.8, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.129, "keyframe": false, "kind": "frame", "server_ts": 1796847235311}
+{"n": 69, "client_id": 68, "client_ts": 1796847235455, "w": 1280, "h": 720, "bytes": 49800, "file": "frames/000069.jpg", "blur": 121.7, "blur_thr": 162.7, "sharp": false, "dark": true, "shift": 0.077, "keyframe": false, "kind": "frame", "server_ts": 1796847235511}
+{"n": 70, "client_id": 69, "client_ts": 1796847235654, "w": 1280, "h": 720, "bytes": 56486, "file": "frames/000070.jpg", "blur": 258.5, "blur_thr": 162.7, "sharp": false, "dark": true, "shift": 0.023, "keyframe": false, "kind": "frame", "server_ts": 1796847236894}
+{"sweeping": false, "issue": "slow_down", "n": 70, "client_ts": 1796847235654, "voice": true, "run_s": 1.6, "speed": 0.78, "from_n": 62, "kind": "capture_quality", "server_ts": 1796847236894}
+{"n": 70, "kind": "agent_frame", "server_ts": 1796847236915}
+{"n": 71, "client_id": 70, "client_ts": 1796847237054, "w": 1280, "h": 720, "bytes": 45901, "file": "frames/000071.jpg", "blur": 58.2, "blur_thr": 162.7, "sharp": false, "dark": true, "shift": 0.074, "keyframe": false, "kind": "frame", "server_ts": 1796847237091}
+{"n": 72, "client_id": 71, "client_ts": 1796847237255, "w": 1280, "h": 720, "bytes": 54070, "file": "frames/000072.jpg", "blur": 68.9, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.143, "keyframe": false, "kind": "frame", "server_ts": 1796847237307}
+{"n": 73, "client_id": 72, "client_ts": 1796847237456, "w": 1280, "h": 720, "bytes": 41273, "file": "frames/000073.jpg", "blur": 27.4, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847237499}
+{"n": 74, "client_id": 73, "client_ts": 1796847237656, "w": 1280, "h": 720, "bytes": 44786, "file": "frames/000074.jpg", "blur": 58.6, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.178, "keyframe": false, "kind": "frame", "server_ts": 1796847237722}
+{"n": 75, "client_id": 74, "client_ts": 1796847237856, "w": 1280, "h": 720, "bytes": 44820, "file": "frames/000075.jpg", "blur": 59.4, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.063, "keyframe": false, "kind": "frame", "server_ts": 1796847237909}
+{"n": 76, "client_id": 75, "client_ts": 1796847238055, "w": 1280, "h": 720, "bytes": 31467, "file": "frames/000076.jpg", "blur": 31.4, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847238106}
+{"n": 77, "client_id": 76, "client_ts": 1796847238259, "w": 1280, "h": 720, "bytes": 42414, "file": "frames/000077.jpg", "blur": 39.9, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847238307}
+{"n": 78, "client_id": 77, "client_ts": 1796847238455, "w": 1280, "h": 720, "bytes": 41843, "file": "frames/000078.jpg", "blur": 72.1, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847238501}
+{"n": 79, "client_id": 78, "client_ts": 1796847238655, "w": 1280, "h": 720, "bytes": 29961, "file": "frames/000079.jpg", "blur": 29.5, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.291, "keyframe": false, "kind": "frame", "server_ts": 1796847238707}
+{"n": 80, "client_id": 79, "client_ts": 1796847238854, "w": 1280, "h": 720, "bytes": 21095, "file": "frames/000080.jpg", "blur": 14.9, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847238904}
+{"n": 81, "client_id": 80, "client_ts": 1796847239055, "w": 1280, "h": 720, "bytes": 33478, "file": "frames/000081.jpg", "blur": 31.2, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.187, "keyframe": false, "kind": "frame", "server_ts": 1796847239100}
+{"n": 82, "client_id": 81, "client_ts": 1796847239256, "w": 1280, "h": 720, "bytes": 27238, "file": "frames/000082.jpg", "blur": 24.9, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.107, "keyframe": false, "kind": "frame", "server_ts": 1796847239303}
+{"n": 83, "client_id": 82, "client_ts": 1796847239455, "w": 1280, "h": 720, "bytes": 36757, "file": "frames/000083.jpg", "blur": 37.3, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847239503}
+{"n": 83, "kind": "agent_frame", "server_ts": 1796847239540}
+{"n": 84, "client_id": 83, "client_ts": 1796847239655, "w": 1280, "h": 720, "bytes": 43791, "file": "frames/000084.jpg", "blur": 72.3, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847239700}
+{"n": 85, "client_id": 84, "client_ts": 1796847239855, "w": 1280, "h": 720, "bytes": 54278, "file": "frames/000085.jpg", "blur": 83.9, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.035, "keyframe": false, "kind": "frame", "server_ts": 1796847239909}
+{"n": 86, "client_id": 85, "client_ts": 1796847240055, "w": 1280, "h": 720, "bytes": 55937, "file": "frames/000086.jpg", "blur": 92.6, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.04, "keyframe": false, "kind": "frame", "server_ts": 1796847240098}
+{"n": 87, "client_id": 86, "client_ts": 1796847240256, "w": 1280, "h": 720, "bytes": 57523, "file": "frames/000087.jpg", "blur": 81.1, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.007, "keyframe": false, "kind": "frame", "server_ts": 1796847240309}
+{"n": 88, "client_id": 87, "client_ts": 1796847240455, "w": 1280, "h": 720, "bytes": 55583, "file": "frames/000088.jpg", "blur": 72.5, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.027, "keyframe": false, "kind": "frame", "server_ts": 1796847240490}
+{"n": 89, "client_id": 88, "client_ts": 1796847240655, "w": 1280, "h": 720, "bytes": 60476, "file": "frames/000089.jpg", "blur": 125.9, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.035, "keyframe": false, "kind": "frame", "server_ts": 1796847240706}
+{"n": 90, "client_id": 89, "client_ts": 1796847240857, "w": 1280, "h": 720, "bytes": 57830, "file": "frames/000090.jpg", "blur": 99.2, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.019, "keyframe": false, "kind": "frame", "server_ts": 1796847240913}
+{"n": 91, "client_id": 90, "client_ts": 1796847241054, "w": 1280, "h": 720, "bytes": 58205, "file": "frames/000091.jpg", "blur": 106.4, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.025, "keyframe": false, "kind": "frame", "server_ts": 1796847241105}
+{"n": 92, "client_id": 91, "client_ts": 1796847241259, "w": 1280, "h": 720, "bytes": 46393, "file": "frames/000092.jpg", "blur": 34.7, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.064, "keyframe": false, "kind": "frame", "server_ts": 1796847241306}
+{"n": 93, "client_id": 92, "client_ts": 1796847241455, "w": 1280, "h": 720, "bytes": 48604, "file": "frames/000093.jpg", "blur": 57.5, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.103, "keyframe": false, "kind": "frame", "server_ts": 1796847241509}
+{"n": 94, "client_id": 93, "client_ts": 1796847241655, "w": 1280, "h": 720, "bytes": 56308, "file": "frames/000094.jpg", "blur": 139.1, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.053, "keyframe": false, "kind": "frame", "server_ts": 1796847241703}
+{"n": 95, "client_id": 94, "client_ts": 1796847241855, "w": 1280, "h": 720, "bytes": 59817, "file": "frames/000095.jpg", "blur": 125.2, "blur_thr": 162.7, "sharp": false, "dark": false, "shift": 0.019, "keyframe": false, "kind": "frame", "server_ts": 1796847241900}
+{"n": 96, "client_id": 95, "client_ts": 1796847242055, "w": 1280, "h": 720, "bytes": 65105, "file": "frames/000096.jpg", "blur": 209.1, "blur_thr": 162.7, "sharp": true, "dark": false, "shift": 0.036, "keyframe": true, "kind": "frame", "server_ts": 1796847243307}
+{"sweeping": false, "issue": "gap", "n": 96, "client_ts": 1796847242055, "voice": true, "from_n": 62, "to_n": 95, "before_n": 61, "after_n": 96, "inliers": 0, "books_before": 6, "books_after": 1, "kind": "capture_quality", "server_ts": 1796847243308}
+{"n": 96, "kind": "agent_frame", "server_ts": 1796847243328}
+{"who": "you", "text": "Start the sweep.", "kind": "transcript", "server_ts": 1796847243489}
+{"name": "start_sweep", "args": {}, "kind": "tool_call", "server_ts": 1796847243490}
+{"sweep_id": "mxgkfbymil0vnd-1", "start_frame_n": 96, "kind": "sweep_start", "server_ts": 1796847243490}
+{"n": 97, "client_id": 96, "client_ts": 1796847243459, "w": 1280, "h": 720, "bytes": 72454, "file": "frames/000097.jpg", "blur": 309.5, "blur_thr": 161.5, "sharp": true, "dark": false, "shift": 0.031, "keyframe": false, "kind": "frame", "server_ts": 1796847243497}
+{"input": {"text": 2773, "audio": 623, "image": 1914}, "output": {"total": 6}, "kind": "live_usage", "server_ts": 1796847243509}
+{"n": 98, "client_id": 97, "client_ts": 1796847243655, "w": 1280, "h": 720, "bytes": 73117, "file": "frames/000098.jpg", "blur": 321.4, "blur_thr": 160.6, "sharp": true, "dark": false, "shift": 0.005, "keyframe": false, "kind": "frame", "server_ts": 1796847243690}
+{"n": 99, "client_id": 98, "client_ts": 1796847243855, "w": 1280, "h": 720, "bytes": 73196, "file": "frames/000099.jpg", "blur": 305.2, "blur_thr": 158.8, "sharp": true, "dark": false, "shift": 0.0, "keyframe": false, "kind": "frame", "server_ts": 1796847243897}
+{"n": 100, "client_id": 99, "client_ts": 1796847244055, "w": 1280, "h": 720, "bytes": 73598, "file": "frames/000100.jpg", "blur": 320.0, "blur_thr": 156.5, "sharp": true, "dark": false, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796847244097}
+{"who": "agent", "text": "The sweep has ", "near_frame_n": 100, "kind": "transcript", "server_ts": 1796847244194}
+{"since_voice_ms": 3013, "kind": "agent_first_audio", "server_ts": 1796847244195}
+{"n": 101, "client_id": 100, "client_ts": 1796847244254, "w": 1280, "h": 720, "bytes": 74378, "file": "frames/000101.jpg", "blur": 300.9, "blur_thr": 156.5, "sharp": true, "dark": false, "shift": 0.006, "keyframe": false, "kind": "frame", "server_ts": 1796847244297}
+{"n": 101, "kind": "agent_frame", "server_ts": 1796847244330}
+{"n": 102, "client_id": 101, "client_ts": 1796847244455, "w": 1280, "h": 720, "bytes": 75101, "file": "frames/000102.jpg", "blur": 321.5, "blur_thr": 151.8, "sharp": true, "dark": false, "shift": 0.009, "keyframe": false, "kind": "frame", "server_ts": 1796847244502}
+{"who": "agent", "text": "started. Remember", "near_frame_n": 102, "kind": "transcript", "server_ts": 1796847244592}
+{"n": 103, "client_id": 102, "client_ts": 1796847244659, "w": 1280, "h": 720, "bytes": 75216, "file": "frames/000103.jpg", "blur": 321.8, "blur_thr": 151.8, "sharp": true, "dark": false, "shift": 0.004, "keyframe": false, "kind": "frame", "server_ts": 1796847244696}
+{"n": 104, "client_id": 103, "client_ts": 1796847244855, "w": 1280, "h": 720, "bytes": 75066, "file": "frames/000104.jpg", "blur": 296.6, "blur_thr": 151.8, "sharp": true, "dark": false, "shift": 0.008, "keyframe": false, "kind": "frame", "server_ts": 1796847244895}
+{"who": "agent", "text": " to start with wide", "near_frame_n": 104, "kind": "transcript", "server_ts": 1796847244951}
+{"n": 105, "client_id": 104, "client_ts": 1796847245055, "w": 1280, "h": 720, "bytes": 65993, "file": "frames/000105.jpg", "blur": 133.2, "blur_thr": 151.8, "sharp": false, "dark": false, "shift": 0.031, "keyframe": false, "kind": "frame", "server_ts": 1796847245095}
+{"n": 106, "client_id": 105, "client_ts": 1796847245255, "w": 1280, "h": 720, "bytes": 51729, "file": "frames/000106.jpg", "blur": 36.8, "blur_thr": 151.8, "sharp": false, "dark": false, "shift": 0.144, "keyframe": false, "kind": "frame", "server_ts": 1796847245295}
+{"n": 107, "client_id": 106, "client_ts": 1796847245455, "w": 1280, "h": 720, "bytes": 44187, "file": "frames/000107.jpg", "blur": 28.6, "blur_thr": 151.8, "sharp": false, "dark": false, "shift": 0.166, "keyframe": false, "kind": "frame", "server_ts": 1796847245494}
+{"n": 108, "client_id": 107, "client_ts": 1796847245655, "w": 1280, "h": 720, "bytes": 39974, "file": "frames/000108.jpg", "blur": 27.9, "blur_thr": 151.8, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847245693}
+{"n": 109, "client_id": 108, "client_ts": 1796847245855, "w": 1280, "h": 720, "bytes": 41893, "file": "frames/000109.jpg", "blur": 45.4, "blur_thr": 151.8, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847245895}
+{"who": "agent", "text": " shots of each bookcase", "near_frame_n": 109, "kind": "transcript", "server_ts": 1796847245955}
+{"n": 110, "client_id": 109, "client_ts": 1796847246055, "w": 1280, "h": 720, "bytes": 32973, "file": "frames/000110.jpg", "blur": 58.8, "blur_thr": 151.8, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847246094}
+{"n": 111, "client_id": 110, "client_ts": 1796847246254, "w": 1280, "h": 720, "bytes": 33175, "file": "frames/000111.jpg", "blur": 65.4, "blur_thr": 151.8, "sharp": false, "dark": false, "shift": 0.096, "keyframe": false, "kind": "frame", "server_ts": 1796847246290}
+{"n": 112, "client_id": 111, "client_ts": 1796847246455, "w": 1280, "h": 720, "bytes": 39656, "file": "frames/000112.jpg", "blur": 76.0, "blur_thr": 151.8, "sharp": false, "dark": false, "shift": 0.086, "keyframe": false, "kind": "frame", "server_ts": 1796847246493}
+{"who": "agent", "text": " before coming", "near_frame_n": 112, "kind": "transcript", "server_ts": 1796847246993}
+{"who": "agent", "text": " close along the shelves.", "near_frame_n": 112, "kind": "transcript", "server_ts": 1796847248158}
+{"n": 113, "client_id": 112, "client_ts": 1796847246655, "w": 1280, "h": 720, "bytes": 47716, "file": "frames/000113.jpg", "blur": 102.6, "blur_thr": 151.8, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847248621}
+{"sweeping": true, "issue": "slow_down", "n": 113, "client_ts": 1796847246655, "voice": true, "run_s": 1.6, "speed": 0.48, "from_n": 105, "kind": "capture_quality", "server_ts": 1796847248623}
+{"n": 113, "kind": "agent_frame", "server_ts": 1796847248646}
+{"input": {"text": 2781, "audio": 623, "image": 1914}, "output": {"audio": 160}, "kind": "live_usage", "server_ts": 1796847250346}
+{"n": 114, "client_id": 113, "client_ts": 1796847248655, "w": 1280, "h": 720, "bytes": 66819, "file": "frames/000114.jpg", "blur": 480.2, "blur_thr": 151.8, "sharp": true, "dark": false, "shift": 0.074, "keyframe": true, "kind": "frame", "server_ts": 1796847250632}
+{"sweeping": true, "issue": "gap", "n": 114, "client_ts": 1796847248655, "voice": false, "from_n": 105, "to_n": 113, "before_n": 104, "after_n": 114, "inliers": 5, "books_before": 1, "books_after": 8, "kind": "capture_quality", "server_ts": 1796847250633}
+{"n": 114, "kind": "agent_frame", "server_ts": 1796847250665}
+{"issue": "slow_down", "n": 113, "kind": "camera_note_sent", "server_ts": 1796847250665}
+{"n": 115, "client_id": 114, "client_ts": 1796847250654, "w": 1280, "h": 720, "bytes": 69662, "file": "frames/000115.jpg", "blur": 470.3, "blur_thr": 151.8, "sharp": true, "dark": false, "shift": null, "keyframe": true, "kind": "frame", "server_ts": 1796847250744}
+{"n": 116, "client_id": 115, "client_ts": 1796847250854, "w": 1280, "h": 720, "bytes": 69413, "file": "frames/000116.jpg", "blur": 445.3, "blur_thr": 151.8, "sharp": true, "dark": false, "shift": 0.011, "keyframe": false, "kind": "frame", "server_ts": 1796847250902}
+{"n": 117, "client_id": 116, "client_ts": 1796847251055, "w": 1280, "h": 720, "bytes": 63516, "file": "frames/000117.jpg", "blur": 262.3, "blur_thr": 151.8, "sharp": true, "dark": false, "shift": 0.046, "keyframe": false, "kind": "frame", "server_ts": 1796847251099}
+{"who": "agent", "text": "Please slow down ", "near_frame_n": 117, "kind": "transcript", "server_ts": 1796847251295}
+{"since_voice_ms": 601, "kind": "agent_first_audio", "server_ts": 1796847251297}
+{"n": 118, "client_id": 117, "client_ts": 1796847251256, "w": 1280, "h": 720, "bytes": 66241, "file": "frames/000118.jpg", "blur": 482.7, "blur_thr": 142.0, "sharp": true, "dark": false, "shift": 0.046, "keyframe": false, "kind": "frame", "server_ts": 1796847251320}
+{"who": "agent", "text": "so every", "near_frame_n": 118, "kind": "transcript", "server_ts": 1796847251461}
+{"n": 119, "client_id": 118, "client_ts": 1796847251456, "w": 1280, "h": 720, "bytes": 69028, "file": "frames/000119.jpg", "blur": 463.0, "blur_thr": 142.0, "sharp": true, "dark": false, "shift": 0.018, "keyframe": false, "kind": "frame", "server_ts": 1796847251509}
+{"n": 120, "client_id": 119, "client_ts": 1796847251655, "w": 1280, "h": 720, "bytes": 69558, "file": "frames/000120.jpg", "blur": 469.1, "blur_thr": 142.0, "sharp": true, "dark": false, "shift": 0.013, "keyframe": false, "kind": "frame", "server_ts": 1796847251701}
+{"n": 120, "kind": "agent_frame", "server_ts": 1796847251732}
+{"n": 121, "client_id": 120, "client_ts": 1796847251854, "w": 1280, "h": 720, "bytes": 74346, "file": "frames/000121.jpg", "blur": 635.2, "blur_thr": 148.6, "sharp": true, "dark": false, "shift": 0.014, "keyframe": false, "kind": "frame", "server_ts": 1796847251896}
+{"who": "agent", "text": " book can be seen", "near_frame_n": 121, "kind": "transcript", "server_ts": 1796847252072}
+{"n": 122, "client_id": 121, "client_ts": 1796847252055, "w": 1280, "h": 720, "bytes": 75020, "file": "frames/000122.jpg", "blur": 627.7, "blur_thr": 162.4, "sharp": true, "dark": false, "shift": 0.0, "keyframe": false, "kind": "frame", "server_ts": 1796847252098}
+{"n": 123, "client_id": 122, "client_ts": 1796847252255, "w": 1280, "h": 720, "bytes": 68480, "file": "frames/000123.jpg", "blur": 242.3, "blur_thr": 169.4, "sharp": true, "dark": false, "shift": 0.034, "keyframe": false, "kind": "frame", "server_ts": 1796847252302}
+{"n": 124, "client_id": 123, "client_ts": 1796847252454, "w": 1280, "h": 720, "bytes": 60167, "file": "frames/000124.jpg", "blur": 123.7, "blur_thr": 169.4, "sharp": false, "dark": false, "shift": 0.089, "keyframe": false, "kind": "frame", "server_ts": 1796847252497}
+{"n": 125, "client_id": 124, "client_ts": 1796847252655, "w": 1280, "h": 720, "bytes": 56262, "file": "frames/000125.jpg", "blur": 127.0, "blur_thr": 169.4, "sharp": false, "dark": false, "shift": 0.108, "keyframe": false, "kind": "frame", "server_ts": 1796847252708}
+{"n": 126, "client_id": 125, "client_ts": 1796847252856, "w": 1280, "h": 720, "bytes": 50198, "file": "frames/000126.jpg", "blur": 92.0, "blur_thr": 169.4, "sharp": false, "dark": false, "shift": 0.178, "keyframe": false, "kind": "frame", "server_ts": 1796847252909}
+{"n": 127, "client_id": 126, "client_ts": 1796847253055, "w": 1280, "h": 720, "bytes": 47555, "file": "frames/000127.jpg", "blur": 62.8, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.277, "keyframe": false, "kind": "frame", "server_ts": 1796847253120}
+{"who": "agent", "text": " clearly.", "near_frame_n": 127, "kind": "transcript", "server_ts": 1796847253183}
+{"n": 128, "client_id": 127, "client_ts": 1796847253255, "w": 1280, "h": 720, "bytes": 46831, "file": "frames/000128.jpg", "blur": 95.4, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.168, "keyframe": false, "kind": "frame", "server_ts": 1796847253303}
+{"n": 129, "client_id": 128, "client_ts": 1796847253455, "w": 1280, "h": 720, "bytes": 53905, "file": "frames/000129.jpg", "blur": 178.5, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.05, "keyframe": false, "kind": "frame", "server_ts": 1796847253515}
+{"n": 130, "client_id": 129, "client_ts": 1796847253655, "w": 1280, "h": 720, "bytes": 57392, "file": "frames/000130.jpg", "blur": 248.1, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.006, "keyframe": false, "kind": "frame", "server_ts": 1796847253708}
+{"n": 131, "client_id": 130, "client_ts": 1796847253854, "w": 1280, "h": 720, "bytes": 57208, "file": "frames/000131.jpg", "blur": 240.9, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.011, "keyframe": false, "kind": "frame", "server_ts": 1796847253900}
+{"n": 132, "client_id": 131, "client_ts": 1796847254055, "w": 1280, "h": 720, "bytes": 55434, "file": "frames/000132.jpg", "blur": 189.6, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.01, "keyframe": false, "kind": "frame", "server_ts": 1796847254104}
+{"sweeping": true, "issue": "too_dark", "n": 132, "client_ts": 1796847254055, "voice": true, "run_s": 1.6, "kind": "capture_quality", "server_ts": 1796847254105}
+{"n": 133, "client_id": 132, "client_ts": 1796847254255, "w": 1280, "h": 720, "bytes": 53813, "file": "frames/000133.jpg", "blur": 163.4, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.025, "keyframe": false, "kind": "frame", "server_ts": 1796847254307}
+{"n": 133, "kind": "agent_frame", "server_ts": 1796847254344}
+{"n": 134, "client_id": 133, "client_ts": 1796847254455, "w": 1280, "h": 720, "bytes": 53938, "file": "frames/000134.jpg", "blur": 214.3, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.022, "keyframe": false, "kind": "frame", "server_ts": 1796847254509}
+{"input": {"text": 2830, "audio": 783, "image": 2310}, "output": {"audio": 89}, "kind": "live_usage", "server_ts": 1796847254618}
+{"n": 135, "client_id": 134, "client_ts": 1796847254654, "w": 1280, "h": 720, "bytes": 51052, "file": "frames/000135.jpg", "blur": 161.4, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.025, "keyframe": false, "kind": "frame", "server_ts": 1796847254706}
+{"issue": "too_dark", "n": 132, "kind": "camera_note_sent", "server_ts": 1796847254708}
+{"n": 136, "client_id": 135, "client_ts": 1796847254856, "w": 1280, "h": 720, "bytes": 52020, "file": "frames/000136.jpg", "blur": 211.2, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.011, "keyframe": false, "kind": "frame", "server_ts": 1796847254907}
+{"n": 137, "client_id": 136, "client_ts": 1796847255056, "w": 1280, "h": 720, "bytes": 54100, "file": "frames/000137.jpg", "blur": 236.6, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.01, "keyframe": false, "kind": "frame", "server_ts": 1796847255103}
+{"n": 138, "client_id": 137, "client_ts": 1796847255255, "w": 1280, "h": 720, "bytes": 54028, "file": "frames/000138.jpg", "blur": 184.8, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.018, "keyframe": false, "kind": "frame", "server_ts": 1796847255309}
+{"who": "agent", "text": "The picture is too ", "near_frame_n": 138, "kind": "transcript", "server_ts": 1796847255402}
+{"since_voice_ms": 2277, "kind": "agent_first_audio", "server_ts": 1796847255403}
+{"n": 139, "client_id": 138, "client_ts": 1796847255455, "w": 1280, "h": 720, "bytes": 52026, "file": "frames/000139.jpg", "blur": 119.4, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.041, "keyframe": false, "kind": "frame", "server_ts": 1796847255506}
+{"who": "agent", "text": "dark to see", "near_frame_n": 139, "kind": "transcript", "server_ts": 1796847255536}
+{"n": 140, "client_id": 139, "client_ts": 1796847255655, "w": 1280, "h": 720, "bytes": 55966, "file": "frames/000140.jpg", "blur": 211.3, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.019, "keyframe": false, "kind": "frame", "server_ts": 1796847255704}
+{"n": 141, "client_id": 140, "client_ts": 1796847255855, "w": 1280, "h": 720, "bytes": 55752, "file": "frames/000141.jpg", "blur": 223.4, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.024, "keyframe": false, "kind": "frame", "server_ts": 1796847255899}
+{"n": 142, "client_id": 141, "client_ts": 1796847256055, "w": 1280, "h": 720, "bytes": 56657, "file": "frames/000142.jpg", "blur": 240.3, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.001, "keyframe": false, "kind": "frame", "server_ts": 1796847256110}
+{"who": "agent", "text": " clearly. Please", "near_frame_n": 142, "kind": "transcript", "server_ts": 1796847256176}
+{"n": 143, "client_id": 142, "client_ts": 1796847256255, "w": 1280, "h": 720, "bytes": 57229, "file": "frames/000143.jpg", "blur": 234.4, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.004, "keyframe": false, "kind": "frame", "server_ts": 1796847256308}
+{"n": 144, "client_id": 143, "client_ts": 1796847256455, "w": 1280, "h": 720, "bytes": 57656, "file": "frames/000144.jpg", "blur": 176.2, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.016, "keyframe": false, "kind": "frame", "server_ts": 1796847256529}
+{"n": 145, "client_id": 144, "client_ts": 1796847256656, "w": 1280, "h": 720, "bytes": 59568, "file": "frames/000145.jpg", "blur": 262.9, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.025, "keyframe": false, "kind": "frame", "server_ts": 1796847256715}
+{"n": 146, "client_id": 145, "client_ts": 1796847256854, "w": 1280, "h": 720, "bytes": 57859, "file": "frames/000146.jpg", "blur": 222.5, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.005, "keyframe": false, "kind": "frame", "server_ts": 1796847256897}
+{"n": 146, "kind": "agent_frame", "server_ts": 1796847256934}
+{"n": 147, "client_id": 146, "client_ts": 1796847257055, "w": 1280, "h": 720, "bytes": 60950, "file": "frames/000147.jpg", "blur": 269.7, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.01, "keyframe": false, "kind": "frame", "server_ts": 1796847257109}
+{"who": "agent", "text": " add more light", "near_frame_n": 147, "kind": "transcript", "server_ts": 1796847257173}
+{"n": 148, "client_id": 147, "client_ts": 1796847257254, "w": 1280, "h": 720, "bytes": 61523, "file": "frames/000148.jpg", "blur": 273.7, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.002, "keyframe": false, "kind": "frame", "server_ts": 1796847257311}
+{"n": 149, "client_id": 148, "client_ts": 1796847257456, "w": 1280, "h": 720, "bytes": 61684, "file": "frames/000149.jpg", "blur": 265.6, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.004, "keyframe": false, "kind": "frame", "server_ts": 1796847257506}
+{"n": 150, "client_id": 149, "client_ts": 1796847257655, "w": 1280, "h": 720, "bytes": 61985, "file": "frames/000150.jpg", "blur": 265.4, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.007, "keyframe": false, "kind": "frame", "server_ts": 1796847257702}
+{"n": 151, "client_id": 150, "client_ts": 1796847257855, "w": 1280, "h": 720, "bytes": 61458, "file": "frames/000151.jpg", "blur": 265.6, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.009, "keyframe": false, "kind": "frame", "server_ts": 1796847257919}
+{"n": 152, "client_id": 151, "client_ts": 1796847258055, "w": 1280, "h": 720, "bytes": 61815, "file": "frames/000152.jpg", "blur": 280.3, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796847258114}
+{"who": "agent", "text": " if you can.", "near_frame_n": 152, "kind": "transcript", "server_ts": 1796847258217}
+{"n": 153, "client_id": 152, "client_ts": 1796847258254, "w": 1280, "h": 720, "bytes": 61509, "file": "frames/000153.jpg", "blur": 272.6, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.001, "keyframe": false, "kind": "frame", "server_ts": 1796847258305}
+{"n": 154, "client_id": 153, "client_ts": 1796847258455, "w": 1280, "h": 720, "bytes": 53571, "file": "frames/000154.jpg", "blur": 109.6, "blur_thr": 169.4, "sharp": false, "dark": true, "shift": 0.027, "keyframe": false, "kind": "frame", "server_ts": 1796847258507}
+{"n": 155, "client_id": 154, "client_ts": 1796847258654, "w": 1280, "h": 720, "bytes": 54257, "file": "frames/000155.jpg", "blur": 93.7, "blur_thr": 169.4, "sharp": false, "dark": false, "shift": 0.254, "keyframe": false, "kind": "frame", "server_ts": 1796847258704}
+{"n": 156, "client_id": 155, "client_ts": 1796847258855, "w": 1280, "h": 720, "bytes": 51909, "file": "frames/000156.jpg", "blur": 72.6, "blur_thr": 169.4, "sharp": false, "dark": false, "shift": 0.285, "keyframe": false, "kind": "frame", "server_ts": 1796847258913}
+{"n": 157, "client_id": 156, "client_ts": 1796847259055, "w": 1280, "h": 720, "bytes": 54832, "file": "frames/000157.jpg", "blur": 138.1, "blur_thr": 169.4, "sharp": false, "dark": false, "shift": 0.203, "keyframe": false, "kind": "frame", "server_ts": 1796847259105}
+{"n": 158, "client_id": 157, "client_ts": 1796847259255, "w": 1280, "h": 720, "bytes": 63819, "file": "frames/000158.jpg", "blur": 478.5, "blur_thr": 169.4, "sharp": true, "dark": false, "shift": 0.035, "keyframe": true, "kind": "frame", "server_ts": 1796847259368}
+{"n": 158, "kind": "agent_frame", "server_ts": 1796847259404}
+{"n": 159, "client_id": 158, "client_ts": 1796847259455, "w": 1280, "h": 720, "bytes": 67770, "file": "frames/000159.jpg", "blur": 503.7, "blur_thr": 177.8, "sharp": true, "dark": false, "shift": 0.004, "keyframe": false, "kind": "frame", "server_ts": 1796847259508}
+{"n": 160, "client_id": 159, "client_ts": 1796847259658, "w": 1280, "h": 720, "bytes": 69221, "file": "frames/000160.jpg", "blur": 442.8, "blur_thr": 180.0, "sharp": true, "dark": false, "shift": 0.022, "keyframe": false, "kind": "frame", "server_ts": 1796847259711}
+{"input": {"text": 2865, "audio": 872, "image": 2640}, "output": {"audio": 117}, "kind": "live_usage", "server_ts": 1796847259852}
+{"n": 161, "client_id": 160, "client_ts": 1796847259855, "w": 1280, "h": 720, "bytes": 71239, "file": "frames/000161.jpg", "blur": 533.6, "blur_thr": 177.8, "sharp": true, "dark": false, "shift": 0.021, "keyframe": false, "kind": "frame", "server_ts": 1796847259900}
+{"n": 162, "client_id": 161, "client_ts": 1796847260055, "w": 1280, "h": 720, "bytes": 72330, "file": "frames/000162.jpg", "blur": 581.4, "blur_thr": 181.7, "sharp": true, "dark": false, "shift": 0.005, "keyframe": false, "kind": "frame", "server_ts": 1796847260107}
+{"n": 163, "client_id": 162, "client_ts": 1796847260255, "w": 1280, "h": 720, "bytes": 72301, "file": "frames/000163.jpg", "blur": 584.7, "blur_thr": 181.7, "sharp": true, "dark": false, "shift": 0.004, "keyframe": false, "kind": "frame", "server_ts": 1796847260305}
+{"n": 163, "kind": "agent_frame", "server_ts": 1796847260345}
+{"n": 164, "client_id": 163, "client_ts": 1796847260455, "w": 1280, "h": 720, "bytes": 72548, "file": "frames/000164.jpg", "blur": 565.3, "blur_thr": 186.4, "sharp": true, "dark": false, "shift": 0.006, "keyframe": false, "kind": "frame", "server_ts": 1796847260503}
+{"n": 165, "client_id": 164, "client_ts": 1796847260655, "w": 1280, "h": 720, "bytes": 73409, "file": "frames/000165.jpg", "blur": 550.5, "blur_thr": 186.4, "sharp": true, "dark": false, "shift": 0.007, "keyframe": false, "kind": "frame", "server_ts": 1796847260712}
+{"n": 166, "client_id": 165, "client_ts": 1796847260855, "w": 1280, "h": 720, "bytes": 72831, "file": "frames/000166.jpg", "blur": 581.8, "blur_thr": 186.4, "sharp": true, "dark": false, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796847260914}
+{"n": 167, "client_id": 166, "client_ts": 1796847261055, "w": 1280, "h": 720, "bytes": 73107, "file": "frames/000167.jpg", "blur": 572.6, "blur_thr": 186.4, "sharp": true, "dark": false, "shift": 0.007, "keyframe": false, "kind": "frame", "server_ts": 1796847261109}
+{"n": 168, "client_id": 167, "client_ts": 1796847261255, "w": 1280, "h": 720, "bytes": 73426, "file": "frames/000168.jpg", "blur": 584.2, "blur_thr": 186.4, "sharp": true, "dark": false, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796847261307}
+{"n": 168, "kind": "agent_frame", "server_ts": 1796847261339}
+{"n": 169, "client_id": 168, "client_ts": 1796847261455, "w": 1280, "h": 720, "bytes": 73419, "file": "frames/000169.jpg", "blur": 553.8, "blur_thr": 187.9, "sharp": true, "dark": false, "shift": 0.006, "keyframe": false, "kind": "frame", "server_ts": 1796847261505}
+{"n": 170, "client_id": 169, "client_ts": 1796847261655, "w": 1280, "h": 720, "bytes": 73345, "file": "frames/000170.jpg", "blur": 597.9, "blur_thr": 189.8, "sharp": true, "dark": false, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796847261706}
+{"n": 171, "client_id": 170, "client_ts": 1796847261854, "w": 1280, "h": 720, "bytes": 66599, "file": "frames/000171.jpg", "blur": 259.6, "blur_thr": 191.7, "sharp": true, "dark": false, "shift": 0.016, "keyframe": false, "kind": "frame", "server_ts": 1796847261905}
+{"n": 172, "client_id": 171, "client_ts": 1796847262055, "w": 1280, "h": 720, "bytes": 52391, "file": "frames/000172.jpg", "blur": 80.5, "blur_thr": 191.7, "sharp": false, "dark": false, "shift": 0.165, "keyframe": false, "kind": "frame", "server_ts": 1796847262109}
+{"n": 173, "client_id": 172, "client_ts": 1796847262255, "w": 1280, "h": 720, "bytes": 40036, "file": "frames/000173.jpg", "blur": 54.6, "blur_thr": 191.7, "sharp": false, "dark": true, "shift": 0.17, "keyframe": false, "kind": "frame", "server_ts": 1796847262303}
+{"n": 174, "client_id": 173, "client_ts": 1796847262455, "w": 1280, "h": 720, "bytes": 43905, "file": "frames/000174.jpg", "blur": 43.1, "blur_thr": 191.7, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847262510}
+{"n": 175, "client_id": 174, "client_ts": 1796847262659, "w": 1280, "h": 720, "bytes": 55786, "file": "frames/000175.jpg", "blur": 121.7, "blur_thr": 191.7, "sharp": false, "dark": false, "shift": 0.241, "keyframe": false, "kind": "frame", "server_ts": 1796847262707}
+{"n": 176, "client_id": 175, "client_ts": 1796847262860, "w": 1280, "h": 720, "bytes": 73147, "file": "frames/000176.jpg", "blur": 376.3, "blur_thr": 191.7, "sharp": true, "dark": false, "shift": 0.07, "keyframe": true, "kind": "frame", "server_ts": 1796847267346}
+{"sweeping": true, "issue": "gap", "n": 176, "client_ts": 1796847262860, "voice": true, "from_n": 172, "to_n": 175, "before_n": 171, "after_n": 176, "inliers": 0, "books_before": 7, "books_after": 7, "kind": "capture_quality", "server_ts": 1796847267347}
+{"n": 176, "kind": "agent_frame", "server_ts": 1796847267388}
+{"issue": "gap", "n": 176, "kind": "camera_note_sent", "server_ts": 1796847267389}
+{"n": 177, "client_id": 176, "client_ts": 1796847266060, "w": 1280, "h": 720, "bytes": 40746, "file": "frames/000177.jpg", "blur": 35.9, "blur_thr": 191.7, "sharp": false, "dark": false, "shift": 0.378, "keyframe": false, "kind": "frame", "server_ts": 1796847267539}
+{"n": 178, "client_id": 177, "client_ts": 1796847267454, "w": 1280, "h": 720, "bytes": 71713, "file": "frames/000178.jpg", "blur": 371.9, "blur_thr": 191.7, "sharp": true, "dark": false, "shift": 0.215, "keyframe": true, "kind": "frame", "server_ts": 1796847267655}
+{"n": 179, "client_id": 178, "client_ts": 1796847267654, "w": 1280, "h": 720, "bytes": 69557, "file": "frames/000179.jpg", "blur": 356.5, "blur_thr": 191.7, "sharp": true, "dark": false, "shift": 0.02, "keyframe": false, "kind": "frame", "server_ts": 1796847267717}
+{"n": 180, "client_id": 179, "client_ts": 1796847267855, "w": 1280, "h": 720, "bytes": 71140, "file": "frames/000180.jpg", "blur": 385.9, "blur_thr": 191.7, "sharp": true, "dark": false, "shift": 0.005, "keyframe": false, "kind": "frame", "server_ts": 1796847267902}
+{"who": "agent", "text": "Please go back a ", "near_frame_n": 180, "kind": "transcript", "server_ts": 1796847268097}
+{"since_voice_ms": 8235, "kind": "agent_first_audio", "server_ts": 1796847268099}
+{"n": 181, "client_id": 180, "client_ts": 1796847268054, "w": 1280, "h": 720, "bytes": 72695, "file": "frames/000181.jpg", "blur": 447.6, "blur_thr": 191.7, "sharp": true, "dark": false, "shift": 0.005, "keyframe": false, "kind": "frame", "server_ts": 1796847268111}
+{"who": "agent", "text": "little and move", "near_frame_n": 181, "kind": "transcript", "server_ts": 1796847268292}
+{"n": 182, "client_id": 181, "client_ts": 1796847268255, "w": 1280, "h": 720, "bytes": 71252, "file": "frames/000182.jpg", "blur": 422.1, "blur_thr": 191.7, "sharp": true, "dark": false, "shift": 0.012, "keyframe": false, "kind": "frame", "server_ts": 1796847268306}
+{"n": 182, "kind": "agent_frame", "server_ts": 1796847268345}
+{"n": 183, "client_id": 182, "client_ts": 1796847268455, "w": 1280, "h": 720, "bytes": 68046, "file": "frames/000183.jpg", "blur": 387.2, "blur_thr": 191.7, "sharp": true, "dark": false, "shift": 0.011, "keyframe": false, "kind": "frame", "server_ts": 1796847268516}
+{"n": 184, "client_id": 183, "client_ts": 1796847268654, "w": 1280, "h": 720, "bytes": 66833, "file": "frames/000184.jpg", "blur": 400.9, "blur_thr": 189.8, "sharp": true, "dark": false, "shift": 0.011, "keyframe": false, "kind": "frame", "server_ts": 1796847268714}
+{"who": "agent", "text": " slowly over that", "near_frame_n": 184, "kind": "transcript", "server_ts": 1796847268850}
+{"n": 185, "client_id": 184, "client_ts": 1796847268855, "w": 1280, "h": 720, "bytes": 63184, "file": "frames/000185.jpg", "blur": 267.0, "blur_thr": 189.5, "sharp": true, "dark": false, "shift": 0.009, "keyframe": false, "kind": "frame", "server_ts": 1796847268912}
+{"n": 186, "client_id": 185, "client_ts": 1796847269054, "w": 1280, "h": 720, "bytes": 60096, "file": "frames/000186.jpg", "blur": 194.9, "blur_thr": 189.5, "sharp": true, "dark": false, "shift": 0.034, "keyframe": false, "kind": "frame", "server_ts": 1796847269109}
+{"n": 187, "client_id": 186, "client_ts": 1796847269254, "w": 1280, "h": 720, "bytes": 65787, "file": "frames/000187.jpg", "blur": 222.9, "blur_thr": 189.5, "sharp": true, "dark": false, "shift": null, "keyframe": true, "kind": "frame", "server_ts": 1796847269301}
+{"n": 187, "kind": "agent_frame", "server_ts": 1796847269343}
+{"n": 188, "client_id": 187, "client_ts": 1796847269456, "w": 1280, "h": 720, "bytes": 62372, "file": "frames/000188.jpg", "blur": 160.6, "blur_thr": 186.4, "sharp": false, "dark": false, "shift": 0.014, "keyframe": false, "kind": "frame", "server_ts": 1796847269509}
+{"n": 189, "client_id": 188, "client_ts": 1796847269654, "w": 1280, "h": 720, "bytes": 65474, "file": "frames/000189.jpg", "blur": 217.0, "blur_thr": 186.4, "sharp": true, "dark": false, "shift": 0.084, "keyframe": false, "kind": "frame", "server_ts": 1796847269697}
+{"n": 190, "client_id": 189, "client_ts": 1796847269854, "w": 1280, "h": 720, "bytes": 73661, "file": "frames/000190.jpg", "blur": 358.3, "blur_thr": 183.3, "sharp": true, "dark": false, "shift": 0.014, "keyframe": false, "kind": "frame", "server_ts": 1796847269913}
+{"who": "agent", "text": " section again.", "near_frame_n": 190, "kind": "transcript", "server_ts": 1796847270058}
+{"n": 191, "client_id": 190, "client_ts": 1796847270055, "w": 1280, "h": 720, "bytes": 70003, "file": "frames/000191.jpg", "blur": 223.5, "blur_thr": 178.1, "sharp": true, "dark": false, "shift": 0.027, "keyframe": false, "kind": "frame", "server_ts": 1796847270104}
+{"n": 192, "client_id": 191, "client_ts": 1796847270255, "w": 1280, "h": 720, "bytes": 73624, "file": "frames/000192.jpg", "blur": 306.1, "blur_thr": 173.0, "sharp": true, "dark": false, "shift": 0.037, "keyframe": false, "kind": "frame", "server_ts": 1796847270304}
+{"n": 192, "kind": "agent_frame", "server_ts": 1796847270343}
+{"n": 193, "client_id": 192, "client_ts": 1796847270456, "w": 1280, "h": 720, "bytes": 77090, "file": "frames/000193.jpg", "blur": 416.6, "blur_thr": 164.6, "sharp": true, "dark": false, "shift": 0.016, "keyframe": false, "kind": "frame", "server_ts": 1796847270502}
+{"n": 194, "client_id": 193, "client_ts": 1796847270655, "w": 1280, "h": 720, "bytes": 78212, "file": "frames/000194.jpg", "blur": 400.7, "blur_thr": 167.7, "sharp": true, "dark": false, "shift": 0.006, "keyframe": false, "kind": "frame", "server_ts": 1796847270702}
+{"n": 195, "client_id": 194, "client_ts": 1796847270856, "w": 1280, "h": 720, "bytes": 80396, "file": "frames/000195.jpg", "blur": 476.0, "blur_thr": 163.5, "sharp": true, "dark": false, "shift": 0.005, "keyframe": false, "kind": "frame", "server_ts": 1796847270900}
+{"n": 196, "client_id": 195, "client_ts": 1796847271055, "w": 1280, "h": 720, "bytes": 79749, "file": "frames/000196.jpg", "blur": 442.5, "blur_thr": 163.5, "sharp": true, "dark": false, "shift": 0.006, "keyframe": false, "kind": "frame", "server_ts": 1796847271110}
+{"n": 197, "client_id": 196, "client_ts": 1796847271255, "w": 1280, "h": 720, "bytes": 79055, "file": "frames/000197.jpg", "blur": 415.7, "blur_thr": 163.5, "sharp": true, "dark": false, "shift": 0.011, "keyframe": false, "kind": "frame", "server_ts": 1796847271303}
+{"n": 197, "kind": "agent_frame", "server_ts": 1796847271338}
+{"input": {"text": 2919, "audio": 989, "image": 3564}, "output": {"audio": 89}, "kind": "live_usage", "server_ts": 1796847271409}
+{"n": 198, "client_id": 197, "client_ts": 1796847271454, "w": 1280, "h": 720, "bytes": 80025, "file": "frames/000198.jpg", "blur": 491.0, "blur_thr": 163.3, "sharp": true, "dark": false, "shift": 0.01, "keyframe": false, "kind": "frame", "server_ts": 1796847271503}
+{"issue": "inventory", "n": null, "kind": "camera_note_sent", "server_ts": 1796847271505}
+{"n": 199, "client_id": 198, "client_ts": 1796847271656, "w": 1280, "h": 720, "bytes": 79442, "file": "frames/000199.jpg", "blur": 459.7, "blur_thr": 163.3, "sharp": true, "dark": false, "shift": 0.007, "keyframe": false, "kind": "frame", "server_ts": 1796847271720}
+{"n": 200, "client_id": 199, "client_ts": 1796847271855, "w": 1280, "h": 720, "bytes": 81337, "file": "frames/000200.jpg", "blur": 485.1, "blur_thr": 163.3, "sharp": true, "dark": false, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796847271909}
+{"n": 201, "client_id": 200, "client_ts": 1796847272055, "w": 1280, "h": 720, "bytes": 81912, "file": "frames/000201.jpg", "blur": 505.2, "blur_thr": 163.3, "sharp": true, "dark": false, "shift": 0.006, "keyframe": false, "kind": "frame", "server_ts": 1796847272102}
+{"who": "agent", "text": "I've logged the books ", "near_frame_n": 201, "kind": "transcript", "server_ts": 1796847272214}
+{"since_voice_ms": 12352, "kind": "agent_first_audio", "server_ts": 1796847272215}
+{"n": 202, "client_id": 201, "client_ts": 1796847272254, "w": 1280, "h": 720, "bytes": 80077, "file": "frames/000202.jpg", "blur": 480.8, "blur_thr": 163.3, "sharp": true, "dark": false, "shift": 0.009, "keyframe": false, "kind": "frame", "server_ts": 1796847272308}
+{"n": 202, "kind": "agent_frame", "server_ts": 1796847272348}
+{"who": "agent", "text": "on these shelves.", "near_frame_n": 202, "kind": "transcript", "server_ts": 1796847272352}
+{"n": 203, "client_id": 202, "client_ts": 1796847272454, "w": 1280, "h": 720, "bytes": 79963, "file": "frames/000203.jpg", "blur": 462.5, "blur_thr": 163.3, "sharp": true, "dark": false, "shift": 0.005, "keyframe": false, "kind": "frame", "server_ts": 1796847272504}
+{"n": 204, "client_id": 203, "client_ts": 1796847272655, "w": 1280, "h": 720, "bytes": 79902, "file": "frames/000204.jpg", "blur": 477.9, "blur_thr": 163.3, "sharp": true, "dark": false, "shift": 0.004, "keyframe": false, "kind": "frame", "server_ts": 1796847272700}
+{"n": 205, "client_id": 204, "client_ts": 1796847272854, "w": 1280, "h": 720, "bytes": 80334, "file": "frames/000205.jpg", "blur": 489.1, "blur_thr": 163.3, "sharp": true, "dark": false, "shift": 0.004, "keyframe": false, "kind": "frame", "server_ts": 1796847272904}
+{"n": 206, "client_id": 205, "client_ts": 1796847273055, "w": 1280, "h": 720, "bytes": 80576, "file": "frames/000206.jpg", "blur": 498.9, "blur_thr": 163.3, "sharp": true, "dark": false, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796847273110}
+{"n": 207, "client_id": 206, "client_ts": 1796847273255, "w": 1280, "h": 720, "bytes": 80710, "file": "frames/000207.jpg", "blur": 454.5, "blur_thr": 163.3, "sharp": true, "dark": false, "shift": 0.008, "keyframe": false, "kind": "frame", "server_ts": 1796847273307}
+{"n": 207, "kind": "agent_frame", "server_ts": 1796847273349}
+{"n": 208, "client_id": 207, "client_ts": 1796847273455, "w": 1280, "h": 720, "bytes": 73615, "file": "frames/000208.jpg", "blur": 238.9, "blur_thr": 166.5, "sharp": true, "dark": false, "shift": 0.016, "keyframe": false, "kind": "frame", "server_ts": 1796847273502}
+{"n": 209, "client_id": 208, "client_ts": 1796847273654, "w": 1280, "h": 720, "bytes": 48214, "file": "frames/000209.jpg", "blur": 54.4, "blur_thr": 166.5, "sharp": false, "dark": false, "shift": 0.156, "keyframe": false, "kind": "frame", "server_ts": 1796847273702}
+{"n": 210, "client_id": 209, "client_ts": 1796847273855, "w": 1280, "h": 720, "bytes": 34065, "file": "frames/000210.jpg", "blur": 28.8, "blur_thr": 166.5, "sharp": false, "dark": false, "shift": 0.29, "keyframe": false, "kind": "frame", "server_ts": 1796847273907}
+{"n": 211, "client_id": 210, "client_ts": 1796847274055, "w": 1280, "h": 720, "bytes": 37495, "file": "frames/000211.jpg", "blur": 25.4, "blur_thr": 166.5, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847274092}
+{"input": {"text": 2975, "audio": 1078, "image": 3960}, "output": {"audio": 56}, "kind": "live_usage", "server_ts": 1796847274266}
+{"n": 212, "client_id": 211, "client_ts": 1796847274255, "w": 1280, "h": 720, "bytes": 53877, "file": "frames/000212.jpg", "blur": 42.8, "blur_thr": 166.5, "sharp": false, "dark": false, "shift": 0.235, "keyframe": false, "kind": "frame", "server_ts": 1796847274300}
+{"n": 213, "client_id": 212, "client_ts": 1796847274455, "w": 1280, "h": 720, "bytes": 66869, "file": "frames/000213.jpg", "blur": 105.9, "blur_thr": 166.5, "sharp": false, "dark": false, "shift": 0.247, "keyframe": false, "kind": "frame", "server_ts": 1796847274500}
+{"n": 214, "client_id": 213, "client_ts": 1796847274655, "w": 1280, "h": 720, "bytes": 77378, "file": "frames/000214.jpg", "blur": 366.1, "blur_thr": 166.5, "sharp": true, "dark": false, "shift": 0.066, "keyframe": true, "kind": "frame", "server_ts": 1796847279148}
+{"sweeping": true, "issue": "gap", "n": 214, "client_ts": 1796847274655, "voice": true, "from_n": 209, "to_n": 213, "before_n": 208, "after_n": 214, "inliers": 0, "books_before": 7, "books_after": 6, "kind": "capture_quality", "server_ts": 1796847279150}
+{"n": 214, "kind": "agent_frame", "server_ts": 1796847279182}
+{"issue": "gap", "n": 214, "kind": "camera_note_sent", "server_ts": 1796847279184}
+{"n": 215, "client_id": 214, "client_ts": 1796847277854, "w": 1280, "h": 720, "bytes": 83508, "file": "frames/000215.jpg", "blur": 512.3, "blur_thr": 166.5, "sharp": true, "dark": false, "shift": 0.037, "keyframe": false, "kind": "frame", "server_ts": 1796847279312}
+{"n": 216, "client_id": 215, "client_ts": 1796847279256, "w": 1280, "h": 720, "bytes": 81239, "file": "frames/000216.jpg", "blur": 351.8, "blur_thr": 167.7, "sharp": true, "dark": false, "shift": 0.085, "keyframe": false, "kind": "frame", "server_ts": 1796847279381}
+{"n": 217, "client_id": 216, "client_ts": 1796847279456, "w": 1280, "h": 720, "bytes": 83287, "file": "frames/000217.jpg", "blur": 404.1, "blur_thr": 167.7, "sharp": true, "dark": false, "shift": 0.045, "keyframe": false, "kind": "frame", "server_ts": 1796847279514}
+{"n": 218, "client_id": 217, "client_ts": 1796847279655, "w": 1280, "h": 720, "bytes": 83382, "file": "frames/000218.jpg", "blur": 476.6, "blur_thr": 166.5, "sharp": true, "dark": false, "shift": 0.032, "keyframe": false, "kind": "frame", "server_ts": 1796847279722}
+{"n": 219, "client_id": 218, "client_ts": 1796847279855, "w": 1280, "h": 720, "bytes": 83804, "file": "frames/000219.jpg", "blur": 417.1, "blur_thr": 166.5, "sharp": true, "dark": false, "shift": 0.027, "keyframe": false, "kind": "frame", "server_ts": 1796847279909}
+{"who": "agent", "text": "Please go back a ", "near_frame_n": 219, "kind": "transcript", "server_ts": 1796847279916}
+{"since_voice_ms": 6774, "kind": "agent_first_audio", "server_ts": 1796847279918}
+{"n": 220, "client_id": 219, "client_ts": 1796847280055, "w": 1280, "h": 720, "bytes": 83126, "file": "frames/000220.jpg", "blur": 448.5, "blur_thr": 166.7, "sharp": true, "dark": false, "shift": 0.042, "keyframe": false, "kind": "frame", "server_ts": 1796847280102}
+{"n": 220, "kind": "agent_frame", "server_ts": 1796847280133}
+{"who": "agent", "text": "bit and pass", "near_frame_n": 220, "kind": "transcript", "server_ts": 1796847280173}
+{"n": 221, "client_id": 220, "client_ts": 1796847280254, "w": 1280, "h": 720, "bytes": 82749, "file": "frames/000221.jpg", "blur": 416.8, "blur_thr": 171.9, "sharp": true, "dark": false, "shift": 0.054, "keyframe": true, "kind": "frame", "server_ts": 1796847280302}
+{"n": 222, "client_id": 221, "client_ts": 1796847280455, "w": 1280, "h": 720, "bytes": 88487, "file": "frames/000222.jpg", "blur": 708.5, "blur_thr": 171.9, "sharp": true, "dark": false, "shift": 0.012, "keyframe": false, "kind": "frame", "server_ts": 1796847280504}
+{"n": 223, "client_id": 222, "client_ts": 1796847280655, "w": 1280, "h": 720, "bytes": 89463, "file": "frames/000223.jpg", "blur": 748.8, "blur_thr": 178.2, "sharp": true, "dark": false, "shift": 0.01, "keyframe": false, "kind": "frame", "server_ts": 1796847280712}
+{"who": "agent", "text": " over that section", "near_frame_n": 223, "kind": "transcript", "server_ts": 1796847280723}
+{"n": 224, "client_id": 223, "client_ts": 1796847280855, "w": 1280, "h": 720, "bytes": 89867, "file": "frames/000224.jpg", "blur": 732.6, "blur_thr": 180.6, "sharp": true, "dark": false, "shift": 0.009, "keyframe": false, "kind": "frame", "server_ts": 1796847280903}
+{"n": 225, "client_id": 224, "client_ts": 1796847281055, "w": 1280, "h": 720, "bytes": 84358, "file": "frames/000225.jpg", "blur": 463.8, "blur_thr": 182.8, "sharp": true, "dark": false, "shift": 0.026, "keyframe": false, "kind": "frame", "server_ts": 1796847281115}
+{"n": 225, "kind": "agent_frame", "server_ts": 1796847281158}
+{"n": 226, "client_id": 225, "client_ts": 1796847281256, "w": 1280, "h": 720, "bytes": 85519, "file": "frames/000226.jpg", "blur": 525.7, "blur_thr": 184.4, "sharp": true, "dark": false, "shift": 0.03, "keyframe": false, "kind": "frame", "server_ts": 1796847281301}
+{"n": 227, "client_id": 226, "client_ts": 1796847281455, "w": 1280, "h": 720, "bytes": 87123, "file": "frames/000227.jpg", "blur": 524.5, "blur_thr": 185.3, "sharp": true, "dark": false, "shift": 0.034, "keyframe": false, "kind": "frame", "server_ts": 1796847281509}
+{"who": "agent", "text": " more slowly.", "near_frame_n": 227, "kind": "transcript", "server_ts": 1796847281692}
+{"n": 228, "client_id": 227, "client_ts": 1796847281654, "w": 1280, "h": 720, "bytes": 89108, "file": "frames/000228.jpg", "blur": 703.0, "blur_thr": 188.0, "sharp": true, "dark": false, "shift": 0.019, "keyframe": false, "kind": "frame", "server_ts": 1796847281711}
+{"n": 229, "client_id": 228, "client_ts": 1796847281854, "w": 1280, "h": 720, "bytes": 85730, "file": "frames/000229.jpg", "blur": 516.8, "blur_thr": 190.5, "sharp": true, "dark": false, "shift": 0.017, "keyframe": false, "kind": "frame", "server_ts": 1796847281903}
+{"n": 230, "client_id": 229, "client_ts": 1796847282056, "w": 1280, "h": 720, "bytes": 77245, "file": "frames/000230.jpg", "blur": 325.3, "blur_thr": 190.9, "sharp": true, "dark": false, "shift": 0.056, "keyframe": false, "kind": "frame", "server_ts": 1796847282102}
+{"n": 230, "kind": "agent_frame", "server_ts": 1796847282156}
+{"n": 231, "client_id": 230, "client_ts": 1796847282255, "w": 1280, "h": 720, "bytes": 86558, "file": "frames/000231.jpg", "blur": 780.3, "blur_thr": 190.9, "sharp": true, "dark": false, "shift": 0.041, "keyframe": false, "kind": "frame", "server_ts": 1796847282305}
+{"n": 232, "client_id": 231, "client_ts": 1796847282455, "w": 1280, "h": 720, "bytes": 84323, "file": "frames/000232.jpg", "blur": 568.8, "blur_thr": 191.7, "sharp": true, "dark": false, "shift": 0.006, "keyframe": false, "kind": "frame", "server_ts": 1796847282509}
+{"n": 233, "client_id": 232, "client_ts": 1796847282655, "w": 1280, "h": 720, "bytes": 77458, "file": "frames/000233.jpg", "blur": 391.9, "blur_thr": 193.2, "sharp": true, "dark": false, "shift": 0.061, "keyframe": true, "kind": "frame", "server_ts": 1796847282702}
+{"n": 234, "client_id": 233, "client_ts": 1796847282856, "w": 1280, "h": 720, "bytes": 89346, "file": "frames/000234.jpg", "blur": 835.4, "blur_thr": 191.7, "sharp": true, "dark": false, "shift": 0.02, "keyframe": false, "kind": "frame", "server_ts": 1796847282911}
+{"input": {"text": 3022, "audio": 1134, "image": 4554}, "output": {"audio": 83}, "kind": "live_usage", "server_ts": 1796847283042}
+{"n": 235, "client_id": 234, "client_ts": 1796847283055, "w": 1280, "h": 720, "bytes": 88628, "file": "frames/000235.jpg", "blur": 711.1, "blur_thr": 193.2, "sharp": true, "dark": false, "shift": 0.016, "keyframe": false, "kind": "frame", "server_ts": 1796847283097}
+{"n": 235, "kind": "agent_frame", "server_ts": 1796847283129}
+{"n": 236, "client_id": 235, "client_ts": 1796847283255, "w": 1280, "h": 720, "bytes": 88823, "file": "frames/000236.jpg", "blur": 740.0, "blur_thr": 194.0, "sharp": true, "dark": false, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796847283307}
+{"n": 237, "client_id": 236, "client_ts": 1796847283456, "w": 1280, "h": 720, "bytes": 91714, "file": "frames/000237.jpg", "blur": 902.2, "blur_thr": 194.0, "sharp": true, "dark": false, "shift": 0.0, "keyframe": false, "kind": "frame", "server_ts": 1796847283501}
+{"n": 238, "client_id": 237, "client_ts": 1796847283655, "w": 1280, "h": 720, "bytes": 88575, "file": "frames/000238.jpg", "blur": 718.6, "blur_thr": 197.6, "sharp": true, "dark": false, "shift": 0.009, "keyframe": false, "kind": "frame", "server_ts": 1796847283700}
+{"n": 239, "client_id": 238, "client_ts": 1796847283855, "w": 1280, "h": 720, "bytes": 81047, "file": "frames/000239.jpg", "blur": 445.9, "blur_thr": 202.2, "sharp": true, "dark": false, "shift": 0.029, "keyframe": false, "kind": "frame", "server_ts": 1796847283908}
+{"n": 240, "client_id": 239, "client_ts": 1796847284055, "w": 1280, "h": 720, "bytes": 75283, "file": "frames/000240.jpg", "blur": 171.2, "blur_thr": 202.2, "sharp": false, "dark": false, "shift": 0.057, "keyframe": false, "kind": "frame", "server_ts": 1796847284099}
+{"n": 241, "client_id": 240, "client_ts": 1796847284254, "w": 1280, "h": 720, "bytes": 36515, "file": "frames/000241.jpg", "blur": 15.5, "blur_thr": 202.2, "sharp": false, "dark": false, "shift": 0.313, "keyframe": false, "kind": "frame", "server_ts": 1796847284297}
+{"n": 242, "client_id": 241, "client_ts": 1796847284455, "w": 1280, "h": 720, "bytes": 10242, "file": "frames/000242.jpg", "blur": 0.7, "blur_thr": 202.2, "sharp": false, "dark": true, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847284492}
+{"n": 243, "client_id": 242, "client_ts": 1796847284655, "w": 1280, "h": 720, "bytes": 30534, "file": "frames/000243.jpg", "blur": 9.1, "blur_thr": 202.2, "sharp": false, "dark": true, "shift": 0.08, "keyframe": false, "kind": "frame", "server_ts": 1796847284698}
+{"n": 244, "client_id": 243, "client_ts": 1796847284855, "w": 1280, "h": 720, "bytes": 45023, "file": "frames/000244.jpg", "blur": 40.4, "blur_thr": 202.2, "sharp": false, "dark": false, "shift": 0.23, "keyframe": false, "kind": "frame", "server_ts": 1796847284902}
+{"n": 245, "client_id": 244, "client_ts": 1796847285055, "w": 1280, "h": 720, "bytes": 46644, "file": "frames/000245.jpg", "blur": 51.5, "blur_thr": 202.2, "sharp": false, "dark": false, "shift": 0.199, "keyframe": false, "kind": "frame", "server_ts": 1796847285100}
+{"n": 246, "client_id": 245, "client_ts": 1796847285255, "w": 1280, "h": 720, "bytes": 50100, "file": "frames/000246.jpg", "blur": 49.7, "blur_thr": 202.2, "sharp": false, "dark": false, "shift": 0.093, "keyframe": false, "kind": "frame", "server_ts": 1796847285303}
+{"n": 247, "client_id": 246, "client_ts": 1796847285455, "w": 1280, "h": 720, "bytes": 55997, "file": "frames/000247.jpg", "blur": 159.0, "blur_thr": 202.2, "sharp": false, "dark": false, "shift": 0.039, "keyframe": false, "kind": "frame", "server_ts": 1796847285502}
+{"n": 248, "client_id": 247, "client_ts": 1796847285655, "w": 1280, "h": 720, "bytes": 51298, "file": "frames/000248.jpg", "blur": 66.7, "blur_thr": 202.2, "sharp": false, "dark": false, "shift": 0.087, "keyframe": false, "kind": "frame", "server_ts": 1796847287954}
+{"sweeping": true, "issue": "slow_down", "n": 248, "client_ts": 1796847285655, "voice": true, "run_s": 1.6, "speed": 0.45, "from_n": 240, "kind": "capture_quality", "server_ts": 1796847287956}
+{"n": 248, "kind": "agent_frame", "server_ts": 1796847287992}
+{"issue": "slow_down", "n": 248, "kind": "camera_note_sent", "server_ts": 1796847287992}
+{"who": "agent", "text": "Please slow down ", "near_frame_n": 248, "kind": "transcript", "server_ts": 1796847288681}
+{"since_voice_ms": 6019, "kind": "agent_first_audio", "server_ts": 1796847288683}
+{"who": "agent", "text": "so all", "near_frame_n": 248, "kind": "transcript", "server_ts": 1796847289079}
+{"who": "agent", "text": " the books can be recorded", "near_frame_n": 248, "kind": "transcript", "server_ts": 1796847289486}
+{"n": 249, "client_id": 248, "client_ts": 1796847288055, "w": 1280, "h": 720, "bytes": 68092, "file": "frames/000249.jpg", "blur": 298.6, "blur_thr": 202.2, "sharp": true, "dark": false, "shift": 0.064, "keyframe": true, "kind": "frame", "server_ts": 1796847290450}
+{"sweeping": true, "issue": "gap", "n": 249, "client_ts": 1796847288055, "voice": false, "from_n": 240, "to_n": 248, "before_n": 239, "after_n": 249, "inliers": 0, "books_before": 8, "books_after": 3, "kind": "capture_quality", "server_ts": 1796847290452}
+{"n": 249, "kind": "agent_frame", "server_ts": 1796847290485}
+{"n": 250, "client_id": 249, "client_ts": 1796847290455, "w": 1280, "h": 720, "bytes": 63353, "file": "frames/000250.jpg", "blur": 203.6, "blur_thr": 202.2, "sharp": true, "dark": false, "shift": 0.056, "keyframe": false, "kind": "frame", "server_ts": 1796847290577}
+{"who": "agent", "text": " clearly.", "near_frame_n": 250, "kind": "transcript", "server_ts": 1796847290640}
+{"n": 251, "client_id": 250, "client_ts": 1796847290654, "w": 1280, "h": 720, "bytes": 69468, "file": "frames/000251.jpg", "blur": 326.1, "blur_thr": 197.8, "sharp": true, "dark": false, "shift": 0.019, "keyframe": false, "kind": "frame", "server_ts": 1796847290705}
+{"n": 252, "client_id": 251, "client_ts": 1796847290856, "w": 1280, "h": 720, "bytes": 71926, "file": "frames/000252.jpg", "blur": 281.8, "blur_thr": 197.8, "sharp": true, "dark": false, "shift": 0.034, "keyframe": false, "kind": "frame", "server_ts": 1796847290916}
+{"n": 253, "client_id": 252, "client_ts": 1796847291056, "w": 1280, "h": 720, "bytes": 75058, "file": "frames/000253.jpg", "blur": 403.3, "blur_thr": 197.8, "sharp": true, "dark": false, "shift": 0.016, "keyframe": false, "kind": "frame", "server_ts": 1796847291106}
+{"n": 254, "client_id": 253, "client_ts": 1796847291255, "w": 1280, "h": 720, "bytes": 67441, "file": "frames/000254.jpg", "blur": 162.7, "blur_thr": 197.8, "sharp": false, "dark": false, "shift": 0.048, "keyframe": false, "kind": "frame", "server_ts": 1796847291305}
+{"n": 255, "client_id": 254, "client_ts": 1796847291455, "w": 1280, "h": 720, "bytes": 63797, "file": "frames/000255.jpg", "blur": 201.7, "blur_thr": 197.8, "sharp": true, "dark": false, "shift": 0.097, "keyframe": false, "kind": "frame", "server_ts": 1796847291501}
+{"n": 255, "kind": "agent_frame", "server_ts": 1796847291537}
+{"n": 256, "client_id": 255, "client_ts": 1796847291655, "w": 1280, "h": 720, "bytes": 63419, "file": "frames/000256.jpg", "blur": 202.8, "blur_thr": 188.1, "sharp": true, "dark": false, "shift": 0.029, "keyframe": false, "kind": "frame", "server_ts": 1796847291698}
+{"n": 257, "client_id": 256, "client_ts": 1796847291854, "w": 1280, "h": 720, "bytes": 64075, "file": "frames/000257.jpg", "blur": 305.6, "blur_thr": 188.1, "sharp": true, "dark": false, "shift": 0.019, "keyframe": true, "kind": "frame", "server_ts": 1796847291899}
+{"input": {"text": 3063, "audio": 1217, "image": 5280}, "output": {"audio": 90}, "kind": "live_usage", "server_ts": 1796847292072}
+{"n": 258, "client_id": 257, "client_ts": 1796847292055, "w": 1280, "h": 720, "bytes": 63417, "file": "frames/000258.jpg", "blur": 322.4, "blur_thr": 188.1, "sharp": true, "dark": false, "shift": 0.016, "keyframe": false, "kind": "frame", "server_ts": 1796847292102}
+{"issue": "inventory", "n": null, "kind": "camera_note_sent", "server_ts": 1796847292103}
+{"n": 259, "client_id": 258, "client_ts": 1796847292255, "w": 1280, "h": 720, "bytes": 58965, "file": "frames/000259.jpg", "blur": 218.9, "blur_thr": 182.5, "sharp": true, "dark": false, "shift": 0.02, "keyframe": false, "kind": "frame", "server_ts": 1796847292311}
+{"n": 260, "client_id": 259, "client_ts": 1796847292455, "w": 1280, "h": 720, "bytes": 57457, "file": "frames/000260.jpg", "blur": 308.1, "blur_thr": 182.5, "sharp": true, "dark": false, "shift": 0.026, "keyframe": false, "kind": "frame", "server_ts": 1796847292509}
+{"n": 260, "kind": "agent_frame", "server_ts": 1796847292557}
+{"n": 261, "client_id": 260, "client_ts": 1796847292654, "w": 1280, "h": 720, "bytes": 56145, "file": "frames/000261.jpg", "blur": 294.0, "blur_thr": 181.9, "sharp": true, "dark": false, "shift": 0.005, "keyframe": false, "kind": "frame", "server_ts": 1796847292699}
+{"who": "agent", "text": "I've logged the ", "near_frame_n": 261, "kind": "transcript", "server_ts": 1796847292830}
+{"since_voice_ms": 10169, "kind": "agent_first_audio", "server_ts": 1796847292831}
+{"n": 262, "client_id": 261, "client_ts": 1796847292855, "w": 1280, "h": 720, "bytes": 56153, "file": "frames/000262.jpg", "blur": 125.5, "blur_thr": 181.9, "sharp": false, "dark": false, "shift": 0.048, "keyframe": false, "kind": "frame", "server_ts": 1796847292901}
+{"who": "agent", "text": "books on these", "near_frame_n": 262, "kind": "transcript", "server_ts": 1796847293002}
+{"n": 263, "client_id": 262, "client_ts": 1796847293055, "w": 1280, "h": 720, "bytes": 63652, "file": "frames/000263.jpg", "blur": 150.2, "blur_thr": 181.9, "sharp": false, "dark": false, "shift": 0.124, "keyframe": false, "kind": "frame", "server_ts": 1796847293108}
+{"n": 264, "client_id": 263, "client_ts": 1796847293255, "w": 1280, "h": 720, "bytes": 72523, "file": "frames/000264.jpg", "blur": 453.0, "blur_thr": 181.9, "sharp": true, "dark": false, "shift": 0.038, "keyframe": false, "kind": "frame", "server_ts": 1796847293385}
+{"n": 265, "client_id": 264, "client_ts": 1796847293455, "w": 1280, "h": 720, "bytes": 69966, "file": "frames/000265.jpg", "blur": 238.4, "blur_thr": 179.8, "sharp": true, "dark": false, "shift": 0.067, "keyframe": true, "kind": "frame", "server_ts": 1796847293500}
+{"n": 265, "kind": "agent_frame", "server_ts": 1796847293529}
+{"who": "agent", "text": " shelves.", "near_frame_n": 265, "kind": "transcript", "server_ts": 1796847293664}
+{"n": 266, "client_id": 265, "client_ts": 1796847293655, "w": 1280, "h": 720, "bytes": 71008, "file": "frames/000266.jpg", "blur": 291.3, "blur_thr": 169.9, "sharp": true, "dark": false, "shift": 0.085, "keyframe": false, "kind": "frame", "server_ts": 1796847293712}
+{"n": 267, "client_id": 266, "client_ts": 1796847293854, "w": 1280, "h": 720, "bytes": 58652, "file": "frames/000267.jpg", "blur": 86.5, "blur_thr": 159.0, "sharp": false, "dark": false, "shift": 0.109, "keyframe": false, "kind": "frame", "server_ts": 1796847293900}
+{"n": 268, "client_id": 267, "client_ts": 1796847294055, "w": 1280, "h": 720, "bytes": 36005, "file": "frames/000268.jpg", "blur": 49.4, "blur_thr": 159.0, "sharp": false, "dark": true, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847294094}
+{"n": 269, "client_id": 268, "client_ts": 1796847294254, "w": 1280, "h": 720, "bytes": 50249, "file": "frames/000269.jpg", "blur": 73.4, "blur_thr": 159.0, "sharp": false, "dark": false, "shift": 0.047, "keyframe": false, "kind": "frame", "server_ts": 1796847294299}
+{"n": 270, "client_id": 269, "client_ts": 1796847294455, "w": 1280, "h": 720, "bytes": 52364, "file": "frames/000270.jpg", "blur": 67.0, "blur_thr": 159.0, "sharp": false, "dark": false, "shift": 0.266, "keyframe": false, "kind": "frame", "server_ts": 1796847294498}
+{"n": 271, "client_id": 270, "client_ts": 1796847294655, "w": 1280, "h": 720, "bytes": 56034, "file": "frames/000271.jpg", "blur": 86.5, "blur_thr": 159.0, "sharp": false, "dark": false, "shift": 0.146, "keyframe": false, "kind": "frame", "server_ts": 1796847294709}
+{"input": {"text": 3118, "audio": 1307, "image": 5610}, "output": {"audio": 57}, "kind": "live_usage", "server_ts": 1796847294899}
+{"n": 272, "client_id": 271, "client_ts": 1796847294855, "w": 1280, "h": 720, "bytes": 70032, "file": "frames/000272.jpg", "blur": 192.8, "blur_thr": 159.0, "sharp": true, "dark": false, "shift": 0.061, "keyframe": true, "kind": "frame", "server_ts": 1796847299437}
+{"sweeping": true, "issue": "gap", "n": 272, "client_ts": 1796847294855, "voice": true, "from_n": 267, "to_n": 271, "before_n": 266, "after_n": 272, "inliers": 0, "books_before": 8, "books_after": 6, "kind": "capture_quality", "server_ts": 1796847299438}
+{"n": 272, "kind": "agent_frame", "server_ts": 1796847299464}
+{"issue": "gap", "n": 272, "kind": "camera_note_sent", "server_ts": 1796847299464}
+{"n": 273, "client_id": 272, "client_ts": 1796847298055, "w": 1280, "h": 720, "bytes": 83318, "file": "frames/000273.jpg", "blur": 486.8, "blur_thr": 143.6, "sharp": true, "dark": false, "shift": 0.31, "keyframe": true, "kind": "frame", "server_ts": 1796847299606}
+{"n": 274, "client_id": 273, "client_ts": 1796847299455, "w": 1280, "h": 720, "bytes": 21484, "file": "frames/000274.jpg", "blur": 33.8, "blur_thr": 143.6, "sharp": false, "dark": false, "shift": 0.166, "keyframe": false, "kind": "frame", "server_ts": 1796847299677}
+{"n": 275, "client_id": 274, "client_ts": 1796847299654, "w": 1280, "h": 720, "bytes": 30547, "file": "frames/000275.jpg", "blur": 30.8, "blur_thr": 143.6, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847299726}
+{"n": 276, "client_id": 275, "client_ts": 1796847299855, "w": 1280, "h": 720, "bytes": 35947, "file": "frames/000276.jpg", "blur": 65.8, "blur_thr": 143.6, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847299914}
+{"n": 277, "client_id": 276, "client_ts": 1796847300054, "w": 1280, "h": 720, "bytes": 36524, "file": "frames/000277.jpg", "blur": 58.7, "blur_thr": 143.6, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847300103}
+{"n": 278, "client_id": 277, "client_ts": 1796847300255, "w": 1280, "h": 720, "bytes": 37912, "file": "frames/000278.jpg", "blur": 36.7, "blur_thr": 143.6, "sharp": false, "dark": false, "shift": 0.126, "keyframe": false, "kind": "frame", "server_ts": 1796847300306}
+{"who": "agent", "text": "Please go back a ", "near_frame_n": 278, "kind": "transcript", "server_ts": 1796847300411}
+{"since_voice_ms": 770, "kind": "agent_first_audio", "server_ts": 1796847300413}
+{"who": "agent", "text": "bit and pass", "near_frame_n": 278, "kind": "transcript", "server_ts": 1796847300439}
+{"n": 279, "client_id": 278, "client_ts": 1796847300455, "w": 1280, "h": 720, "bytes": 42377, "file": "frames/000279.jpg", "blur": 74.4, "blur_thr": 143.6, "sharp": false, "dark": false, "shift": 0.145, "keyframe": false, "kind": "frame", "server_ts": 1796847300505}
+{"n": 280, "client_id": 279, "client_ts": 1796847300654, "w": 1280, "h": 720, "bytes": 40658, "file": "frames/000280.jpg", "blur": 45.9, "blur_thr": 143.6, "sharp": false, "dark": false, "shift": 0.472, "keyframe": false, "kind": "frame", "server_ts": 1796847300709}
+{"n": 281, "client_id": 280, "client_ts": 1796847300855, "w": 1280, "h": 720, "bytes": 41831, "file": "frames/000281.jpg", "blur": 56.4, "blur_thr": 143.6, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847300906}
+{"who": "agent", "text": " over that part again", "near_frame_n": 281, "kind": "transcript", "server_ts": 1796847301156}
+{"who": "agent", "text": " more slowly.", "near_frame_n": 281, "kind": "transcript", "server_ts": 1796847302183}
+{"input": {"text": 3165, "audio": 1364, "image": 6204}, "output": {"audio": 88}, "kind": "live_usage", "server_ts": 1796847303678}
+{"n": 282, "client_id": 281, "client_ts": 1796847301054, "w": 1280, "h": 720, "bytes": 55846, "file": "frames/000282.jpg", "blur": 34.8, "blur_thr": 143.6, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847303985}
+{"sweeping": true, "issue": "slow_down", "n": 282, "client_ts": 1796847301054, "voice": true, "run_s": 1.6, "speed": 0.68, "from_n": 274, "kind": "capture_quality", "server_ts": 1796847303986}
+{"n": 282, "kind": "agent_frame", "server_ts": 1796847304033}
+{"issue": "slow_down", "n": 282, "kind": "camera_note_sent", "server_ts": 1796847304033}
+{"n": 283, "client_id": 282, "client_ts": 1796847304055, "w": 1280, "h": 720, "bytes": 57791, "file": "frames/000283.jpg", "blur": 47.8, "blur_thr": 143.6, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796847304193}
+{"n": 284, "client_id": 283, "client_ts": 1796847304255, "w": 1280, "h": 720, "bytes": 68301, "file": "frames/000284.jpg", "blur": 78.3, "blur_thr": 143.6, "sharp": false, "dark": false, "shift": 0.065, "keyframe": false, "kind": "frame", "server_ts": 1796847304302}
+{"n": 285, "client_id": 284, "client_ts": 1796847304454, "w": 1280, "h": 720, "bytes": 79432, "file": "frames/000285.jpg", "blur": 118.0, "blur_thr": 143.6, "sharp": false, "dark": false, "shift": 0.024, "keyframe": false, "kind": "frame", "server_ts": 1796847304517}
+{"who": "agent", "text": "Please slow down ", "near_frame_n": 285, "kind": "transcript", "server_ts": 1796847304740}
+{"since_voice_ms": 75, "kind": "agent_first_audio", "server_ts": 1796847304744}
+{"who": "agent", "text": "so all", "near_frame_n": 285, "kind": "transcript", "server_ts": 1796847304921}
+{"kind": "agent_interrupted", "server_ts": 1796847304942}
+{"input": {"text": 3207, "audio": 1452, "image": 6270}, "output": {"audio": 34}, "kind": "live_usage", "server_ts": 1796847304944}
+{"n": 286, "client_id": 285, "client_ts": 1796847304655, "w": 1280, "h": 720, "bytes": 87110, "file": "frames/000286.jpg", "blur": 153.6, "blur_thr": 143.6, "sharp": true, "dark": false, "shift": 0.04, "keyframe": true, "kind": "frame", "server_ts": 1796847307446}
+{"sweeping": true, "issue": "gap", "n": 286, "client_ts": 1796847304655, "voice": false, "from_n": 274, "to_n": 285, "before_n": 273, "after_n": 286, "inliers": 0, "books_before": 7, "books_after": 5, "kind": "capture_quality", "server_ts": 1796847307448}
+{"n": 286, "kind": "agent_frame", "server_ts": 1796847307490}
+{"n": 287, "client_id": 286, "client_ts": 1796847307455, "w": 1280, "h": 720, "bytes": 113028, "file": "frames/000287.jpg", "blur": 458.8, "blur_thr": 130.3, "sharp": true, "dark": false, "shift": 0.047, "keyframe": false, "kind": "frame", "server_ts": 1796847307631}
+{"n": 288, "client_id": 287, "client_ts": 1796847307654, "w": 1280, "h": 720, "bytes": 113954, "file": "frames/000288.jpg", "blur": 475.8, "blur_thr": 130.3, "sharp": true, "dark": false, "shift": 0.004, "keyframe": false, "kind": "frame", "server_ts": 1796847307715}
+{"who": "you", "text": "I'm done with the sweep.", "kind": "transcript", "server_ts": 1796847307896}
+{"n": 289, "client_id": 288, "client_ts": 1796847307855, "w": 1280, "h": 720, "bytes": 113542, "file": "frames/000289.jpg", "blur": 469.8, "blur_thr": 130.3, "sharp": true, "dark": false, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796847307913}
+{"n": 290, "client_id": 289, "client_ts": 1796847308055, "w": 1280, "h": 720, "bytes": 113857, "file": "frames/000290.jpg", "blur": 466.9, "blur_thr": 143.6, "sharp": true, "dark": false, "shift": 0.002, "keyframe": false, "kind": "frame", "server_ts": 1796847308108}
+{"n": 291, "client_id": 290, "client_ts": 1796847308255, "w": 1280, "h": 720, "bytes": 113202, "file": "frames/000291.jpg", "blur": 468.7, "blur_thr": 143.6, "sharp": true, "dark": false, "shift": 0.004, "keyframe": false, "kind": "frame", "server_ts": 1796847308315}
+{"name": "end_sweep", "args": {}, "kind": "tool_call", "server_ts": 1796847308502}
+{"sweep_id": "mxgkfbymil0vnd-1", "end_frame_n": 291, "duration_s": 65.0, "kind": "sweep_end", "server_ts": 1796847308504}
+{"input": {"text": 3241, "audio": 1519, "image": 6600}, "output": {"total": 6}, "kind": "live_usage", "server_ts": 1796847308514}
+{"n": 292, "client_id": 291, "client_ts": 1796847308454, "w": 1280, "h": 720, "bytes": 112561, "file": "frames/000292.jpg", "blur": 465.9, "blur_thr": 143.6, "sharp": true, "dark": false, "shift": 0.004, "keyframe": false, "kind": "frame", "server_ts": 1796847308699}
+{"sweep_id": "mxgkfbymil0vnd-1", "processed": 36, "dropped": 155, "books": 3, "items": 0, "seconds": 63.65985321998596, "kind": "live_inventory", "server_ts": 1796847308701}
+{"n": 292, "kind": "agent_frame", "server_ts": 1796847308730}
+{"n": 293, "client_id": 292, "client_ts": 1796847308856, "w": 1280, "h": 720, "bytes": 112090, "file": "frames/000293.jpg", "blur": 461.6, "blur_thr": 145.9, "sharp": true, "dark": false, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796847308903}
+{"n": 294, "client_id": 293, "client_ts": 1796847309054, "w": 1280, "h": 720, "bytes": 95990, "file": "frames/000294.jpg", "blur": 195.9, "blur_thr": 145.9, "sharp": true, "dark": false, "shift": 0.012, "keyframe": false, "kind": "frame", "server_ts": 1796847309096}
+{"who": "agent", "text": "Thank you, the ", "near_frame_n": 294, "kind": "transcript", "server_ts": 1796847309225}
+{"since_voice_ms": 1698, "kind": "agent_first_audio", "server_ts": 1796847309225}
+{"n": 295, "client_id": 294, "client_ts": 1796847309254, "w": 1280, "h": 720, "bytes": 76104, "file": "frames/000295.jpg", "blur": 80.2, "blur_thr": 129.7, "sharp": false, "dark": false, "shift": 0.034, "keyframe": false, "kind": "frame", "server_ts": 1796847309297}
+{"who": "agent", "text": "claim packet", "near_frame_n": 295, "kind": "transcript", "server_ts": 1796847309352}
+{"n": 296, "client_id": 295, "client_ts": 1796847309454, "w": 1280, "h": 720, "bytes": 102519, "file": "frames/000296.jpg", "blur": 274.5, "blur_thr": 129.7, "sharp": true, "dark": false, "shift": 0.025, "keyframe": false, "kind": "frame", "server_ts": 1796847309496}
+{"n": 297, "client_id": 296, "client_ts": 1796847309655, "w": 1280, "h": 720, "bytes": 83324, "file": "frames/000297.jpg", "blur": 127.0, "blur_thr": 126.1, "sharp": true, "dark": false, "shift": 0.034, "keyframe": false, "kind": "frame", "server_ts": 1796847309708}
+{"n": 297, "kind": "agent_frame", "server_ts": 1796847309760}
+{"n": 298, "client_id": 297, "client_ts": 1796847309855, "w": 1280, "h": 720, "bytes": 94053, "file": "frames/000298.jpg", "blur": 285.5, "blur_thr": 122.7, "sharp": true, "dark": false, "shift": 0.032, "keyframe": false, "kind": "frame", "server_ts": 1796847309901}
+{"n": 299, "client_id": 298, "client_ts": 1796847310055, "w": 1280, "h": 720, "bytes": 100218, "file": "frames/000299.jpg", "blur": 310.8, "blur_thr": 120.8, "sharp": true, "dark": false, "shift": 0.019, "keyframe": false, "kind": "frame", "server_ts": 1796847310105}
+{"who": "agent", "text": " is being prepared", "near_frame_n": 299, "kind": "transcript", "server_ts": 1796847310154}
+{"n": 300, "client_id": 299, "client_ts": 1796847310255, "w": 1280, "h": 720, "bytes": 109930, "file": "frames/000300.jpg", "blur": 408.1, "blur_thr": 120.8, "sharp": true, "dark": false, "shift": 0.007, "keyframe": false, "kind": "frame", "server_ts": 1796847310304}
+{"n": 301, "client_id": 300, "client_ts": 1796847310455, "w": 1280, "h": 720, "bytes": 114835, "file": "frames/000301.jpg", "blur": 461.5, "blur_thr": 122.7, "sharp": true, "dark": false, "shift": 0.006, "keyframe": false, "kind": "frame", "server_ts": 1796847310517}
+{"n": 302, "client_id": 301, "client_ts": 1796847310655, "w": 1280, "h": 720, "bytes": 118448, "file": "frames/000302.jpg", "blur": 478.1, "blur_thr": 123.8, "sharp": true, "dark": false, "shift": 0.005, "keyframe": false, "kind": "frame", "server_ts": 1796847310706}
+{"n": 302, "kind": "agent_frame", "server_ts": 1796847310742}
+{"who": "agent", "text": " now. It takes", "near_frame_n": 302, "kind": "transcript", "server_ts": 1796847311153}
+{"who": "agent", "text": " a few minutes,", "near_frame_n": 302, "kind": "transcript", "server_ts": 1796847312151}
+{"who": "agent", "text": " and I will read you a summary", "near_frame_n": 302, "kind": "transcript", "server_ts": 1796847313163}
+{"who": "agent", "text": " when it is ready;", "near_frame_n": 302, "kind": "transcript", "server_ts": 1796847314157}
+{"who": "agent", "text": " you can watch the progress", "near_frame_n": 302, "kind": "transcript", "server_ts": 1796847315161}
+{"who": "agent", "text": " on your screen.", "near_frame_n": 302, "kind": "transcript", "server_ts": 1796847316155}
+{"who": "agent", "text": " The sweep took", "near_frame_n": 302, "kind": "transcript", "server_ts": 1796847317154}
+{"who": "agent", "text": " sixty-five seconds.", "near_frame_n": 302, "kind": "transcript", "server_ts": 1796847318086}
+{"input": {"text": 3270, "audio": 1519, "image": 6600}, "output": {"audio": 290}, "kind": "live_usage", "server_ts": 1796847320759}
+{"client_ts": 1796848051397, "kind": "connect", "server_ts": 1796848051414}
+{"client_ts": 1796848156895, "kind": "connect", "server_ts": 1796848156903}
+{"client_ts": 1796848177040, "kind": "connect", "server_ts": 1796848177046}
+{"client_ts": 1796848195735, "kind": "connect", "server_ts": 1796848195741}
+{"client_ts": 1796848205388, "kind": "connect", "server_ts": 1796848205394}
+{"client_ts": 1796848280000, "kind": "connect", "server_ts": 1796848280012}
+{"client_ts": 1796848293287, "kind": "connect", "server_ts": 1796848293298}
+{"client_ts": 1796848302930, "kind": "connect", "server_ts": 1796848302941}
+{"client_ts": 1796848315168, "kind": "connect", "server_ts": 1796848315178}
+{"client_ts": 1796848349893, "kind": "connect", "server_ts": 1796848349902}
+{"client_ts": 1796848363578, "kind": "connect", "server_ts": 1796848363588}
+{"client_ts": 1796848387129, "kind": "connect", "server_ts": 1796848387140}
+{"client_ts": 1796848403590, "kind": "connect", "server_ts": 1796848403601}
+{"client_ts": 1796848419256, "kind": "connect", "server_ts": 1796848419266}
+{"client_ts": 1796848607629, "kind": "connect", "server_ts": 1796848607644}
+{"client_ts": 1796848643078, "kind": "connect", "server_ts": 1796848643090}
+{"client_ts": 1796848699413, "kind": "connect", "server_ts": 1796848699447}

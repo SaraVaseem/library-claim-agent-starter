@@ -1,0 +1,8 @@
+{"client_ts": 1796686347720, "kind": "connect", "server_ts": 1796686347726}
+{"model": "gemini-4-live", "kind": "agent_connected", "server_ts": 1796686503025}
+{"since_voice_ms": 1253, "kind": "agent_first_audio", "server_ts": 1796686518897}
+{"name": "set_locale", "args": {"country": "United States", "currency": "USD"}, "kind": "tool_call", "server_ts": 1796686528499}
+{"country": "United States", "currency": "USD", "kind": "locale", "server_ts": 1796686528499}
+{"since_voice_ms": 2079, "kind": "agent_first_audio", "server_ts": 1796686529285}
+{"name": "start_sweep", "args": {}, "kind": "tool_call", "server_ts": 1796686541787}
+{"since_voice_ms": 2066, "kind": "agent_first_audio", "server_ts": 1796686542376}

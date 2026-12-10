@@ -1,0 +1,1050 @@
+{
+  "session": "mxgjxyqim7lubd",
+  "books": [
+    {
+      "id": "b0001",
+      "track_id": 1,
+      "shelf": "S01",
+      "position": 2,
+      "sweep_order": 1,
+      "frame_ref": "frames/000010.jpg",
+      "box": [
+        549.8,
+        66.4,
+        639.6,
+        343.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": "spine_crops/b0001.png",
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "8 books seen level together (56 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0002",
+      "track_id": 2,
+      "shelf": "S01",
+      "position": 6,
+      "sweep_order": 2,
+      "frame_ref": "frames/000010.jpg",
+      "box": [
+        884.2,
+        104.7,
+        935.6,
+        340.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": "spine_crops/b0002.png",
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "8 books seen level together (56 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0003",
+      "track_id": 3,
+      "shelf": "S01",
+      "position": 8,
+      "sweep_order": 3,
+      "frame_ref": "frames/000010.jpg",
+      "box": [
+        957.3,
+        95.6,
+        1018.5,
+        337.2
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": "spine_crops/b0003.png",
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "8 books seen level together (56 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0004",
+      "track_id": 4,
+      "shelf": "S01",
+      "position": 3,
+      "sweep_order": 4,
+      "frame_ref": "frames/000010.jpg",
+      "box": [
+        627.7,
+        100.5,
+        680.9,
+        345.4
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "untang",
+        "ocr_crop": "spine_crops/b0004.png",
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "8 books seen level together (56 frame votes)",
+        "candidates": [
+          {
+            "title": "Untangled: Guiding Teenage Girls Through the Seven Transitions into Adulthood",
+            "authors": [
+              "Lisa Damour Ph.D."
+            ],
+            "publisher": "Ballantine Books",
+            "year": "2017",
+            "isbn": "9780553393071",
+            "asin": "0553393073",
+            "source": "amazon",
+            "match": {
+              "title": 80,
+              "author": 17,
+              "publisher": 38,
+              "coverage": 0.0,
+              "confidence": 0.482
+            },
+            "link": "https://www.amazon.com/dp/0553393073"
+          }
+        ],
+        "amazon_listing": {
+          "asin": "0553393073",
+          "domain": "amazon.com",
+          "title": "Untangled: Guiding Teenage Girls Through the Seven Transitions into Adulthood",
+          "isbn": "9780553393071",
+          "publisher": "Ballantine Books",
+          "year": "2017",
+          "format": null,
+          "dims": {
+            "height_cm": 20.32,
+            "width_cm": 13.21,
+            "thickness_cm": 2.03
+          },
+          "link": "https://www.amazon.com/dp/0553393073"
+        }
+      },
+      "review": [
+        "text read but no confident match: title not on spine (best 80)",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0005",
+      "track_id": 5,
+      "shelf": "S01",
+      "position": 7,
+      "sweep_order": 5,
+      "frame_ref": "frames/000010.jpg",
+      "box": [
+        925.4,
+        105.3,
+        966.1,
+        341.5
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": "spine_crops/b0005.png",
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "8 books seen level together (56 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0006",
+      "track_id": 6,
+      "shelf": "S01",
+      "position": 4,
+      "sweep_order": 6,
+      "frame_ref": "frames/000010.jpg",
+      "box": [
+        693.5,
+        86.5,
+        741.5,
+        345.8
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": "spine_crops/b0006.png",
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "8 books seen level together (56 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0007",
+      "track_id": 7,
+      "shelf": null,
+      "position": null,
+      "sweep_order": 7,
+      "frame_ref": "frames/000006.jpg",
+      "box": [
+        405.9,
+        526.7,
+        476.4,
+        718.9
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "Sie Serer",
+        "ocr_crop": "spine_crops/b0007.png",
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": null,
+        "candidates": []
+      },
+      "review": [
+        "text read but no confident match: no printed Amazon listing whose title appears on the spine",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0008",
+      "track_id": 8,
+      "shelf": "S01",
+      "position": 5,
+      "sweep_order": 8,
+      "frame_ref": "frames/000006.jpg",
+      "box": [
+        872.8,
+        215.4,
+        911.1,
+        450.2
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": "spine_crops/b0008.png",
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "8 books seen level together (56 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0009",
+      "track_id": 9,
+      "shelf": "S01",
+      "position": 1,
+      "sweep_order": 9,
+      "frame_ref": "frames/000010.jpg",
+      "box": [
+        469.2,
+        70.3,
+        544.3,
+        337.5
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": "spine_crops/b0009.png",
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "8 books seen level together (56 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0010",
+      "track_id": 10,
+      "shelf": "S02",
+      "position": 1,
+      "sweep_order": 10,
+      "frame_ref": "frames/000036.jpg",
+      "box": [
+        366.5,
+        191.5,
+        420.0,
+        455.7
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": "spine_crops/b0010.png",
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (80 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0011",
+      "track_id": 11,
+      "shelf": "S02",
+      "position": 4,
+      "sweep_order": 11,
+      "frame_ref": "frames/000036.jpg",
+      "box": [
+        512.0,
+        211.1,
+        568.1,
+        461.9
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": "spine_crops/b0011.png",
+        "sightings": 4,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (80 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0012",
+      "track_id": 12,
+      "shelf": "S02",
+      "position": 2,
+      "sweep_order": 12,
+      "frame_ref": "frames/000036.jpg",
+      "box": [
+        441.2,
+        183.3,
+        489.5,
+        457.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": "spine_crops/b0012.png",
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (80 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0013",
+      "track_id": 13,
+      "shelf": "S02",
+      "position": 3,
+      "sweep_order": 13,
+      "frame_ref": "frames/000036.jpg",
+      "box": [
+        478.9,
+        178.5,
+        529.6,
+        457.7
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": "spine_crops/b0013.png",
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (80 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0014",
+      "track_id": 14,
+      "shelf": "S02",
+      "position": 8,
+      "sweep_order": 14,
+      "frame_ref": "frames/000036.jpg",
+      "box": [
+        598.1,
+        238.5,
+        648.6,
+        458.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": "spine_crops/b0014.png",
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (80 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0015",
+      "track_id": 15,
+      "shelf": "S02",
+      "position": 6,
+      "sweep_order": 15,
+      "frame_ref": "frames/000036.jpg",
+      "box": [
+        551.9,
+        237.9,
+        605.0,
+        458.5
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": "spine_crops/b0015.png",
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (80 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0016",
+      "track_id": 16,
+      "shelf": "S02",
+      "position": 5,
+      "sweep_order": 16,
+      "frame_ref": "frames/000051.jpg",
+      "box": [
+        121.6,
+        0.0,
+        280.3,
+        656.7
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "1 2 1 1 1",
+        "ocr_crop": "spine_crops/b0016.png",
+        "sightings": 5,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (80 frame votes)",
+        "candidates": []
+      },
+      "review": [
+        "text read but no confident match: no printed Amazon listing whose title appears on the spine",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0017",
+      "track_id": 17,
+      "shelf": "S02",
+      "position": 7,
+      "sweep_order": 17,
+      "frame_ref": "frames/000043.jpg",
+      "box": [
+        530.7,
+        321.0,
+        637.1,
+        639.8
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": "spine_crops/b0017.png",
+        "sightings": 5,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (80 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0018",
+      "track_id": 18,
+      "shelf": "S02",
+      "position": 9,
+      "sweep_order": 18,
+      "frame_ref": "frames/000056.jpg",
+      "box": [
+        560.9,
+        0.0,
+        716.1,
+        708.2
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "SECRETS OF DIVINE LOVE A Spiritual Journey into the Heart 0f Islam",
+        "ocr_crop": "spine_crops/b0018.png",
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (80 frame votes)",
+        "candidates": [
+          {
+            "title": "Secrets of Divine Love: A Spiritual Journey into the Heart of Islam",
+            "authors": [
+              "A. Helwa"
+            ],
+            "publisher": "Naulit Publishing House",
+            "year": "2020",
+            "isbn": "9781734231205",
+            "asin": "1734231203",
+            "source": "amazon",
+            "match": {
+              "title": 100,
+              "author": 60,
+              "publisher": 40,
+              "coverage": 0.36,
+              "confidence": 0.773
+            },
+            "link": "https://www.amazon.com/dp/1734231203"
+          },
+          {
+            "title": "Secrets of Divine Love Journal: Insightful Reflections that Inspire Hope and Revive Faith (Studying Qur'an & Hadith)",
+            "authors": [
+              "A. Helwa"
+            ],
+            "publisher": "Naulit Publishing House",
+            "year": "2022",
+            "isbn": "9781734231274",
+            "asin": "1734231270",
+            "source": "amazon",
+            "match": {
+              "title": 89,
+              "author": 60,
+              "publisher": 40,
+              "coverage": 0.36,
+              "confidence": 0.712
+            },
+            "link": "https://www.amazon.com/dp/1734231270"
+          }
+        ],
+        "amazon_listing": {
+          "asin": "1734231203",
+          "domain": "amazon.com",
+          "title": "Secrets of Divine Love: A Spiritual Journey into the Heart of Islam",
+          "isbn": "9781734231205",
+          "publisher": "Naulit Publishing House",
+          "year": "2020",
+          "format": null,
+          "dims": {
+            "height_cm": 22.86,
+            "width_cm": 15.24,
+            "thickness_cm": 2.46
+          },
+          "link": "https://www.amazon.com/dp/1734231203"
+        }
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "text read but no confident match: no author on spine and 2 different books share this title (helwa)",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0019",
+      "track_id": 19,
+      "shelf": "S02",
+      "position": 11,
+      "sweep_order": 19,
+      "frame_ref": "frames/000056.jpg",
+      "box": [
+        841.6,
+        8.7,
+        1011.9,
+        718.7
+      ],
+      "status": "identified",
+      "title": "The End of White World Supremacy",
+      "author": "Malcolm X",
+      "publisher": null,
+      "edition": "unknown",
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": 0.838,
+      "evidence": {
+        "ocr_text": "THE WAY OF SUFI CHIVAI Ialcolm X The End of White World Su",
+        "ocr_crop": "spine_crops/b0019.png",
+        "sightings": 2,
+        "sources": [
+          {
+            "url": "https://www.amazon.com/dp/1628728299",
+            "api_request": "https://api.scraperapi.com/structured/amazon/product?asin=1628728299&country_code=us&tld=com",
+            "retrieved_at": "2026-12-09T20:08:33.265581+00:00"
+          }
+        ],
+        "shelf_basis": "11 books seen level together (80 frame votes)",
+        "candidates": [
+          {
+            "title": "The End of White World Supremacy: Four Speeches",
+            "authors": [
+              "Malcolm X"
+            ],
+            "publisher": "Arcade",
+            "year": "2020",
+            "isbn": "9781628728293",
+            "asin": "1628728299",
+            "source": "amazon",
+            "match": {
+              "title": 88,
+              "author": 89,
+              "publisher": 36,
+              "coverage": 0.67,
+              "confidence": 0.838
+            },
+            "link": "https://www.amazon.com/dp/1628728299"
+          }
+        ],
+        "amazon_listing": {
+          "asin": "1628728299",
+          "domain": "amazon.com",
+          "title": "The End of White World Supremacy: Four Speeches",
+          "isbn": "9781628728293",
+          "publisher": "Arcade",
+          "year": "2020",
+          "format": null,
+          "dims": {
+            "height_cm": 20.32,
+            "width_cm": 12.7,
+            "thickness_cm": 1.27
+          },
+          "link": "https://www.amazon.com/dp/1628728299"
+        },
+        "edition_basis": null,
+        "identified_by": "title and author on the spine"
+      },
+      "review": [
+        "edition not settled: ISBN left empty",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0020",
+      "track_id": 20,
+      "shelf": "S02",
+      "position": 10,
+      "sweep_order": 20,
+      "frame_ref": "frames/000056.jpg",
+      "box": [
+        687.8,
+        0.0,
+        865.1,
+        716.8
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "14 MPASS HOME MARWA",
+        "ocr_crop": "spine_crops/b0020.png",
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (80 frame votes)",
+        "candidates": []
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "text read but no confident match: no printed Amazon listing whose title appears on the spine",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0021",
+      "track_id": 21,
+      "shelf": "S03",
+      "position": 1,
+      "sweep_order": 21,
+      "frame_ref": "frames/000069.jpg",
+      "box": [
+        677.3,
+        0.0,
+        815.4,
+        712.4
+      ],
+      "status": "identified",
+      "title": "Why Has Nobody Told Me This Before?",
+      "author": "Chinese Edition by  Dr.Julie Smith",
+      "publisher": null,
+      "edition": "unknown",
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": 0.983,
+      "evidence": {
+        "ocr_text": "y Has Nobody Told Me This Before? DR JULIE SMITH",
+        "ocr_crop": "spine_crops/b0021.png",
+        "sightings": 2,
+        "sources": [
+          {
+            "url": "https://www.amazon.com/dp/7521744454",
+            "api_request": "https://api.scraperapi.com/structured/amazon/product?asin=7521744454&country_code=us&tld=com",
+            "retrieved_at": "2026-12-09T20:08:30.679654+00:00"
+          }
+        ],
+        "shelf_basis": "2 books seen level together (2 frame votes)",
+        "candidates": [
+          {
+            "title": "Why Has Nobody Told Me This Before? (Chinese Edition)",
+            "authors": [
+              "Chinese Edition by  Dr.Julie Smith"
+            ],
+            "publisher": "CITIC Press Corporation",
+            "year": "2022",
+            "isbn": "9787521744453",
+            "asin": "7521744454",
+            "source": "amazon",
+            "match": {
+              "title": 97,
+              "author": 100,
+              "publisher": 44,
+              "coverage": 1.0,
+              "confidence": 0.983
+            },
+            "link": "https://www.amazon.com/dp/7521744454"
+          },
+          {
+            "title": "Why Has Nobody Told Me This Before?: An International Bestselling Guide to Mental Health and Emotional Resilience from a Clinical Psychologist",
+            "authors": [
+              "Julie Smith"
+            ],
+            "publisher": "HarperOne",
+            "year": "2022",
+            "isbn": "9780063227934",
+            "asin": "0063227932",
+            "source": "amazon",
+            "match": {
+              "title": 97,
+              "author": 100,
+              "publisher": 40,
+              "coverage": 0.89,
+              "confidence": 0.961
+            },
+            "link": "https://www.amazon.com/dp/0063227932"
+          }
+        ],
+        "amazon_listing": {
+          "asin": "7521744454",
+          "domain": "amazon.com",
+          "title": "Why Has Nobody Told Me This Before? (Chinese Edition)",
+          "isbn": "9787521744453",
+          "publisher": "CITIC Press Corporation",
+          "year": "2022",
+          "format": null,
+          "dims": {
+            "height_cm": 21.01,
+            "width_cm": 14.71,
+            "thickness_cm": 1.7
+          },
+          "link": "https://www.amazon.com/dp/7521744454"
+        },
+        "edition_basis": null,
+        "identified_by": "title and author on the spine"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "edition not settled: ISBN left empty",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0022",
+      "track_id": 22,
+      "shelf": "S03",
+      "position": 2,
+      "sweep_order": 22,
+      "frame_ref": "frames/000069.jpg",
+      "box": [
+        791.7,
+        0.0,
+        927.4,
+        713.3
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "G#D in the Qur'an JACK Miles",
+        "ocr_crop": "spine_crops/b0022.png",
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "2 books seen level together (2 frame votes)",
+        "candidates": [
+          {
+            "title": "The Qur'an (Oxford World's Classics)",
+            "authors": [
+              "M. A. S. Abdel Haleem"
+            ],
+            "publisher": "Oxford University Press",
+            "year": "2008",
+            "isbn": "9780199535958",
+            "asin": "0199535957",
+            "source": "amazon",
+            "match": {
+              "title": 100,
+              "author": 44,
+              "publisher": 29,
+              "coverage": 0.5,
+              "confidence": 0.761
+            },
+            "link": "https://www.amazon.com/dp/0199535957"
+          },
+          {
+            "title": "Reading the Qur'an: Structure, Coherence and Rhetorical Features",
+            "authors": [
+              "Muhammad Abdel Haleem"
+            ],
+            "publisher": "I.B. Tauris",
+            "year": "2026",
+            "isbn": "9780755657445",
+            "asin": "0755657446",
+            "source": "amazon",
+            "match": {
+              "title": 85,
+              "author": 44,
+              "publisher": 44,
+              "coverage": 0.5,
+              "confidence": 0.678
+            },
+            "link": "https://www.amazon.com/dp/0755657446"
+          }
+        ],
+        "amazon_listing": {
+          "asin": "0199535957",
+          "domain": "amazon.com",
+          "title": "The Qur'an (Oxford World's Classics)",
+          "isbn": "9780199535958",
+          "publisher": "Oxford University Press",
+          "year": "2008",
+          "format": null,
+          "dims": {
+            "height_cm": 19.71,
+            "width_cm": 12.9,
+            "thickness_cm": 2.31
+          },
+          "link": "https://www.amazon.com/dp/0199535957"
+        }
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "text read but no confident match: no author on spine and only one listing matches the title",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    }
+  ],
+  "identified": 2,
+  "unidentified": 20,
+  "with_isbn": 0,
+  "with_dimensions": 0,
+  "frames_with_scale": 0,
+  "needs_review": 22,
+  "shelf_run": {
+    "known_m": 0.0,
+    "books_with_thickness": 0,
+    "books_filled_with_median": 22,
+    "median_thickness_cm": null,
+    "estimated_total_m": 0.0,
+    "by_source": {}
+  },
+  "api_requests": 14
+}

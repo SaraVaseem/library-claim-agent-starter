@@ -32,7 +32,6 @@ dist/
 Thumbs.db
 
 # Application data
-backend/sessions/
 uploads/
 temp/
 tmp/

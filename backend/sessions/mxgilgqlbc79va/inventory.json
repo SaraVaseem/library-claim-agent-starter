@@ -1,0 +1,432 @@
+{
+  "books": [
+    {
+      "id": "b0001",
+      "frame_ref": "frames/000101.jpg",
+      "status": "unidentified",
+      "track_id": 26,
+      "box": [
+        625.1,
+        147.9,
+        793.0,
+        636.3
+      ],
+      "live": true
+    },
+    {
+      "id": "b0002",
+      "frame_ref": "frames/000108.jpg",
+      "status": "unidentified",
+      "track_id": 21,
+      "box": [
+        418.4,
+        34.0,
+        604.5,
+        678.8
+      ],
+      "live": true
+    },
+    {
+      "id": "b0003",
+      "frame_ref": "frames/000133.jpg",
+      "status": "unidentified",
+      "track_id": 70,
+      "box": [
+        164.2,
+        64.1,
+        344.3,
+        591.0
+      ],
+      "live": true
+    },
+    {
+      "id": "b0004",
+      "frame_ref": "frames/000141.jpg",
+      "status": "unidentified",
+      "track_id": 77,
+      "box": [
+        541.4,
+        0.0,
+        736.9,
+        646.4
+      ],
+      "live": true
+    },
+    {
+      "id": "b0005",
+      "frame_ref": "frames/000166.jpg",
+      "status": "unidentified",
+      "track_id": 72,
+      "box": [
+        456.1,
+        127.1,
+        647.9,
+        681.3
+      ],
+      "live": true
+    },
+    {
+      "id": "b0006",
+      "frame_ref": "frames/000173.jpg",
+      "status": "unidentified",
+      "track_id": 73,
+      "box": [
+        274.9,
+        135.1,
+        441.7,
+        711.8
+      ],
+      "live": true
+    },
+    {
+      "id": "b0007",
+      "frame_ref": "frames/000166.jpg",
+      "status": "unidentified",
+      "track_id": 76,
+      "box": [
+        368.8,
+        120.5,
+        545.9,
+        677.8
+      ],
+      "live": true
+    },
+    {
+      "id": "b0008",
+      "frame_ref": "frames/000310.jpg",
+      "status": "unidentified",
+      "track_id": 120,
+      "box": [
+        81.9,
+        0.0,
+        378.0,
+        705.3
+      ],
+      "live": true
+    },
+    {
+      "id": "b0009",
+      "frame_ref": "frames/000310.jpg",
+      "status": "unidentified",
+      "track_id": 121,
+      "box": [
+        379.0,
+        0.0,
+        769.1,
+        709.2
+      ],
+      "live": true
+    },
+    {
+      "id": "b0010",
+      "frame_ref": "frames/000318.jpg",
+      "status": "unidentified",
+      "track_id": 132,
+      "box": [
+        854.5,
+        7.3,
+        1110.0,
+        711.3
+      ],
+      "live": true
+    },
+    {
+      "id": "b0011",
+      "frame_ref": "frames/000326.jpg",
+      "status": "unidentified",
+      "track_id": 103,
+      "box": [
+        877.8,
+        15.1,
+        1247.0,
+        693.2
+      ],
+      "live": true
+    },
+    {
+      "id": "b0012",
+      "frame_ref": "frames/000398.jpg",
+      "status": "unidentified",
+      "track_id": 147,
+      "box": [
+        0.0,
+        0.0,
+        299.7,
+        704.4
+      ],
+      "live": true
+    },
+    {
+      "id": "b0013",
+      "frame_ref": "frames/000407.jpg",
+      "status": "unidentified",
+      "track_id": 146,
+      "box": [
+        774.6,
+        32.7,
+        1080.5,
+        706.9
+      ],
+      "live": true
+    },
+    {
+      "id": "b0014",
+      "frame_ref": "frames/000414.jpg",
+      "status": "unidentified",
+      "track_id": 150,
+      "box": [
+        1065.9,
+        42.3,
+        1280.0,
+        713.2
+      ],
+      "live": true
+    },
+    {
+      "id": "b0015",
+      "frame_ref": "frames/000414.jpg",
+      "status": "unidentified",
+      "track_id": 151,
+      "box": [
+        952.4,
+        122.4,
+        1166.7,
+        697.3
+      ],
+      "live": true
+    },
+    {
+      "id": "b0016",
+      "frame_ref": "frames/000447.jpg",
+      "status": "unidentified",
+      "track_id": 159,
+      "box": [
+        476.8,
+        70.0,
+        925.2,
+        594.2
+      ],
+      "live": true
+    },
+    {
+      "id": "b0017",
+      "frame_ref": "frames/000455.jpg",
+      "status": "unidentified",
+      "track_id": 163,
+      "box": [
+        18.1,
+        9.5,
+        367.2,
+        632.6
+      ],
+      "live": true
+    },
+    {
+      "id": "b0018",
+      "frame_ref": "frames/000455.jpg",
+      "status": "unidentified",
+      "track_id": 164,
+      "box": [
+        364.5,
+        25.4,
+        657.6,
+        627.9
+      ],
+      "live": true
+    },
+    {
+      "id": "b0019",
+      "frame_ref": "frames/000528.jpg",
+      "status": "unidentified",
+      "track_id": 188,
+      "box": [
+        686.2,
+        51.6,
+        934.4,
+        706.7
+      ],
+      "live": true
+    },
+    {
+      "id": "b0020",
+      "frame_ref": "frames/000528.jpg",
+      "status": "unidentified",
+      "track_id": 189,
+      "box": [
+        502.1,
+        17.7,
+        691.2,
+        708.0
+      ],
+      "live": true
+    },
+    {
+      "id": "b0021",
+      "frame_ref": "frames/000553.jpg",
+      "status": "unidentified",
+      "track_id": 183,
+      "box": [
+        219.2,
+        13.7,
+        421.2,
+        704.5
+      ],
+      "live": true
+    },
+    {
+      "id": "b0022",
+      "frame_ref": "frames/000608.jpg",
+      "status": "unidentified",
+      "track_id": 196,
+      "box": [
+        690.3,
+        27.1,
+        929.4,
+        710.8
+      ],
+      "live": true
+    },
+    {
+      "id": "b0023",
+      "frame_ref": "frames/000625.jpg",
+      "status": "unidentified",
+      "track_id": 197,
+      "box": [
+        794.7,
+        24.7,
+        962.1,
+        671.7
+      ],
+      "live": true
+    },
+    {
+      "id": "b0024",
+      "frame_ref": "frames/000600.jpg",
+      "status": "unidentified",
+      "track_id": 199,
+      "box": [
+        876.0,
+        168.7,
+        1201.0,
+        710.4
+      ],
+      "live": true
+    },
+    {
+      "id": "b0025",
+      "frame_ref": "frames/000625.jpg",
+      "status": "unidentified",
+      "track_id": 192,
+      "box": [
+        632.1,
+        10.5,
+        866.2,
+        699.0
+      ],
+      "live": true
+    }
+  ],
+  "items": [
+    {
+      "id": "i0001",
+      "frame_ref": "frames/000367.jpg",
+      "status": "unpriced",
+      "category": "decor",
+      "label": "vase",
+      "description": "vase",
+      "confidence": 0.937,
+      "track_id": 148,
+      "box": [
+        333.1,
+        83.6,
+        838.4,
+        684.0
+      ],
+      "live": true
+    },
+    {
+      "id": "i0002",
+      "frame_ref": "frames/000390.jpg",
+      "status": "unpriced",
+      "category": "decor",
+      "label": "vase",
+      "description": "vase",
+      "confidence": 0.916,
+      "track_id": 151,
+      "box": [
+        176.4,
+        215.8,
+        491.3,
+        587.7
+      ],
+      "live": true
+    },
+    {
+      "id": "i0003",
+      "frame_ref": "frames/000883.jpg",
+      "status": "unpriced",
+      "category": "electronics",
+      "label": "laptop",
+      "description": "laptop",
+      "confidence": 0.964,
+      "track_id": 272,
+      "box": [
+        369.6,
+        163.1,
+        1100.3,
+        700.1
+      ],
+      "live": true
+    },
+    {
+      "id": "i0004",
+      "frame_ref": "frames/000875.jpg",
+      "status": "unpriced",
+      "category": "furniture",
+      "label": "chair",
+      "description": "chair",
+      "confidence": 0.813,
+      "track_id": 268,
+      "box": [
+        26.0,
+        108.7,
+        416.3,
+        703.6
+      ],
+      "live": true
+    },
+    {
+      "id": "i0005",
+      "frame_ref": "frames/001173.jpg",
+      "status": "unpriced",
+      "category": "furniture",
+      "label": "couch",
+      "description": "couch",
+      "confidence": 0.95,
+      "track_id": 298,
+      "box": [
+        21.6,
+        380.4,
+        1280.0,
+        716.5
+      ],
+      "live": true
+    }
+  ],
+  "review": [],
+  "notes": [
+    {
+      "id": "n0001",
+      "text": "It's a print",
+      "near_frame_n": 1430,
+      "during_sweep": true,
+      "kind": "print",
+      "scope": "this_item"
+    }
+  ],
+  "n": {
+    "b": 25,
+    "i": 5,
+    "n": 1
+  }
+}

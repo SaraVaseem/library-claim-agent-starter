@@ -1,0 +1,7 @@
+{
+  "spines": [],
+  "books": 0,
+  "read": 0,
+  "failed": true,
+  "reason": "read_spines failed: exit 1: AttributeError: module 'spine_ocr' has no attribute 'good'"
+}

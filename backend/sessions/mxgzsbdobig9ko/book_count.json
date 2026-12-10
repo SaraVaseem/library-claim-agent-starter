@@ -1,0 +1,7547 @@
+{
+  "session": "mxgzsbdobig9ko",
+  "sweep": 1,
+  "method": "botsort",
+  "model": "yolo26x.pt",
+  "imgsz": 640,
+  "frames_used": 198,
+  "frames_in_sweep": 1012,
+  "fps": 1.0,
+  "tracker": {
+    "tracker_type": "botsort",
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "track_buffer": 6,
+    "match_thresh": 0.8,
+    "fuse_score": true,
+    "gmc_method": "sparseOptFlow",
+    "proximity_thresh": 0.5,
+    "appearance_thresh": 0.8,
+    "with_reid": false,
+    "model": "auto"
+  },
+  "min_hits": 2,
+  "tracks": 83,
+  "books_by_min_hits": {
+    "1": 83,
+    "2": 71,
+    "3": 62,
+    "5": 39
+  },
+  "total_books": 71,
+  "seen_whole_at_least_once": 37,
+  "edge_only": 34,
+  "track_seconds": 218.4,
+  "books": [
+    {
+      "id": 1,
+      "track": 2,
+      "n_sightings": 2,
+      "edge_only": false,
+      "max_conf": 0.439,
+      "best": {
+        "n": 24,
+        "file": "frames/000024.jpg",
+        "box": [
+          135.7,
+          62.5,
+          195.6,
+          325.3
+        ]
+      },
+      "sightings": [
+        {
+          "n": 18,
+          "file": "frames/000018.jpg",
+          "box": [
+            393.4,
+            197.4,
+            425.5,
+            370.2
+          ],
+          "conf": 0.434,
+          "edge": false,
+          "sharp": false,
+          "track": 2
+        },
+        {
+          "n": 24,
+          "file": "frames/000024.jpg",
+          "box": [
+            135.7,
+            62.5,
+            195.6,
+            325.3
+          ],
+          "conf": 0.439,
+          "edge": false,
+          "sharp": false,
+          "track": 2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "track": 3,
+      "n_sightings": 2,
+      "edge_only": false,
+      "max_conf": 0.485,
+      "best": {
+        "n": 29,
+        "file": "frames/000029.jpg",
+        "box": [
+          125.0,
+          121.4,
+          200.3,
+          416.8
+        ]
+      },
+      "sightings": [
+        {
+          "n": 18,
+          "file": "frames/000018.jpg",
+          "box": [
+            439.6,
+            195.8,
+            470.9,
+            375.2
+          ],
+          "conf": 0.362,
+          "edge": false,
+          "sharp": false,
+          "track": 3
+        },
+        {
+          "n": 29,
+          "file": "frames/000029.jpg",
+          "box": [
+            125.0,
+            121.4,
+            200.3,
+            416.8
+          ],
+          "conf": 0.485,
+          "edge": false,
+          "sharp": true,
+          "track": 3
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "track": 6,
+      "n_sightings": 2,
+      "edge_only": false,
+      "max_conf": 0.551,
+      "best": {
+        "n": 29,
+        "file": "frames/000029.jpg",
+        "box": [
+          178.6,
+          131.9,
+          255.3,
+          429.0
+        ]
+      },
+      "sightings": [
+        {
+          "n": 18,
+          "file": "frames/000018.jpg",
+          "box": [
+            487.6,
+            214.1,
+            524.4,
+            377.3
+          ],
+          "conf": 0.341,
+          "edge": false,
+          "sharp": false,
+          "track": 6
+        },
+        {
+          "n": 29,
+          "file": "frames/000029.jpg",
+          "box": [
+            178.6,
+            131.9,
+            255.3,
+            429.0
+          ],
+          "conf": 0.551,
+          "edge": false,
+          "sharp": true,
+          "track": 6
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "track": 20,
+      "n_sightings": 9,
+      "edge_only": false,
+      "max_conf": 0.832,
+      "best": {
+        "n": 39,
+        "file": "frames/000039.jpg",
+        "box": [
+          14.7,
+          75.0,
+          195.9,
+          665.4
+        ]
+      },
+      "sightings": [
+        {
+          "n": 34,
+          "file": "frames/000034.jpg",
+          "box": [
+            95.1,
+            247.2,
+            228.0,
+            688.4
+          ],
+          "conf": 0.735,
+          "edge": false,
+          "sharp": false,
+          "track": 20
+        },
+        {
+          "n": 39,
+          "file": "frames/000039.jpg",
+          "box": [
+            14.7,
+            75.0,
+            195.9,
+            665.4
+          ],
+          "conf": 0.54,
+          "edge": false,
+          "sharp": true,
+          "track": 20
+        },
+        {
+          "n": 46,
+          "file": "frames/000046.jpg",
+          "box": [
+            0.0,
+            98.6,
+            404.2,
+            615.3
+          ],
+          "conf": 0.832,
+          "edge": true,
+          "sharp": true,
+          "track": 20
+        },
+        {
+          "n": 51,
+          "file": "frames/000051.jpg",
+          "box": [
+            0.0,
+            72.2,
+            283.4,
+            673.4
+          ],
+          "conf": 0.818,
+          "edge": true,
+          "sharp": true,
+          "track": 20
+        },
+        {
+          "n": 56,
+          "file": "frames/000056.jpg",
+          "box": [
+            0.0,
+            49.2,
+            190.8,
+            701.0
+          ],
+          "conf": 0.756,
+          "edge": true,
+          "sharp": true,
+          "track": 20
+        },
+        {
+          "n": 62,
+          "file": "frames/000062.jpg",
+          "box": [
+            0.0,
+            15.1,
+            184.7,
+            698.4
+          ],
+          "conf": 0.749,
+          "edge": true,
+          "sharp": true,
+          "track": 20
+        },
+        {
+          "n": 73,
+          "file": "frames/000073.jpg",
+          "box": [
+            0.0,
+            88.7,
+            258.9,
+            720.0
+          ],
+          "conf": 0.76,
+          "edge": true,
+          "sharp": true,
+          "track": 20
+        },
+        {
+          "n": 78,
+          "file": "frames/000078.jpg",
+          "box": [
+            7.9,
+            1.7,
+            257.4,
+            707.5
+          ],
+          "conf": 0.784,
+          "edge": true,
+          "sharp": true,
+          "track": 20
+        },
+        {
+          "n": 84,
+          "file": "frames/000084.jpg",
+          "box": [
+            48.1,
+            31.9,
+            279.5,
+            720.0
+          ],
+          "conf": 0.819,
+          "edge": true,
+          "sharp": true,
+          "track": 20
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "track": 22,
+      "n_sightings": 6,
+      "edge_only": false,
+      "max_conf": 0.855,
+      "best": {
+        "n": 46,
+        "file": "frames/000046.jpg",
+        "box": [
+          213.2,
+          106.6,
+          694.3,
+          647.6
+        ]
+      },
+      "sightings": [
+        {
+          "n": 34,
+          "file": "frames/000034.jpg",
+          "box": [
+            210.8,
+            228.7,
+            345.5,
+            685.8
+          ],
+          "conf": 0.714,
+          "edge": false,
+          "sharp": false,
+          "track": 22
+        },
+        {
+          "n": 39,
+          "file": "frames/000039.jpg",
+          "box": [
+            179.0,
+            20.5,
+            347.7,
+            656.9
+          ],
+          "conf": 0.5,
+          "edge": false,
+          "sharp": true,
+          "track": 22
+        },
+        {
+          "n": 46,
+          "file": "frames/000046.jpg",
+          "box": [
+            213.2,
+            106.6,
+            694.3,
+            647.6
+          ],
+          "conf": 0.83,
+          "edge": false,
+          "sharp": true,
+          "track": 22
+        },
+        {
+          "n": 51,
+          "file": "frames/000051.jpg",
+          "box": [
+            353.5,
+            93.7,
+            700.4,
+            704.6
+          ],
+          "conf": 0.833,
+          "edge": false,
+          "sharp": true,
+          "track": 22
+        },
+        {
+          "n": 56,
+          "file": "frames/000056.jpg",
+          "box": [
+            403.5,
+            59.7,
+            652.7,
+            720.0
+          ],
+          "conf": 0.852,
+          "edge": true,
+          "sharp": true,
+          "track": 22
+        },
+        {
+          "n": 62,
+          "file": "frames/000062.jpg",
+          "box": [
+            437.9,
+            21.1,
+            649.3,
+            710.6
+          ],
+          "conf": 0.855,
+          "edge": false,
+          "sharp": true,
+          "track": 22
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "track": 42,
+      "n_sightings": 3,
+      "edge_only": false,
+      "max_conf": 0.865,
+      "best": {
+        "n": 62,
+        "file": "frames/000062.jpg",
+        "box": [
+          702.5,
+          26.4,
+          814.6,
+          711.0
+        ]
+      },
+      "sightings": [
+        {
+          "n": 51,
+          "file": "frames/000051.jpg",
+          "box": [
+            720.7,
+            22.1,
+            852.3,
+            720.0
+          ],
+          "conf": 0.815,
+          "edge": true,
+          "sharp": true,
+          "track": 42
+        },
+        {
+          "n": 56,
+          "file": "frames/000056.jpg",
+          "box": [
+            693.8,
+            43.3,
+            810.5,
+            720.0
+          ],
+          "conf": 0.865,
+          "edge": true,
+          "sharp": true,
+          "track": 42
+        },
+        {
+          "n": 62,
+          "file": "frames/000062.jpg",
+          "box": [
+            702.5,
+            26.4,
+            814.6,
+            711.0
+          ],
+          "conf": 0.79,
+          "edge": false,
+          "sharp": true,
+          "track": 42
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "track": 43,
+      "n_sightings": 3,
+      "edge_only": false,
+      "max_conf": 0.84,
+      "best": {
+        "n": 62,
+        "file": "frames/000062.jpg",
+        "box": [
+          963.4,
+          204.9,
+          1224.2,
+          710.0
+        ]
+      },
+      "sightings": [
+        {
+          "n": 51,
+          "file": "frames/000051.jpg",
+          "box": [
+            987.1,
+            196.3,
+            1268.2,
+            720.0
+          ],
+          "conf": 0.833,
+          "edge": true,
+          "sharp": true,
+          "track": 43
+        },
+        {
+          "n": 56,
+          "file": "frames/000056.jpg",
+          "box": [
+            957.2,
+            221.2,
+            1222.2,
+            719.9
+          ],
+          "conf": 0.84,
+          "edge": true,
+          "sharp": true,
+          "track": 43
+        },
+        {
+          "n": 62,
+          "file": "frames/000062.jpg",
+          "box": [
+            963.4,
+            204.9,
+            1224.2,
+            710.0
+          ],
+          "conf": 0.82,
+          "edge": false,
+          "sharp": true,
+          "track": 43
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "track": 44,
+      "n_sightings": 3,
+      "edge_only": false,
+      "max_conf": 0.814,
+      "best": {
+        "n": 62,
+        "file": "frames/000062.jpg",
+        "box": [
+          763.4,
+          66.7,
+          916.3,
+          709.4
+        ]
+      },
+      "sightings": [
+        {
+          "n": 51,
+          "file": "frames/000051.jpg",
+          "box": [
+            783.0,
+            70.4,
+            957.5,
+            720.0
+          ],
+          "conf": 0.793,
+          "edge": true,
+          "sharp": true,
+          "track": 44
+        },
+        {
+          "n": 56,
+          "file": "frames/000056.jpg",
+          "box": [
+            754.1,
+            86.2,
+            914.3,
+            720.0
+          ],
+          "conf": 0.814,
+          "edge": true,
+          "sharp": true,
+          "track": 44
+        },
+        {
+          "n": 62,
+          "file": "frames/000062.jpg",
+          "box": [
+            763.4,
+            66.7,
+            916.3,
+            709.4
+          ],
+          "conf": 0.786,
+          "edge": false,
+          "sharp": true,
+          "track": 44
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "track": 45,
+      "n_sightings": 8,
+      "edge_only": false,
+      "max_conf": 0.868,
+      "best": {
+        "n": 78,
+        "file": "frames/000078.jpg",
+        "box": [
+          663.2,
+          13.3,
+          935.2,
+          695.0
+        ]
+      },
+      "sightings": [
+        {
+          "n": 51,
+          "file": "frames/000051.jpg",
+          "box": [
+            620.4,
+            60.8,
+            772.9,
+            720.0
+          ],
+          "conf": 0.801,
+          "edge": true,
+          "sharp": true,
+          "track": 45
+        },
+        {
+          "n": 56,
+          "file": "frames/000056.jpg",
+          "box": [
+            595.1,
+            79.0,
+            731.5,
+            720.0
+          ],
+          "conf": 0.788,
+          "edge": true,
+          "sharp": true,
+          "track": 45
+        },
+        {
+          "n": 62,
+          "file": "frames/000062.jpg",
+          "box": [
+            605.9,
+            71.1,
+            736.1,
+            712.2
+          ],
+          "conf": 0.799,
+          "edge": false,
+          "sharp": true,
+          "track": 45
+        },
+        {
+          "n": 67,
+          "file": "frames/000067.jpg",
+          "box": [
+            495.6,
+            171.7,
+            825.3,
+            663.9
+          ],
+          "conf": 0.843,
+          "edge": false,
+          "sharp": true,
+          "track": 45
+        },
+        {
+          "n": 73,
+          "file": "frames/000073.jpg",
+          "box": [
+            595.4,
+            106.8,
+            857.0,
+            678.3
+          ],
+          "conf": 0.863,
+          "edge": false,
+          "sharp": true,
+          "track": 45
+        },
+        {
+          "n": 78,
+          "file": "frames/000078.jpg",
+          "box": [
+            663.2,
+            13.3,
+            935.2,
+            695.0
+          ],
+          "conf": 0.868,
+          "edge": false,
+          "sharp": true,
+          "track": 45
+        },
+        {
+          "n": 84,
+          "file": "frames/000084.jpg",
+          "box": [
+            694.5,
+            55.3,
+            958.8,
+            720.0
+          ],
+          "conf": 0.83,
+          "edge": true,
+          "sharp": true,
+          "track": 45
+        },
+        {
+          "n": 90,
+          "file": "frames/000090.jpg",
+          "box": [
+            655.1,
+            0.0,
+            1229.0,
+            720.0
+          ],
+          "conf": 0.488,
+          "edge": true,
+          "sharp": false,
+          "track": 45
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "track": 46,
+      "n_sightings": 3,
+      "edge_only": false,
+      "max_conf": 0.841,
+      "best": {
+        "n": 62,
+        "file": "frames/000062.jpg",
+        "box": [
+          864.1,
+          58.0,
+          1018.2,
+          707.6
+        ]
+      },
+      "sightings": [
+        {
+          "n": 51,
+          "file": "frames/000051.jpg",
+          "box": [
+            881.7,
+            54.5,
+            1059.5,
+            720.0
+          ],
+          "conf": 0.784,
+          "edge": true,
+          "sharp": true,
+          "track": 46
+        },
+        {
+          "n": 56,
+          "file": "frames/000056.jpg",
+          "box": [
+            855.9,
+            74.6,
+            1016.1,
+            718.7
+          ],
+          "conf": 0.841,
+          "edge": true,
+          "sharp": true,
+          "track": 46
+        },
+        {
+          "n": 62,
+          "file": "frames/000062.jpg",
+          "box": [
+            864.1,
+            58.0,
+            1018.2,
+            707.6
+          ],
+          "conf": 0.809,
+          "edge": false,
+          "sharp": true,
+          "track": 46
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "track": 47,
+      "n_sightings": 3,
+      "edge_only": true,
+      "max_conf": 0.699,
+      "best": {
+        "n": 56,
+        "file": "frames/000056.jpg",
+        "box": [
+          171.5,
+          8.2,
+          439.1,
+          720.0
+        ]
+      },
+      "sightings": [
+        {
+          "n": 51,
+          "file": "frames/000051.jpg",
+          "box": [
+            271.1,
+            12.6,
+            474.0,
+            720.0
+          ],
+          "conf": 0.648,
+          "edge": true,
+          "sharp": true,
+          "track": 47
+        },
+        {
+          "n": 56,
+          "file": "frames/000056.jpg",
+          "box": [
+            171.5,
+            8.2,
+            439.1,
+            720.0
+          ],
+          "conf": 0.699,
+          "edge": true,
+          "sharp": true,
+          "track": 47
+        },
+        {
+          "n": 62,
+          "file": "frames/000062.jpg",
+          "box": [
+            158.5,
+            0.0,
+            444.7,
+            710.4
+          ],
+          "conf": 0.416,
+          "edge": true,
+          "sharp": true,
+          "track": 47
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "track": 48,
+      "n_sightings": 3,
+      "edge_only": true,
+      "max_conf": 0.821,
+      "best": {
+        "n": 62,
+        "file": "frames/000062.jpg",
+        "box": [
+          1167.6,
+          0.0,
+          1280.0,
+          709.9
+        ]
+      },
+      "sightings": [
+        {
+          "n": 51,
+          "file": "frames/000051.jpg",
+          "box": [
+            1195.2,
+            194.0,
+            1277.4,
+            720.0
+          ],
+          "conf": 0.662,
+          "edge": true,
+          "sharp": true,
+          "track": 48
+        },
+        {
+          "n": 56,
+          "file": "frames/000056.jpg",
+          "box": [
+            1160.6,
+            59.4,
+            1269.0,
+            720.0
+          ],
+          "conf": 0.821,
+          "edge": true,
+          "sharp": true,
+          "track": 48
+        },
+        {
+          "n": 62,
+          "file": "frames/000062.jpg",
+          "box": [
+            1167.6,
+            0.0,
+            1280.0,
+            709.9
+          ],
+          "conf": 0.809,
+          "edge": true,
+          "sharp": true,
+          "track": 48
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "track": 53,
+      "n_sightings": 3,
+      "edge_only": true,
+      "max_conf": 0.784,
+      "best": {
+        "n": 84,
+        "file": "frames/000084.jpg",
+        "box": [
+          1078.1,
+          15.0,
+          1275.3,
+          720.0
+        ]
+      },
+      "sightings": [
+        {
+          "n": 73,
+          "file": "frames/000073.jpg",
+          "box": [
+            931.8,
+            0.0,
+            1100.7,
+            698.4
+          ],
+          "conf": 0.784,
+          "edge": true,
+          "sharp": true,
+          "track": 53
+        },
+        {
+          "n": 78,
+          "file": "frames/000078.jpg",
+          "box": [
+            1047.6,
+            0.0,
+            1236.0,
+            703.0
+          ],
+          "conf": 0.754,
+          "edge": true,
+          "sharp": true,
+          "track": 53
+        },
+        {
+          "n": 84,
+          "file": "frames/000084.jpg",
+          "box": [
+            1078.1,
+            15.0,
+            1275.3,
+            720.0
+          ],
+          "conf": 0.728,
+          "edge": true,
+          "sharp": true,
+          "track": 53
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "track": 55,
+      "n_sightings": 3,
+      "edge_only": true,
+      "max_conf": 0.72,
+      "best": {
+        "n": 84,
+        "file": "frames/000084.jpg",
+        "box": [
+          259.6,
+          16.9,
+          391.6,
+          720.0
+        ]
+      },
+      "sightings": [
+        {
+          "n": 73,
+          "file": "frames/000073.jpg",
+          "box": [
+            222.6,
+            0.0,
+            349.2,
+            694.6
+          ],
+          "conf": 0.544,
+          "edge": true,
+          "sharp": true,
+          "track": 55
+        },
+        {
+          "n": 78,
+          "file": "frames/000078.jpg",
+          "box": [
+            227.5,
+            0.0,
+            364.9,
+            698.1
+          ],
+          "conf": 0.678,
+          "edge": true,
+          "sharp": true,
+          "track": 55
+        },
+        {
+          "n": 84,
+          "file": "frames/000084.jpg",
+          "box": [
+            259.6,
+            16.9,
+            391.6,
+            720.0
+          ],
+          "conf": 0.72,
+          "edge": true,
+          "sharp": true,
+          "track": 55
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "track": 56,
+      "n_sightings": 3,
+      "edge_only": true,
+      "max_conf": 0.746,
+      "best": {
+        "n": 84,
+        "file": "frames/000084.jpg",
+        "box": [
+          462.0,
+          17.5,
+          603.8,
+          720.0
+        ]
+      },
+      "sightings": [
+        {
+          "n": 73,
+          "file": "frames/000073.jpg",
+          "box": [
+            409.3,
+            0.0,
+            533.3,
+            699.1
+          ],
+          "conf": 0.674,
+          "edge": true,
+          "sharp": true,
+          "track": 56
+        },
+        {
+          "n": 78,
+          "file": "frames/000078.jpg",
+          "box": [
+            434.9,
+            0.0,
+            576.8,
+            703.8
+          ],
+          "conf": 0.675,
+          "edge": true,
+          "sharp": true,
+          "track": 56
+        },
+        {
+          "n": 84,
+          "file": "frames/000084.jpg",
+          "box": [
+            462.0,
+            17.5,
+            603.8,
+            720.0
+          ],
+          "conf": 0.746,
+          "edge": true,
+          "sharp": true,
+          "track": 56
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "track": 57,
+      "n_sightings": 13,
+      "edge_only": true,
+      "max_conf": 0.931,
+      "best": {
+        "n": 113,
+        "file": "frames/000113.jpg",
+        "box": [
+          210.6,
+          0.5,
+          584.5,
+          686.3
+        ]
+      },
+      "sightings": [
+        {
+          "n": 73,
+          "file": "frames/000073.jpg",
+          "box": [
+            521.3,
+            0.0,
+            629.2,
+            694.4
+          ],
+          "conf": 0.6,
+          "edge": true,
+          "sharp": true,
+          "track": 57
+        },
+        {
+          "n": 78,
+          "file": "frames/000078.jpg",
+          "box": [
+            559.1,
+            0.0,
+            685.9,
+            702.3
+          ],
+          "conf": 0.672,
+          "edge": true,
+          "sharp": true,
+          "track": 57
+        },
+        {
+          "n": 84,
+          "file": "frames/000084.jpg",
+          "box": [
+            581.8,
+            16.4,
+            714.1,
+            720.0
+          ],
+          "conf": 0.724,
+          "edge": true,
+          "sharp": true,
+          "track": 57
+        },
+        {
+          "n": 100,
+          "file": "frames/000100.jpg",
+          "box": [
+            187.6,
+            9.2,
+            564.8,
+            720.0
+          ],
+          "conf": 0.929,
+          "edge": true,
+          "sharp": false,
+          "track": 57
+        },
+        {
+          "n": 101,
+          "file": "frames/000101.jpg",
+          "box": [
+            202.3,
+            0.0,
+            575.2,
+            680.2
+          ],
+          "conf": 0.925,
+          "edge": true,
+          "sharp": true,
+          "track": 57
+        },
+        {
+          "n": 107,
+          "file": "frames/000107.jpg",
+          "box": [
+            212.2,
+            2.8,
+            584.0,
+            682.1
+          ],
+          "conf": 0.929,
+          "edge": true,
+          "sharp": true,
+          "track": 57
+        },
+        {
+          "n": 113,
+          "file": "frames/000113.jpg",
+          "box": [
+            210.6,
+            0.5,
+            584.5,
+            686.3
+          ],
+          "conf": 0.931,
+          "edge": true,
+          "sharp": true,
+          "track": 57
+        },
+        {
+          "n": 118,
+          "file": "frames/000118.jpg",
+          "box": [
+            263.7,
+            4.1,
+            636.3,
+            701.8
+          ],
+          "conf": 0.898,
+          "edge": true,
+          "sharp": true,
+          "track": 57
+        },
+        {
+          "n": 123,
+          "file": "frames/000123.jpg",
+          "box": [
+            304.8,
+            32.6,
+            595.4,
+            720.0
+          ],
+          "conf": 0.721,
+          "edge": true,
+          "sharp": true,
+          "track": 57
+        },
+        {
+          "n": 129,
+          "file": "frames/000129.jpg",
+          "box": [
+            448.6,
+            19.5,
+            691.9,
+            714.6
+          ],
+          "conf": 0.701,
+          "edge": true,
+          "sharp": true,
+          "track": 57
+        },
+        {
+          "n": 134,
+          "file": "frames/000134.jpg",
+          "box": [
+            532.6,
+            0.0,
+            750.6,
+            694.4
+          ],
+          "conf": 0.77,
+          "edge": true,
+          "sharp": true,
+          "track": 57
+        },
+        {
+          "n": 140,
+          "file": "frames/000140.jpg",
+          "box": [
+            530.5,
+            0.0,
+            739.1,
+            676.6
+          ],
+          "conf": 0.784,
+          "edge": true,
+          "sharp": true,
+          "track": 57
+        },
+        {
+          "n": 145,
+          "file": "frames/000145.jpg",
+          "box": [
+            545.9,
+            0.0,
+            755.4,
+            691.0
+          ],
+          "conf": 0.783,
+          "edge": true,
+          "sharp": true,
+          "track": 57
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "track": 58,
+      "n_sightings": 3,
+      "edge_only": true,
+      "max_conf": 0.731,
+      "best": {
+        "n": 78,
+        "file": "frames/000078.jpg",
+        "box": [
+          890.2,
+          0.0,
+          1009.8,
+          705.0
+        ]
+      },
+      "sightings": [
+        {
+          "n": 73,
+          "file": "frames/000073.jpg",
+          "box": [
+            816.1,
+            0.0,
+            904.9,
+            697.8
+          ],
+          "conf": 0.608,
+          "edge": true,
+          "sharp": true,
+          "track": 58
+        },
+        {
+          "n": 78,
+          "file": "frames/000078.jpg",
+          "box": [
+            890.2,
+            0.0,
+            1009.8,
+            705.0
+          ],
+          "conf": 0.731,
+          "edge": true,
+          "sharp": true,
+          "track": 58
+        },
+        {
+          "n": 84,
+          "file": "frames/000084.jpg",
+          "box": [
+            915.2,
+            15.8,
+            1043.0,
+            720.0
+          ],
+          "conf": 0.622,
+          "edge": true,
+          "sharp": true,
+          "track": 58
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "track": 61,
+      "n_sightings": 2,
+      "edge_only": true,
+      "max_conf": 0.681,
+      "best": {
+        "n": 78,
+        "file": "frames/000078.jpg",
+        "box": [
+          0.0,
+          0.0,
+          65.6,
+          707.5
+        ]
+      },
+      "sightings": [
+        {
+          "n": 78,
+          "file": "frames/000078.jpg",
+          "box": [
+            0.0,
+            0.0,
+            65.6,
+            707.5
+          ],
+          "conf": 0.681,
+          "edge": true,
+          "sharp": true,
+          "track": 61
+        },
+        {
+          "n": 84,
+          "file": "frames/000084.jpg",
+          "box": [
+            3.0,
+            10.2,
+            81.8,
+            720.0
+          ],
+          "conf": 0.536,
+          "edge": true,
+          "sharp": true,
+          "track": 61
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "track": 62,
+      "n_sightings": 13,
+      "edge_only": false,
+      "max_conf": 0.915,
+      "best": {
+        "n": 134,
+        "file": "frames/000134.jpg",
+        "box": [
+          167.0,
+          62.6,
+          339.1,
+          700.9
+        ]
+      },
+      "sightings": [
+        {
+          "n": 78,
+          "file": "frames/000078.jpg",
+          "box": [
+            361.7,
+            0.0,
+            444.9,
+            706.2
+          ],
+          "conf": 0.634,
+          "edge": true,
+          "sharp": true,
+          "track": 62
+        },
+        {
+          "n": 84,
+          "file": "frames/000084.jpg",
+          "box": [
+            388.2,
+            10.7,
+            471.0,
+            720.0
+          ],
+          "conf": 0.723,
+          "edge": true,
+          "sharp": true,
+          "track": 62
+        },
+        {
+          "n": 90,
+          "file": "frames/000090.jpg",
+          "box": [
+            66.6,
+            0.0,
+            333.0,
+            720.0
+          ],
+          "conf": 0.792,
+          "edge": true,
+          "sharp": false,
+          "track": 62
+        },
+        {
+          "n": 100,
+          "file": "frames/000100.jpg",
+          "box": [
+            0.0,
+            20.8,
+            145.6,
+            669.3
+          ],
+          "conf": 0.859,
+          "edge": true,
+          "sharp": false,
+          "track": 62
+        },
+        {
+          "n": 101,
+          "file": "frames/000101.jpg",
+          "box": [
+            1.0,
+            0.0,
+            153.0,
+            632.5
+          ],
+          "conf": 0.905,
+          "edge": true,
+          "sharp": true,
+          "track": 62
+        },
+        {
+          "n": 107,
+          "file": "frames/000107.jpg",
+          "box": [
+            6.0,
+            0.0,
+            164.5,
+            652.4
+          ],
+          "conf": 0.899,
+          "edge": true,
+          "sharp": true,
+          "track": 62
+        },
+        {
+          "n": 113,
+          "file": "frames/000113.jpg",
+          "box": [
+            3.4,
+            0.0,
+            166.0,
+            661.7
+          ],
+          "conf": 0.908,
+          "edge": true,
+          "sharp": true,
+          "track": 62
+        },
+        {
+          "n": 118,
+          "file": "frames/000118.jpg",
+          "box": [
+            17.9,
+            0.0,
+            216.8,
+            687.2
+          ],
+          "conf": 0.915,
+          "edge": true,
+          "sharp": true,
+          "track": 62
+        },
+        {
+          "n": 123,
+          "file": "frames/000123.jpg",
+          "box": [
+            0.0,
+            36.5,
+            170.9,
+            715.6
+          ],
+          "conf": 0.679,
+          "edge": true,
+          "sharp": true,
+          "track": 62
+        },
+        {
+          "n": 129,
+          "file": "frames/000129.jpg",
+          "box": [
+            88.9,
+            68.5,
+            269.9,
+            719.4
+          ],
+          "conf": 0.54,
+          "edge": true,
+          "sharp": true,
+          "track": 62
+        },
+        {
+          "n": 134,
+          "file": "frames/000134.jpg",
+          "box": [
+            167.0,
+            62.6,
+            339.1,
+            700.9
+          ],
+          "conf": 0.621,
+          "edge": false,
+          "sharp": true,
+          "track": 62
+        },
+        {
+          "n": 140,
+          "file": "frames/000140.jpg",
+          "box": [
+            160.7,
+            0.0,
+            333.8,
+            683.4
+          ],
+          "conf": 0.744,
+          "edge": true,
+          "sharp": true,
+          "track": 62
+        },
+        {
+          "n": 145,
+          "file": "frames/000145.jpg",
+          "box": [
+            174.4,
+            0.0,
+            348.6,
+            695.2
+          ],
+          "conf": 0.779,
+          "edge": true,
+          "sharp": true,
+          "track": 62
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "track": 67,
+      "n_sightings": 9,
+      "edge_only": true,
+      "max_conf": 0.919,
+      "best": {
+        "n": 118,
+        "file": "frames/000118.jpg",
+        "box": [
+          140.3,
+          4.9,
+          348.1,
+          712.0
+        ]
+      },
+      "sightings": [
+        {
+          "n": 101,
+          "file": "frames/000101.jpg",
+          "box": [
+            74.8,
+            0.0,
+            279.8,
+            666.5
+          ],
+          "conf": 0.919,
+          "edge": true,
+          "sharp": true,
+          "track": 67
+        },
+        {
+          "n": 107,
+          "file": "frames/000107.jpg",
+          "box": [
+            87.4,
+            6.4,
+            295.4,
+            684.6
+          ],
+          "conf": 0.884,
+          "edge": true,
+          "sharp": true,
+          "track": 67
+        },
+        {
+          "n": 113,
+          "file": "frames/000113.jpg",
+          "box": [
+            86.3,
+            2.6,
+            296.5,
+            693.0
+          ],
+          "conf": 0.902,
+          "edge": true,
+          "sharp": true,
+          "track": 67
+        },
+        {
+          "n": 118,
+          "file": "frames/000118.jpg",
+          "box": [
+            140.3,
+            4.9,
+            348.1,
+            712.0
+          ],
+          "conf": 0.898,
+          "edge": true,
+          "sharp": true,
+          "track": 67
+        },
+        {
+          "n": 123,
+          "file": "frames/000123.jpg",
+          "box": [
+            118.9,
+            32.5,
+            284.7,
+            720.0
+          ],
+          "conf": 0.568,
+          "edge": true,
+          "sharp": true,
+          "track": 67
+        },
+        {
+          "n": 129,
+          "file": "frames/000129.jpg",
+          "box": [
+            236.8,
+            19.2,
+            373.9,
+            720.0
+          ],
+          "conf": 0.552,
+          "edge": true,
+          "sharp": true,
+          "track": 67
+        },
+        {
+          "n": 134,
+          "file": "frames/000134.jpg",
+          "box": [
+            315.5,
+            0.0,
+            438.0,
+            708.0
+          ],
+          "conf": 0.622,
+          "edge": true,
+          "sharp": true,
+          "track": 67
+        },
+        {
+          "n": 140,
+          "file": "frames/000140.jpg",
+          "box": [
+            312.2,
+            0.0,
+            433.6,
+            689.7
+          ],
+          "conf": 0.615,
+          "edge": true,
+          "sharp": true,
+          "track": 67
+        },
+        {
+          "n": 145,
+          "file": "frames/000145.jpg",
+          "box": [
+            328.0,
+            0.0,
+            449.3,
+            705.0
+          ],
+          "conf": 0.655,
+          "edge": true,
+          "sharp": true,
+          "track": 67
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "track": 68,
+      "n_sightings": 17,
+      "edge_only": false,
+      "max_conf": 0.894,
+      "best": {
+        "n": 205,
+        "file": "frames/000205.jpg",
+        "box": [
+          630.7,
+          26.0,
+          829.1,
+          698.2
+        ]
+      },
+      "sightings": [
+        {
+          "n": 101,
+          "file": "frames/000101.jpg",
+          "box": [
+            439.9,
+            0.0,
+            667.2,
+            681.6
+          ],
+          "conf": 0.888,
+          "edge": true,
+          "sharp": true,
+          "track": 68
+        },
+        {
+          "n": 107,
+          "file": "frames/000107.jpg",
+          "box": [
+            442.9,
+            3.8,
+            674.0,
+            698.3
+          ],
+          "conf": 0.894,
+          "edge": true,
+          "sharp": true,
+          "track": 68
+        },
+        {
+          "n": 113,
+          "file": "frames/000113.jpg",
+          "box": [
+            438.0,
+            1.2,
+            673.5,
+            705.7
+          ],
+          "conf": 0.875,
+          "edge": true,
+          "sharp": true,
+          "track": 68
+        },
+        {
+          "n": 118,
+          "file": "frames/000118.jpg",
+          "box": [
+            489.1,
+            5.6,
+            730.1,
+            720.0
+          ],
+          "conf": 0.847,
+          "edge": true,
+          "sharp": true,
+          "track": 68
+        },
+        {
+          "n": 156,
+          "file": "frames/000156.jpg",
+          "box": [
+            595.0,
+            0.7,
+            759.2,
+            701.2
+          ],
+          "conf": 0.816,
+          "edge": true,
+          "sharp": false,
+          "track": 68
+        },
+        {
+          "n": 158,
+          "file": "frames/000158.jpg",
+          "box": [
+            584.3,
+            28.8,
+            745.1,
+            714.9
+          ],
+          "conf": 0.736,
+          "edge": true,
+          "sharp": false,
+          "track": 68
+        },
+        {
+          "n": 159,
+          "file": "frames/000159.jpg",
+          "box": [
+            636.1,
+            81.0,
+            767.6,
+            719.0
+          ],
+          "conf": 0.808,
+          "edge": true,
+          "sharp": true,
+          "track": 68
+        },
+        {
+          "n": 165,
+          "file": "frames/000165.jpg",
+          "box": [
+            642.4,
+            69.9,
+            763.3,
+            719.5
+          ],
+          "conf": 0.799,
+          "edge": true,
+          "sharp": true,
+          "track": 68
+        },
+        {
+          "n": 171,
+          "file": "frames/000171.jpg",
+          "box": [
+            674.1,
+            0.0,
+            819.0,
+            720.0
+          ],
+          "conf": 0.785,
+          "edge": true,
+          "sharp": false,
+          "track": 68
+        },
+        {
+          "n": 177,
+          "file": "frames/000177.jpg",
+          "box": [
+            704.5,
+            87.4,
+            855.0,
+            720.0
+          ],
+          "conf": 0.851,
+          "edge": true,
+          "sharp": false,
+          "track": 68
+        },
+        {
+          "n": 183,
+          "file": "frames/000183.jpg",
+          "box": [
+            720.4,
+            109.3,
+            874.3,
+            720.0
+          ],
+          "conf": 0.856,
+          "edge": true,
+          "sharp": true,
+          "track": 68
+        },
+        {
+          "n": 188,
+          "file": "frames/000188.jpg",
+          "box": [
+            720.8,
+            130.6,
+            871.4,
+            720.0
+          ],
+          "conf": 0.854,
+          "edge": true,
+          "sharp": true,
+          "track": 68
+        },
+        {
+          "n": 193,
+          "file": "frames/000193.jpg",
+          "box": [
+            725.9,
+            118.9,
+            877.4,
+            715.8
+          ],
+          "conf": 0.882,
+          "edge": true,
+          "sharp": true,
+          "track": 68
+        },
+        {
+          "n": 199,
+          "file": "frames/000199.jpg",
+          "box": [
+            731.6,
+            50.8,
+            934.9,
+            720.0
+          ],
+          "conf": 0.83,
+          "edge": true,
+          "sharp": false,
+          "track": 68
+        },
+        {
+          "n": 205,
+          "file": "frames/000205.jpg",
+          "box": [
+            630.7,
+            26.0,
+            829.1,
+            698.2
+          ],
+          "conf": 0.826,
+          "edge": false,
+          "sharp": true,
+          "track": 68
+        },
+        {
+          "n": 210,
+          "file": "frames/000210.jpg",
+          "box": [
+            633.0,
+            46.4,
+            817.3,
+            710.0
+          ],
+          "conf": 0.833,
+          "edge": false,
+          "sharp": true,
+          "track": 68
+        },
+        {
+          "n": 216,
+          "file": "frames/000216.jpg",
+          "box": [
+            864.4,
+            33.6,
+            1083.9,
+            715.9
+          ],
+          "conf": 0.876,
+          "edge": true,
+          "sharp": false,
+          "track": 68
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "track": 69,
+      "n_sightings": 22,
+      "edge_only": false,
+      "max_conf": 0.876,
+      "best": {
+        "n": 101,
+        "file": "frames/000101.jpg",
+        "box": [
+          611.0,
+          26.8,
+          866.6,
+          710.1
+        ]
+      },
+      "sightings": [
+        {
+          "n": 101,
+          "file": "frames/000101.jpg",
+          "box": [
+            611.0,
+            26.8,
+            866.6,
+            710.1
+          ],
+          "conf": 0.876,
+          "edge": false,
+          "sharp": true,
+          "track": 69
+        },
+        {
+          "n": 107,
+          "file": "frames/000107.jpg",
+          "box": [
+            614.7,
+            49.5,
+            874.3,
+            717.7
+          ],
+          "conf": 0.853,
+          "edge": true,
+          "sharp": true,
+          "track": 69
+        },
+        {
+          "n": 113,
+          "file": "frames/000113.jpg",
+          "box": [
+            613.2,
+            57.5,
+            872.4,
+            717.1
+          ],
+          "conf": 0.864,
+          "edge": true,
+          "sharp": true,
+          "track": 69
+        },
+        {
+          "n": 118,
+          "file": "frames/000118.jpg",
+          "box": [
+            674.5,
+            79.8,
+            930.4,
+            720.0
+          ],
+          "conf": 0.774,
+          "edge": true,
+          "sharp": true,
+          "track": 69
+        },
+        {
+          "n": 123,
+          "file": "frames/000123.jpg",
+          "box": [
+            669.1,
+            54.5,
+            869.2,
+            720.0
+          ],
+          "conf": 0.681,
+          "edge": true,
+          "sharp": true,
+          "track": 69
+        },
+        {
+          "n": 129,
+          "file": "frames/000129.jpg",
+          "box": [
+            787.0,
+            33.4,
+            958.5,
+            720.0
+          ],
+          "conf": 0.703,
+          "edge": true,
+          "sharp": true,
+          "track": 69
+        },
+        {
+          "n": 134,
+          "file": "frames/000134.jpg",
+          "box": [
+            857.1,
+            4.9,
+            1017.5,
+            704.8
+          ],
+          "conf": 0.765,
+          "edge": true,
+          "sharp": true,
+          "track": 69
+        },
+        {
+          "n": 140,
+          "file": "frames/000140.jpg",
+          "box": [
+            851.1,
+            0.0,
+            1008.9,
+            679.1
+          ],
+          "conf": 0.781,
+          "edge": true,
+          "sharp": true,
+          "track": 69
+        },
+        {
+          "n": 145,
+          "file": "frames/000145.jpg",
+          "box": [
+            861.3,
+            0.0,
+            1021.2,
+            690.6
+          ],
+          "conf": 0.779,
+          "edge": true,
+          "sharp": true,
+          "track": 69
+        },
+        {
+          "n": 156,
+          "file": "frames/000156.jpg",
+          "box": [
+            735.1,
+            0.0,
+            913.1,
+            637.4
+          ],
+          "conf": 0.802,
+          "edge": true,
+          "sharp": false,
+          "track": 69
+        },
+        {
+          "n": 158,
+          "file": "frames/000158.jpg",
+          "box": [
+            707.9,
+            18.2,
+            894.0,
+            693.4
+          ],
+          "conf": 0.757,
+          "edge": false,
+          "sharp": false,
+          "track": 69
+        },
+        {
+          "n": 159,
+          "file": "frames/000159.jpg",
+          "box": [
+            742.9,
+            70.6,
+            894.5,
+            711.3
+          ],
+          "conf": 0.814,
+          "edge": false,
+          "sharp": true,
+          "track": 69
+        },
+        {
+          "n": 165,
+          "file": "frames/000165.jpg",
+          "box": [
+            748.3,
+            58.4,
+            885.6,
+            716.7
+          ],
+          "conf": 0.827,
+          "edge": true,
+          "sharp": true,
+          "track": 69
+        },
+        {
+          "n": 171,
+          "file": "frames/000171.jpg",
+          "box": [
+            801.4,
+            0.0,
+            967.2,
+            720.0
+          ],
+          "conf": 0.773,
+          "edge": true,
+          "sharp": false,
+          "track": 69
+        },
+        {
+          "n": 177,
+          "file": "frames/000177.jpg",
+          "box": [
+            832.1,
+            79.8,
+            998.9,
+            720.0
+          ],
+          "conf": 0.794,
+          "edge": true,
+          "sharp": false,
+          "track": 69
+        },
+        {
+          "n": 183,
+          "file": "frames/000183.jpg",
+          "box": [
+            855.7,
+            97.5,
+            1014.8,
+            720.0
+          ],
+          "conf": 0.792,
+          "edge": true,
+          "sharp": true,
+          "track": 69
+        },
+        {
+          "n": 188,
+          "file": "frames/000188.jpg",
+          "box": [
+            855.9,
+            115.9,
+            1009.4,
+            720.0
+          ],
+          "conf": 0.805,
+          "edge": true,
+          "sharp": true,
+          "track": 69
+        },
+        {
+          "n": 193,
+          "file": "frames/000193.jpg",
+          "box": [
+            854.6,
+            103.0,
+            1014.1,
+            715.0
+          ],
+          "conf": 0.811,
+          "edge": true,
+          "sharp": true,
+          "track": 69
+        },
+        {
+          "n": 199,
+          "file": "frames/000199.jpg",
+          "box": [
+            888.8,
+            39.8,
+            1087.9,
+            720.0
+          ],
+          "conf": 0.821,
+          "edge": true,
+          "sharp": false,
+          "track": 69
+        },
+        {
+          "n": 205,
+          "file": "frames/000205.jpg",
+          "box": [
+            785.0,
+            12.9,
+            971.8,
+            697.6
+          ],
+          "conf": 0.747,
+          "edge": false,
+          "sharp": true,
+          "track": 69
+        },
+        {
+          "n": 210,
+          "file": "frames/000210.jpg",
+          "box": [
+            789.4,
+            32.6,
+            954.2,
+            709.3
+          ],
+          "conf": 0.76,
+          "edge": false,
+          "sharp": true,
+          "track": 69
+        },
+        {
+          "n": 216,
+          "file": "frames/000216.jpg",
+          "box": [
+            1044.5,
+            20.0,
+            1216.3,
+            713.3
+          ],
+          "conf": 0.832,
+          "edge": true,
+          "sharp": false,
+          "track": 69
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "track": 70,
+      "n_sightings": 9,
+      "edge_only": false,
+      "max_conf": 0.842,
+      "best": {
+        "n": 101,
+        "file": "frames/000101.jpg",
+        "box": [
+          549.4,
+          31.5,
+          750.2,
+          706.6
+        ]
+      },
+      "sightings": [
+        {
+          "n": 101,
+          "file": "frames/000101.jpg",
+          "box": [
+            549.4,
+            31.5,
+            750.2,
+            706.6
+          ],
+          "conf": 0.842,
+          "edge": false,
+          "sharp": true,
+          "track": 70
+        },
+        {
+          "n": 107,
+          "file": "frames/000107.jpg",
+          "box": [
+            562.6,
+            54.3,
+            762.2,
+            716.8
+          ],
+          "conf": 0.79,
+          "edge": true,
+          "sharp": true,
+          "track": 70
+        },
+        {
+          "n": 113,
+          "file": "frames/000113.jpg",
+          "box": [
+            564.3,
+            64.8,
+            761.0,
+            717.2
+          ],
+          "conf": 0.791,
+          "edge": true,
+          "sharp": true,
+          "track": 70
+        },
+        {
+          "n": 118,
+          "file": "frames/000118.jpg",
+          "box": [
+            624.7,
+            92.7,
+            815.1,
+            720.0
+          ],
+          "conf": 0.69,
+          "edge": true,
+          "sharp": true,
+          "track": 70
+        },
+        {
+          "n": 123,
+          "file": "frames/000123.jpg",
+          "box": [
+            555.3,
+            58.5,
+            746.0,
+            720.0
+          ],
+          "conf": 0.713,
+          "edge": true,
+          "sharp": true,
+          "track": 70
+        },
+        {
+          "n": 129,
+          "file": "frames/000129.jpg",
+          "box": [
+            649.4,
+            26.5,
+            831.0,
+            720.0
+          ],
+          "conf": 0.716,
+          "edge": true,
+          "sharp": true,
+          "track": 70
+        },
+        {
+          "n": 134,
+          "file": "frames/000134.jpg",
+          "box": [
+            715.4,
+            0.0,
+            889.8,
+            705.1
+          ],
+          "conf": 0.797,
+          "edge": true,
+          "sharp": true,
+          "track": 70
+        },
+        {
+          "n": 140,
+          "file": "frames/000140.jpg",
+          "box": [
+            708.9,
+            0.0,
+            880.4,
+            681.1
+          ],
+          "conf": 0.765,
+          "edge": true,
+          "sharp": true,
+          "track": 70
+        },
+        {
+          "n": 145,
+          "file": "frames/000145.jpg",
+          "box": [
+            721.5,
+            0.0,
+            891.7,
+            693.6
+          ],
+          "conf": 0.827,
+          "edge": true,
+          "sharp": true,
+          "track": 70
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "track": 72,
+      "n_sightings": 17,
+      "edge_only": true,
+      "max_conf": 0.894,
+      "best": {
+        "n": 145,
+        "file": "frames/000145.jpg",
+        "box": [
+          982.1,
+          1.1,
+          1228.5,
+          717.3
+        ]
+      },
+      "sightings": [
+        {
+          "n": 129,
+          "file": "frames/000129.jpg",
+          "box": [
+            914.2,
+            13.1,
+            1159.8,
+            720.0
+          ],
+          "conf": 0.82,
+          "edge": true,
+          "sharp": true,
+          "track": 72
+        },
+        {
+          "n": 134,
+          "file": "frames/000134.jpg",
+          "box": [
+            977.8,
+            7.8,
+            1222.7,
+            716.1
+          ],
+          "conf": 0.851,
+          "edge": true,
+          "sharp": true,
+          "track": 72
+        },
+        {
+          "n": 140,
+          "file": "frames/000140.jpg",
+          "box": [
+            970.4,
+            0.0,
+            1217.6,
+            702.9
+          ],
+          "conf": 0.827,
+          "edge": true,
+          "sharp": true,
+          "track": 72
+        },
+        {
+          "n": 145,
+          "file": "frames/000145.jpg",
+          "box": [
+            982.1,
+            1.1,
+            1228.5,
+            717.3
+          ],
+          "conf": 0.861,
+          "edge": true,
+          "sharp": true,
+          "track": 72
+        },
+        {
+          "n": 156,
+          "file": "frames/000156.jpg",
+          "box": [
+            838.8,
+            0.0,
+            1094.7,
+            671.3
+          ],
+          "conf": 0.82,
+          "edge": true,
+          "sharp": false,
+          "track": 72
+        },
+        {
+          "n": 158,
+          "file": "frames/000158.jpg",
+          "box": [
+            802.9,
+            32.2,
+            1061.8,
+            719.0
+          ],
+          "conf": 0.776,
+          "edge": true,
+          "sharp": false,
+          "track": 72
+        },
+        {
+          "n": 159,
+          "file": "frames/000159.jpg",
+          "box": [
+            819.4,
+            60.7,
+            1036.0,
+            720.0
+          ],
+          "conf": 0.827,
+          "edge": true,
+          "sharp": true,
+          "track": 72
+        },
+        {
+          "n": 165,
+          "file": "frames/000165.jpg",
+          "box": [
+            823.1,
+            32.3,
+            1024.5,
+            720.0
+          ],
+          "conf": 0.842,
+          "edge": true,
+          "sharp": true,
+          "track": 72
+        },
+        {
+          "n": 171,
+          "file": "frames/000171.jpg",
+          "box": [
+            897.9,
+            0.0,
+            1135.3,
+            720.0
+          ],
+          "conf": 0.847,
+          "edge": true,
+          "sharp": false,
+          "track": 72
+        },
+        {
+          "n": 177,
+          "file": "frames/000177.jpg",
+          "box": [
+            937.8,
+            44.6,
+            1165.8,
+            720.0
+          ],
+          "conf": 0.894,
+          "edge": true,
+          "sharp": false,
+          "track": 72
+        },
+        {
+          "n": 183,
+          "file": "frames/000183.jpg",
+          "box": [
+            958.7,
+            56.9,
+            1180.1,
+            720.0
+          ],
+          "conf": 0.845,
+          "edge": true,
+          "sharp": true,
+          "track": 72
+        },
+        {
+          "n": 188,
+          "file": "frames/000188.jpg",
+          "box": [
+            958.8,
+            74.2,
+            1171.4,
+            720.0
+          ],
+          "conf": 0.859,
+          "edge": true,
+          "sharp": true,
+          "track": 72
+        },
+        {
+          "n": 193,
+          "file": "frames/000193.jpg",
+          "box": [
+            964.7,
+            60.7,
+            1175.3,
+            719.1
+          ],
+          "conf": 0.862,
+          "edge": true,
+          "sharp": true,
+          "track": 72
+        },
+        {
+          "n": 199,
+          "file": "frames/000199.jpg",
+          "box": [
+            1013.3,
+            0.0,
+            1273.6,
+            720.0
+          ],
+          "conf": 0.752,
+          "edge": true,
+          "sharp": false,
+          "track": 72
+        },
+        {
+          "n": 205,
+          "file": "frames/000205.jpg",
+          "box": [
+            898.4,
+            0.0,
+            1142.3,
+            697.8
+          ],
+          "conf": 0.815,
+          "edge": true,
+          "sharp": true,
+          "track": 72
+        },
+        {
+          "n": 210,
+          "file": "frames/000210.jpg",
+          "box": [
+            892.3,
+            4.0,
+            1117.6,
+            711.9
+          ],
+          "conf": 0.808,
+          "edge": true,
+          "sharp": true,
+          "track": 72
+        },
+        {
+          "n": 216,
+          "file": "frames/000216.jpg",
+          "box": [
+            1139.9,
+            7.8,
+            1280.0,
+            712.2
+          ],
+          "conf": 0.672,
+          "edge": true,
+          "sharp": false,
+          "track": 72
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "track": 73,
+      "n_sightings": 4,
+      "edge_only": true,
+      "max_conf": 0.701,
+      "best": {
+        "n": 145,
+        "file": "frames/000145.jpg",
+        "box": [
+          422.9,
+          2.0,
+          569.0,
+          717.4
+        ]
+      },
+      "sightings": [
+        {
+          "n": 129,
+          "file": "frames/000129.jpg",
+          "box": [
+            335.9,
+            11.6,
+            492.8,
+            720.0
+          ],
+          "conf": 0.599,
+          "edge": true,
+          "sharp": true,
+          "track": 73
+        },
+        {
+          "n": 134,
+          "file": "frames/000134.jpg",
+          "box": [
+            410.0,
+            3.7,
+            558.5,
+            714.6
+          ],
+          "conf": 0.668,
+          "edge": true,
+          "sharp": true,
+          "track": 73
+        },
+        {
+          "n": 140,
+          "file": "frames/000140.jpg",
+          "box": [
+            407.8,
+            0.0,
+            554.4,
+            703.8
+          ],
+          "conf": 0.662,
+          "edge": true,
+          "sharp": true,
+          "track": 73
+        },
+        {
+          "n": 145,
+          "file": "frames/000145.jpg",
+          "box": [
+            422.9,
+            2.0,
+            569.0,
+            717.4
+          ],
+          "conf": 0.701,
+          "edge": true,
+          "sharp": true,
+          "track": 73
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "track": 74,
+      "n_sightings": 4,
+      "edge_only": true,
+      "max_conf": 0.642,
+      "best": {
+        "n": 129,
+        "file": "frames/000129.jpg",
+        "box": [
+          1111.7,
+          12.4,
+          1280.0,
+          720.0
+        ]
+      },
+      "sightings": [
+        {
+          "n": 129,
+          "file": "frames/000129.jpg",
+          "box": [
+            1111.7,
+            12.4,
+            1280.0,
+            720.0
+          ],
+          "conf": 0.621,
+          "edge": true,
+          "sharp": true,
+          "track": 74
+        },
+        {
+          "n": 134,
+          "file": "frames/000134.jpg",
+          "box": [
+            1175.4,
+            7.1,
+            1280.0,
+            621.7
+          ],
+          "conf": 0.469,
+          "edge": true,
+          "sharp": true,
+          "track": 74
+        },
+        {
+          "n": 140,
+          "file": "frames/000140.jpg",
+          "box": [
+            1171.2,
+            0.0,
+            1278.0,
+            594.3
+          ],
+          "conf": 0.609,
+          "edge": true,
+          "sharp": true,
+          "track": 74
+        },
+        {
+          "n": 145,
+          "file": "frames/000145.jpg",
+          "box": [
+            1182.8,
+            4.8,
+            1278.0,
+            555.5
+          ],
+          "conf": 0.642,
+          "edge": true,
+          "sharp": true,
+          "track": 74
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "track": 78,
+      "n_sightings": 2,
+      "edge_only": true,
+      "max_conf": 0.841,
+      "best": {
+        "n": 145,
+        "file": "frames/000145.jpg",
+        "box": [
+          4.0,
+          5.2,
+          213.4,
+          711.8
+        ]
+      },
+      "sightings": [
+        {
+          "n": 140,
+          "file": "frames/000140.jpg",
+          "box": [
+            0.0,
+            15.3,
+            195.7,
+            704.2
+          ],
+          "conf": 0.801,
+          "edge": true,
+          "sharp": true,
+          "track": 78
+        },
+        {
+          "n": 145,
+          "file": "frames/000145.jpg",
+          "box": [
+            4.0,
+            5.2,
+            213.4,
+            711.8
+          ],
+          "conf": 0.841,
+          "edge": true,
+          "sharp": true,
+          "track": 78
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "track": 82,
+      "n_sightings": 10,
+      "edge_only": true,
+      "max_conf": 0.838,
+      "best": {
+        "n": 159,
+        "file": "frames/000159.jpg",
+        "box": [
+          954.1,
+          34.0,
+          1217.2,
+          720.0
+        ]
+      },
+      "sightings": [
+        {
+          "n": 158,
+          "file": "frames/000158.jpg",
+          "box": [
+            979.8,
+            14.0,
+            1262.8,
+            720.0
+          ],
+          "conf": 0.765,
+          "edge": true,
+          "sharp": false,
+          "track": 82
+        },
+        {
+          "n": 159,
+          "file": "frames/000159.jpg",
+          "box": [
+            954.1,
+            34.0,
+            1217.2,
+            720.0
+          ],
+          "conf": 0.777,
+          "edge": true,
+          "sharp": true,
+          "track": 82
+        },
+        {
+          "n": 165,
+          "file": "frames/000165.jpg",
+          "box": [
+            952.1,
+            4.5,
+            1205.1,
+            714.3
+          ],
+          "conf": 0.679,
+          "edge": true,
+          "sharp": true,
+          "track": 82
+        },
+        {
+          "n": 171,
+          "file": "frames/000171.jpg",
+          "box": [
+            1072.6,
+            0.0,
+            1280.0,
+            720.0
+          ],
+          "conf": 0.555,
+          "edge": true,
+          "sharp": false,
+          "track": 82
+        },
+        {
+          "n": 177,
+          "file": "frames/000177.jpg",
+          "box": [
+            1098.0,
+            19.0,
+            1280.0,
+            720.0
+          ],
+          "conf": 0.68,
+          "edge": true,
+          "sharp": false,
+          "track": 82
+        },
+        {
+          "n": 183,
+          "file": "frames/000183.jpg",
+          "box": [
+            1125.4,
+            107.3,
+            1280.0,
+            720.0
+          ],
+          "conf": 0.405,
+          "edge": true,
+          "sharp": true,
+          "track": 82
+        },
+        {
+          "n": 188,
+          "file": "frames/000188.jpg",
+          "box": [
+            1124.9,
+            144.1,
+            1275.1,
+            711.7
+          ],
+          "conf": 0.516,
+          "edge": true,
+          "sharp": true,
+          "track": 82
+        },
+        {
+          "n": 193,
+          "file": "frames/000193.jpg",
+          "box": [
+            1130.5,
+            106.7,
+            1276.7,
+            702.3
+          ],
+          "conf": 0.456,
+          "edge": true,
+          "sharp": true,
+          "track": 82
+        },
+        {
+          "n": 205,
+          "file": "frames/000205.jpg",
+          "box": [
+            1055.5,
+            0.0,
+            1275.2,
+            699.7
+          ],
+          "conf": 0.731,
+          "edge": true,
+          "sharp": true,
+          "track": 82
+        },
+        {
+          "n": 210,
+          "file": "frames/000210.jpg",
+          "box": [
+            1040.5,
+            0.6,
+            1271.2,
+            708.8
+          ],
+          "conf": 0.838,
+          "edge": true,
+          "sharp": true,
+          "track": 82
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "track": 83,
+      "n_sightings": 12,
+      "edge_only": false,
+      "max_conf": 0.858,
+      "best": {
+        "n": 158,
+        "file": "frames/000158.jpg",
+        "box": [
+          170.0,
+          11.2,
+          619.7,
+          712.3
+        ]
+      },
+      "sightings": [
+        {
+          "n": 158,
+          "file": "frames/000158.jpg",
+          "box": [
+            170.0,
+            11.2,
+            619.7,
+            712.3
+          ],
+          "conf": 0.511,
+          "edge": false,
+          "sharp": false,
+          "track": 83
+        },
+        {
+          "n": 159,
+          "file": "frames/000159.jpg",
+          "box": [
+            309.2,
+            37.9,
+            638.0,
+            720.0
+          ],
+          "conf": 0.804,
+          "edge": true,
+          "sharp": true,
+          "track": 83
+        },
+        {
+          "n": 165,
+          "file": "frames/000165.jpg",
+          "box": [
+            327.3,
+            4.9,
+            632.2,
+            718.6
+          ],
+          "conf": 0.842,
+          "edge": true,
+          "sharp": true,
+          "track": 83
+        },
+        {
+          "n": 171,
+          "file": "frames/000171.jpg",
+          "box": [
+            295.4,
+            0.0,
+            651.1,
+            720.0
+          ],
+          "conf": 0.467,
+          "edge": true,
+          "sharp": false,
+          "track": 83
+        },
+        {
+          "n": 177,
+          "file": "frames/000177.jpg",
+          "box": [
+            333.0,
+            13.3,
+            682.6,
+            720.0
+          ],
+          "conf": 0.858,
+          "edge": true,
+          "sharp": false,
+          "track": 83
+        },
+        {
+          "n": 183,
+          "file": "frames/000183.jpg",
+          "box": [
+            356.7,
+            3.9,
+            704.0,
+            720.0
+          ],
+          "conf": 0.828,
+          "edge": true,
+          "sharp": true,
+          "track": 83
+        },
+        {
+          "n": 188,
+          "file": "frames/000188.jpg",
+          "box": [
+            362.5,
+            0.0,
+            704.1,
+            714.2
+          ],
+          "conf": 0.802,
+          "edge": true,
+          "sharp": true,
+          "track": 83
+        },
+        {
+          "n": 193,
+          "file": "frames/000193.jpg",
+          "box": [
+            369.4,
+            0.0,
+            708.3,
+            702.3
+          ],
+          "conf": 0.848,
+          "edge": true,
+          "sharp": true,
+          "track": 83
+        },
+        {
+          "n": 199,
+          "file": "frames/000199.jpg",
+          "box": [
+            332.2,
+            0.0,
+            737.2,
+            706.7
+          ],
+          "conf": 0.814,
+          "edge": true,
+          "sharp": false,
+          "track": 83
+        },
+        {
+          "n": 205,
+          "file": "frames/000205.jpg",
+          "box": [
+            245.2,
+            0.0,
+            636.0,
+            694.2
+          ],
+          "conf": 0.677,
+          "edge": true,
+          "sharp": true,
+          "track": 83
+        },
+        {
+          "n": 210,
+          "file": "frames/000210.jpg",
+          "box": [
+            253.9,
+            0.0,
+            629.4,
+            706.2
+          ],
+          "conf": 0.81,
+          "edge": true,
+          "sharp": true,
+          "track": 83
+        },
+        {
+          "n": 216,
+          "file": "frames/000216.jpg",
+          "box": [
+            500.2,
+            0.0,
+            884.8,
+            711.2
+          ],
+          "conf": 0.814,
+          "edge": true,
+          "sharp": false,
+          "track": 83
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "track": 84,
+      "n_sightings": 11,
+      "edge_only": true,
+      "max_conf": 0.865,
+      "best": {
+        "n": 183,
+        "file": "frames/000183.jpg",
+        "box": [
+          89.3,
+          12.5,
+          367.3,
+          716.4
+        ]
+      },
+      "sightings": [
+        {
+          "n": 159,
+          "file": "frames/000159.jpg",
+          "box": [
+            109.8,
+            28.4,
+            332.5,
+            716.0
+          ],
+          "conf": 0.849,
+          "edge": true,
+          "sharp": true,
+          "track": 84
+        },
+        {
+          "n": 165,
+          "file": "frames/000165.jpg",
+          "box": [
+            114.4,
+            14.3,
+            339.3,
+            716.0
+          ],
+          "conf": 0.839,
+          "edge": true,
+          "sharp": true,
+          "track": 84
+        },
+        {
+          "n": 171,
+          "file": "frames/000171.jpg",
+          "box": [
+            39.6,
+            0.0,
+            305.5,
+            720.0
+          ],
+          "conf": 0.604,
+          "edge": true,
+          "sharp": false,
+          "track": 84
+        },
+        {
+          "n": 177,
+          "file": "frames/000177.jpg",
+          "box": [
+            70.0,
+            23.9,
+            341.6,
+            720.0
+          ],
+          "conf": 0.865,
+          "edge": true,
+          "sharp": false,
+          "track": 84
+        },
+        {
+          "n": 183,
+          "file": "frames/000183.jpg",
+          "box": [
+            89.3,
+            12.5,
+            367.3,
+            716.4
+          ],
+          "conf": 0.835,
+          "edge": true,
+          "sharp": true,
+          "track": 84
+        },
+        {
+          "n": 188,
+          "file": "frames/000188.jpg",
+          "box": [
+            95.1,
+            6.4,
+            370.7,
+            708.8
+          ],
+          "conf": 0.829,
+          "edge": true,
+          "sharp": true,
+          "track": 84
+        },
+        {
+          "n": 193,
+          "file": "frames/000193.jpg",
+          "box": [
+            101.7,
+            0.0,
+            377.9,
+            697.7
+          ],
+          "conf": 0.835,
+          "edge": true,
+          "sharp": true,
+          "track": 84
+        },
+        {
+          "n": 199,
+          "file": "frames/000199.jpg",
+          "box": [
+            35.8,
+            0.0,
+            351.8,
+            699.4
+          ],
+          "conf": 0.765,
+          "edge": true,
+          "sharp": false,
+          "track": 84
+        },
+        {
+          "n": 205,
+          "file": "frames/000205.jpg",
+          "box": [
+            0.0,
+            0.0,
+            265.0,
+            690.5
+          ],
+          "conf": 0.646,
+          "edge": true,
+          "sharp": true,
+          "track": 84
+        },
+        {
+          "n": 210,
+          "file": "frames/000210.jpg",
+          "box": [
+            0.0,
+            4.1,
+            267.9,
+            702.5
+          ],
+          "conf": 0.783,
+          "edge": true,
+          "sharp": true,
+          "track": 84
+        },
+        {
+          "n": 216,
+          "file": "frames/000216.jpg",
+          "box": [
+            238.0,
+            0.0,
+            515.0,
+            707.3
+          ],
+          "conf": 0.777,
+          "edge": true,
+          "sharp": false,
+          "track": 84
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "track": 90,
+      "n_sightings": 3,
+      "edge_only": false,
+      "max_conf": 0.521,
+      "best": {
+        "n": 193,
+        "file": "frames/000193.jpg",
+        "box": [
+          1106.4,
+          37.5,
+          1211.2,
+          711.2
+        ]
+      },
+      "sightings": [
+        {
+          "n": 188,
+          "file": "frames/000188.jpg",
+          "box": [
+            1098.8,
+            49.2,
+            1206.2,
+            717.1
+          ],
+          "conf": 0.422,
+          "edge": true,
+          "sharp": true,
+          "track": 90
+        },
+        {
+          "n": 193,
+          "file": "frames/000193.jpg",
+          "box": [
+            1106.4,
+            37.5,
+            1211.2,
+            711.2
+          ],
+          "conf": 0.521,
+          "edge": false,
+          "sharp": true,
+          "track": 90
+        },
+        {
+          "n": 199,
+          "file": "frames/000199.jpg",
+          "box": [
+            1170.0,
+            3.4,
+            1280.0,
+            720.0
+          ],
+          "conf": 0.393,
+          "edge": true,
+          "sharp": false,
+          "track": 90
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "track": 100,
+      "n_sightings": 7,
+      "edge_only": true,
+      "max_conf": 0.895,
+      "best": {
+        "n": 240,
+        "file": "frames/000240.jpg",
+        "box": [
+          435.6,
+          0.0,
+          673.8,
+          707.0
+        ]
+      },
+      "sightings": [
+        {
+          "n": 240,
+          "file": "frames/000240.jpg",
+          "box": [
+            435.6,
+            0.0,
+            673.8,
+            707.0
+          ],
+          "conf": 0.895,
+          "edge": true,
+          "sharp": true,
+          "track": 100
+        },
+        {
+          "n": 246,
+          "file": "frames/000246.jpg",
+          "box": [
+            449.1,
+            0.0,
+            676.8,
+            712.2
+          ],
+          "conf": 0.857,
+          "edge": true,
+          "sharp": true,
+          "track": 100
+        },
+        {
+          "n": 252,
+          "file": "frames/000252.jpg",
+          "box": [
+            445.1,
+            7.4,
+            670.8,
+            719.5
+          ],
+          "conf": 0.882,
+          "edge": true,
+          "sharp": true,
+          "track": 100
+        },
+        {
+          "n": 258,
+          "file": "frames/000258.jpg",
+          "box": [
+            389.0,
+            7.4,
+            606.6,
+            720.0
+          ],
+          "conf": 0.855,
+          "edge": true,
+          "sharp": true,
+          "track": 100
+        },
+        {
+          "n": 263,
+          "file": "frames/000263.jpg",
+          "box": [
+            383.5,
+            3.8,
+            592.5,
+            717.6
+          ],
+          "conf": 0.862,
+          "edge": true,
+          "sharp": true,
+          "track": 100
+        },
+        {
+          "n": 269,
+          "file": "frames/000269.jpg",
+          "box": [
+            399.8,
+            6.7,
+            602.7,
+            719.0
+          ],
+          "conf": 0.832,
+          "edge": true,
+          "sharp": true,
+          "track": 100
+        },
+        {
+          "n": 274,
+          "file": "frames/000274.jpg",
+          "box": [
+            391.6,
+            47.3,
+            598.2,
+            720.0
+          ],
+          "conf": 0.826,
+          "edge": true,
+          "sharp": false,
+          "track": 100
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "track": 101,
+      "n_sightings": 7,
+      "edge_only": true,
+      "max_conf": 0.865,
+      "best": {
+        "n": 240,
+        "file": "frames/000240.jpg",
+        "box": [
+          626.3,
+          0.0,
+          820.9,
+          708.2
+        ]
+      },
+      "sightings": [
+        {
+          "n": 240,
+          "file": "frames/000240.jpg",
+          "box": [
+            626.3,
+            0.0,
+            820.9,
+            708.2
+          ],
+          "conf": 0.861,
+          "edge": true,
+          "sharp": true,
+          "track": 101
+        },
+        {
+          "n": 246,
+          "file": "frames/000246.jpg",
+          "box": [
+            634.5,
+            0.0,
+            819.2,
+            713.5
+          ],
+          "conf": 0.848,
+          "edge": true,
+          "sharp": true,
+          "track": 101
+        },
+        {
+          "n": 252,
+          "file": "frames/000252.jpg",
+          "box": [
+            631.5,
+            6.2,
+            811.8,
+            720.0
+          ],
+          "conf": 0.865,
+          "edge": true,
+          "sharp": true,
+          "track": 101
+        },
+        {
+          "n": 258,
+          "file": "frames/000258.jpg",
+          "box": [
+            575.0,
+            7.2,
+            747.5,
+            720.0
+          ],
+          "conf": 0.838,
+          "edge": true,
+          "sharp": true,
+          "track": 101
+        },
+        {
+          "n": 263,
+          "file": "frames/000263.jpg",
+          "box": [
+            568.0,
+            3.8,
+            731.5,
+            716.6
+          ],
+          "conf": 0.836,
+          "edge": true,
+          "sharp": true,
+          "track": 101
+        },
+        {
+          "n": 269,
+          "file": "frames/000269.jpg",
+          "box": [
+            581.2,
+            7.0,
+            741.0,
+            717.7
+          ],
+          "conf": 0.783,
+          "edge": true,
+          "sharp": true,
+          "track": 101
+        },
+        {
+          "n": 274,
+          "file": "frames/000274.jpg",
+          "box": [
+            575.8,
+            53.4,
+            732.8,
+            720.0
+          ],
+          "conf": 0.807,
+          "edge": true,
+          "sharp": false,
+          "track": 101
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "track": 102,
+      "n_sightings": 7,
+      "edge_only": true,
+      "max_conf": 0.853,
+      "best": {
+        "n": 240,
+        "file": "frames/000240.jpg",
+        "box": [
+          179.6,
+          0.0,
+          343.0,
+          702.7
+        ]
+      },
+      "sightings": [
+        {
+          "n": 240,
+          "file": "frames/000240.jpg",
+          "box": [
+            179.6,
+            0.0,
+            343.0,
+            702.7
+          ],
+          "conf": 0.853,
+          "edge": true,
+          "sharp": true,
+          "track": 102
+        },
+        {
+          "n": 246,
+          "file": "frames/000246.jpg",
+          "box": [
+            202.3,
+            0.0,
+            358.7,
+            708.9
+          ],
+          "conf": 0.817,
+          "edge": true,
+          "sharp": true,
+          "track": 102
+        },
+        {
+          "n": 252,
+          "file": "frames/000252.jpg",
+          "box": [
+            201.5,
+            7.2,
+            354.5,
+            720.0
+          ],
+          "conf": 0.849,
+          "edge": true,
+          "sharp": true,
+          "track": 102
+        },
+        {
+          "n": 258,
+          "file": "frames/000258.jpg",
+          "box": [
+            139.9,
+            7.8,
+            289.8,
+            720.0
+          ],
+          "conf": 0.825,
+          "edge": true,
+          "sharp": true,
+          "track": 102
+        },
+        {
+          "n": 263,
+          "file": "frames/000263.jpg",
+          "box": [
+            131.3,
+            4.2,
+            276.3,
+            715.6
+          ],
+          "conf": 0.838,
+          "edge": true,
+          "sharp": true,
+          "track": 102
+        },
+        {
+          "n": 269,
+          "file": "frames/000269.jpg",
+          "box": [
+            148.7,
+            6.8,
+            291.7,
+            717.5
+          ],
+          "conf": 0.812,
+          "edge": true,
+          "sharp": true,
+          "track": 102
+        },
+        {
+          "n": 274,
+          "file": "frames/000274.jpg",
+          "box": [
+            147.5,
+            31.3,
+            288.9,
+            720.0
+          ],
+          "conf": 0.773,
+          "edge": true,
+          "sharp": false,
+          "track": 102
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "track": 103,
+      "n_sightings": 10,
+      "edge_only": false,
+      "max_conf": 0.855,
+      "best": {
+        "n": 294,
+        "file": "frames/000294.jpg",
+        "box": [
+          733.3,
+          32.0,
+          939.5,
+          669.5
+        ]
+      },
+      "sightings": [
+        {
+          "n": 240,
+          "file": "frames/000240.jpg",
+          "box": [
+            47.3,
+            0.0,
+            193.1,
+            702.0
+          ],
+          "conf": 0.85,
+          "edge": true,
+          "sharp": true,
+          "track": 103
+        },
+        {
+          "n": 246,
+          "file": "frames/000246.jpg",
+          "box": [
+            75.9,
+            0.0,
+            212.2,
+            708.5
+          ],
+          "conf": 0.797,
+          "edge": true,
+          "sharp": true,
+          "track": 103
+        },
+        {
+          "n": 252,
+          "file": "frames/000252.jpg",
+          "box": [
+            74.5,
+            7.7,
+            207.6,
+            720.0
+          ],
+          "conf": 0.839,
+          "edge": true,
+          "sharp": true,
+          "track": 103
+        },
+        {
+          "n": 258,
+          "file": "frames/000258.jpg",
+          "box": [
+            7.3,
+            8.1,
+            140.4,
+            720.0
+          ],
+          "conf": 0.809,
+          "edge": true,
+          "sharp": true,
+          "track": 103
+        },
+        {
+          "n": 263,
+          "file": "frames/000263.jpg",
+          "box": [
+            0.4,
+            4.5,
+            130.9,
+            716.8
+          ],
+          "conf": 0.828,
+          "edge": true,
+          "sharp": true,
+          "track": 103
+        },
+        {
+          "n": 269,
+          "file": "frames/000269.jpg",
+          "box": [
+            17.9,
+            6.5,
+            147.3,
+            716.2
+          ],
+          "conf": 0.8,
+          "edge": true,
+          "sharp": true,
+          "track": 103
+        },
+        {
+          "n": 274,
+          "file": "frames/000274.jpg",
+          "box": [
+            17.4,
+            25.2,
+            146.5,
+            720.0
+          ],
+          "conf": 0.746,
+          "edge": true,
+          "sharp": false,
+          "track": 103
+        },
+        {
+          "n": 279,
+          "file": "frames/000279.jpg",
+          "box": [
+            271.7,
+            147.7,
+            530.3,
+            539.5
+          ],
+          "conf": 0.855,
+          "edge": false,
+          "sharp": false,
+          "track": 103
+        },
+        {
+          "n": 293,
+          "file": "frames/000293.jpg",
+          "box": [
+            667.2,
+            29.1,
+            928.1,
+            593.0
+          ],
+          "conf": 0.819,
+          "edge": false,
+          "sharp": false,
+          "track": 103
+        },
+        {
+          "n": 294,
+          "file": "frames/000294.jpg",
+          "box": [
+            733.3,
+            32.0,
+            939.5,
+            669.5
+          ],
+          "conf": 0.774,
+          "edge": false,
+          "sharp": true,
+          "track": 103
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "track": 104,
+      "n_sightings": 7,
+      "edge_only": false,
+      "max_conf": 0.837,
+      "best": {
+        "n": 246,
+        "file": "frames/000246.jpg",
+        "box": [
+          332.9,
+          8.4,
+          471.2,
+          711.4
+        ]
+      },
+      "sightings": [
+        {
+          "n": 240,
+          "file": "frames/000240.jpg",
+          "box": [
+            318.9,
+            0.0,
+            459.9,
+            707.0
+          ],
+          "conf": 0.837,
+          "edge": true,
+          "sharp": true,
+          "track": 104
+        },
+        {
+          "n": 246,
+          "file": "frames/000246.jpg",
+          "box": [
+            332.9,
+            8.4,
+            471.2,
+            711.4
+          ],
+          "conf": 0.781,
+          "edge": false,
+          "sharp": true,
+          "track": 104
+        },
+        {
+          "n": 252,
+          "file": "frames/000252.jpg",
+          "box": [
+            330.4,
+            33.2,
+            465.9,
+            720.0
+          ],
+          "conf": 0.818,
+          "edge": true,
+          "sharp": true,
+          "track": 104
+        },
+        {
+          "n": 258,
+          "file": "frames/000258.jpg",
+          "box": [
+            271.3,
+            18.6,
+            402.2,
+            720.0
+          ],
+          "conf": 0.749,
+          "edge": true,
+          "sharp": true,
+          "track": 104
+        },
+        {
+          "n": 263,
+          "file": "frames/000263.jpg",
+          "box": [
+            265.8,
+            50.7,
+            389.1,
+            718.0
+          ],
+          "conf": 0.727,
+          "edge": true,
+          "sharp": true,
+          "track": 104
+        },
+        {
+          "n": 269,
+          "file": "frames/000269.jpg",
+          "box": [
+            282.6,
+            23.5,
+            402.8,
+            717.8
+          ],
+          "conf": 0.664,
+          "edge": true,
+          "sharp": true,
+          "track": 104
+        },
+        {
+          "n": 274,
+          "file": "frames/000274.jpg",
+          "box": [
+            279.1,
+            67.8,
+            399.7,
+            720.0
+          ],
+          "conf": 0.724,
+          "edge": true,
+          "sharp": false,
+          "track": 104
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "track": 105,
+      "n_sightings": 7,
+      "edge_only": true,
+      "max_conf": 0.843,
+      "best": {
+        "n": 240,
+        "file": "frames/000240.jpg",
+        "box": [
+          757.0,
+          0.0,
+          1059.9,
+          708.3
+        ]
+      },
+      "sightings": [
+        {
+          "n": 240,
+          "file": "frames/000240.jpg",
+          "box": [
+            757.0,
+            0.0,
+            1059.9,
+            708.3
+          ],
+          "conf": 0.833,
+          "edge": true,
+          "sharp": true,
+          "track": 105
+        },
+        {
+          "n": 246,
+          "file": "frames/000246.jpg",
+          "box": [
+            759.6,
+            0.0,
+            1049.1,
+            711.8
+          ],
+          "conf": 0.826,
+          "edge": true,
+          "sharp": true,
+          "track": 105
+        },
+        {
+          "n": 252,
+          "file": "frames/000252.jpg",
+          "box": [
+            758.0,
+            5.9,
+            1039.4,
+            720.0
+          ],
+          "conf": 0.843,
+          "edge": true,
+          "sharp": true,
+          "track": 105
+        },
+        {
+          "n": 258,
+          "file": "frames/000258.jpg",
+          "box": [
+            701.5,
+            7.7,
+            972.6,
+            720.0
+          ],
+          "conf": 0.783,
+          "edge": true,
+          "sharp": true,
+          "track": 105
+        },
+        {
+          "n": 263,
+          "file": "frames/000263.jpg",
+          "box": [
+            692.4,
+            3.7,
+            955.6,
+            715.8
+          ],
+          "conf": 0.825,
+          "edge": true,
+          "sharp": true,
+          "track": 105
+        },
+        {
+          "n": 269,
+          "file": "frames/000269.jpg",
+          "box": [
+            703.7,
+            7.2,
+            961.5,
+            717.7
+          ],
+          "conf": 0.765,
+          "edge": true,
+          "sharp": true,
+          "track": 105
+        },
+        {
+          "n": 274,
+          "file": "frames/000274.jpg",
+          "box": [
+            700.0,
+            41.5,
+            953.7,
+            720.0
+          ],
+          "conf": 0.594,
+          "edge": true,
+          "sharp": false,
+          "track": 105
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "track": 106,
+      "n_sightings": 7,
+      "edge_only": false,
+      "max_conf": 0.681,
+      "best": {
+        "n": 258,
+        "file": "frames/000258.jpg",
+        "box": [
+          1081.9,
+          7.9,
+          1213.5,
+          711.6
+        ]
+      },
+      "sightings": [
+        {
+          "n": 240,
+          "file": "frames/000240.jpg",
+          "box": [
+            1138.5,
+            0.0,
+            1280.0,
+            708.4
+          ],
+          "conf": 0.569,
+          "edge": true,
+          "sharp": true,
+          "track": 106
+        },
+        {
+          "n": 246,
+          "file": "frames/000246.jpg",
+          "box": [
+            1139.2,
+            0.0,
+            1278.8,
+            707.8
+          ],
+          "conf": 0.588,
+          "edge": true,
+          "sharp": true,
+          "track": 106
+        },
+        {
+          "n": 252,
+          "file": "frames/000252.jpg",
+          "box": [
+            1138.8,
+            4.7,
+            1278.9,
+            706.1
+          ],
+          "conf": 0.549,
+          "edge": true,
+          "sharp": true,
+          "track": 106
+        },
+        {
+          "n": 258,
+          "file": "frames/000258.jpg",
+          "box": [
+            1081.9,
+            7.9,
+            1213.5,
+            711.6
+          ],
+          "conf": 0.523,
+          "edge": false,
+          "sharp": true,
+          "track": 106
+        },
+        {
+          "n": 263,
+          "file": "frames/000263.jpg",
+          "box": [
+            1073.1,
+            6.5,
+            1194.7,
+            711.0
+          ],
+          "conf": 0.495,
+          "edge": true,
+          "sharp": true,
+          "track": 106
+        },
+        {
+          "n": 269,
+          "file": "frames/000269.jpg",
+          "box": [
+            1081.3,
+            28.5,
+            1196.0,
+            714.1
+          ],
+          "conf": 0.455,
+          "edge": true,
+          "sharp": true,
+          "track": 106
+        },
+        {
+          "n": 274,
+          "file": "frames/000274.jpg",
+          "box": [
+            1076.9,
+            94.8,
+            1184.3,
+            720.0
+          ],
+          "conf": 0.681,
+          "edge": true,
+          "sharp": false,
+          "track": 106
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "track": 107,
+      "n_sightings": 7,
+      "edge_only": true,
+      "max_conf": 0.699,
+      "best": {
+        "n": 240,
+        "file": "frames/000240.jpg",
+        "box": [
+          1010.5,
+          0.0,
+          1183.5,
+          704.4
+        ]
+      },
+      "sightings": [
+        {
+          "n": 240,
+          "file": "frames/000240.jpg",
+          "box": [
+            1010.5,
+            0.0,
+            1183.5,
+            704.4
+          ],
+          "conf": 0.625,
+          "edge": true,
+          "sharp": true,
+          "track": 107
+        },
+        {
+          "n": 246,
+          "file": "frames/000246.jpg",
+          "box": [
+            1016.4,
+            0.0,
+            1185.3,
+            708.7
+          ],
+          "conf": 0.614,
+          "edge": true,
+          "sharp": true,
+          "track": 107
+        },
+        {
+          "n": 252,
+          "file": "frames/000252.jpg",
+          "box": [
+            1016.3,
+            5.6,
+            1181.3,
+            716.7
+          ],
+          "conf": 0.648,
+          "edge": true,
+          "sharp": true,
+          "track": 107
+        },
+        {
+          "n": 258,
+          "file": "frames/000258.jpg",
+          "box": [
+            962.0,
+            7.4,
+            1115.4,
+            717.0
+          ],
+          "conf": 0.603,
+          "edge": true,
+          "sharp": true,
+          "track": 107
+        },
+        {
+          "n": 263,
+          "file": "frames/000263.jpg",
+          "box": [
+            952.7,
+            5.1,
+            1096.7,
+            715.1
+          ],
+          "conf": 0.536,
+          "edge": true,
+          "sharp": true,
+          "track": 107
+        },
+        {
+          "n": 269,
+          "file": "frames/000269.jpg",
+          "box": [
+            962.5,
+            9.8,
+            1100.1,
+            715.5
+          ],
+          "conf": 0.545,
+          "edge": true,
+          "sharp": true,
+          "track": 107
+        },
+        {
+          "n": 274,
+          "file": "frames/000274.jpg",
+          "box": [
+            958.4,
+            70.0,
+            1090.5,
+            720.0
+          ],
+          "conf": 0.699,
+          "edge": true,
+          "sharp": false,
+          "track": 107
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "track": 109,
+      "n_sightings": 6,
+      "edge_only": true,
+      "max_conf": 0.589,
+      "best": {
+        "n": 252,
+        "file": "frames/000252.jpg",
+        "box": [
+          964.2,
+          5.3,
+          1099.7,
+          716.6
+        ]
+      },
+      "sightings": [
+        {
+          "n": 246,
+          "file": "frames/000246.jpg",
+          "box": [
+            966.3,
+            0.4,
+            1108.3,
+            711.7
+          ],
+          "conf": 0.541,
+          "edge": true,
+          "sharp": true,
+          "track": 109
+        },
+        {
+          "n": 252,
+          "file": "frames/000252.jpg",
+          "box": [
+            964.2,
+            5.3,
+            1099.7,
+            716.6
+          ],
+          "conf": 0.576,
+          "edge": true,
+          "sharp": true,
+          "track": 109
+        },
+        {
+          "n": 258,
+          "file": "frames/000258.jpg",
+          "box": [
+            907.6,
+            3.5,
+            1032.2,
+            717.2
+          ],
+          "conf": 0.589,
+          "edge": true,
+          "sharp": true,
+          "track": 109
+        },
+        {
+          "n": 263,
+          "file": "frames/000263.jpg",
+          "box": [
+            897.4,
+            3.0,
+            1016.9,
+            712.8
+          ],
+          "conf": 0.556,
+          "edge": true,
+          "sharp": true,
+          "track": 109
+        },
+        {
+          "n": 269,
+          "file": "frames/000269.jpg",
+          "box": [
+            907.0,
+            5.8,
+            1020.9,
+            715.4
+          ],
+          "conf": 0.486,
+          "edge": true,
+          "sharp": true,
+          "track": 109
+        },
+        {
+          "n": 274,
+          "file": "frames/000274.jpg",
+          "box": [
+            901.3,
+            37.0,
+            1012.7,
+            720.0
+          ],
+          "conf": 0.511,
+          "edge": true,
+          "sharp": false,
+          "track": 109
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "track": 110,
+      "n_sightings": 6,
+      "edge_only": false,
+      "max_conf": 0.564,
+      "best": {
+        "n": 269,
+        "file": "frames/000269.jpg",
+        "box": [
+          1036.3,
+          26.7,
+          1146.0,
+          708.6
+        ]
+      },
+      "sightings": [
+        {
+          "n": 246,
+          "file": "frames/000246.jpg",
+          "box": [
+            1095.9,
+            10.8,
+            1232.7,
+            714.0
+          ],
+          "conf": 0.34,
+          "edge": true,
+          "sharp": true,
+          "track": 110
+        },
+        {
+          "n": 252,
+          "file": "frames/000252.jpg",
+          "box": [
+            1091.1,
+            19.4,
+            1226.6,
+            713.5
+          ],
+          "conf": 0.41,
+          "edge": true,
+          "sharp": true,
+          "track": 110
+        },
+        {
+          "n": 258,
+          "file": "frames/000258.jpg",
+          "box": [
+            1035.6,
+            9.4,
+            1163.6,
+            717.6
+          ],
+          "conf": 0.415,
+          "edge": true,
+          "sharp": true,
+          "track": 110
+        },
+        {
+          "n": 263,
+          "file": "frames/000263.jpg",
+          "box": [
+            1031.7,
+            13.0,
+            1143.4,
+            712.4
+          ],
+          "conf": 0.403,
+          "edge": false,
+          "sharp": true,
+          "track": 110
+        },
+        {
+          "n": 269,
+          "file": "frames/000269.jpg",
+          "box": [
+            1036.3,
+            26.7,
+            1146.0,
+            708.6
+          ],
+          "conf": 0.492,
+          "edge": false,
+          "sharp": true,
+          "track": 110
+        },
+        {
+          "n": 274,
+          "file": "frames/000274.jpg",
+          "box": [
+            1034.5,
+            93.2,
+            1135.8,
+            720.0
+          ],
+          "conf": 0.564,
+          "edge": true,
+          "sharp": false,
+          "track": 110
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "track": 113,
+      "n_sightings": 6,
+      "edge_only": true,
+      "max_conf": 0.874,
+      "best": {
+        "n": 311,
+        "file": "frames/000311.jpg",
+        "box": [
+          814.2,
+          13.3,
+          1146.1,
+          720.0
+        ]
+      },
+      "sightings": [
+        {
+          "n": 294,
+          "file": "frames/000294.jpg",
+          "box": [
+            811.9,
+            10.9,
+            1041.0,
+            719.0
+          ],
+          "conf": 0.874,
+          "edge": true,
+          "sharp": true,
+          "track": 113
+        },
+        {
+          "n": 300,
+          "file": "frames/000300.jpg",
+          "box": [
+            805.9,
+            0.0,
+            1120.9,
+            682.6
+          ],
+          "conf": 0.657,
+          "edge": true,
+          "sharp": true,
+          "track": 113
+        },
+        {
+          "n": 306,
+          "file": "frames/000306.jpg",
+          "box": [
+            815.7,
+            8.5,
+            1145.3,
+            719.8
+          ],
+          "conf": 0.627,
+          "edge": true,
+          "sharp": true,
+          "track": 113
+        },
+        {
+          "n": 311,
+          "file": "frames/000311.jpg",
+          "box": [
+            814.2,
+            13.3,
+            1146.1,
+            720.0
+          ],
+          "conf": 0.648,
+          "edge": true,
+          "sharp": true,
+          "track": 113
+        },
+        {
+          "n": 317,
+          "file": "frames/000317.jpg",
+          "box": [
+            863.3,
+            32.6,
+            1199.8,
+            720.0
+          ],
+          "conf": 0.483,
+          "edge": true,
+          "sharp": true,
+          "track": 113
+        },
+        {
+          "n": 323,
+          "file": "frames/000323.jpg",
+          "box": [
+            927.8,
+            0.0,
+            1279.3,
+            703.3
+          ],
+          "conf": 0.673,
+          "edge": true,
+          "sharp": false,
+          "track": 113
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "track": 114,
+      "n_sightings": 6,
+      "edge_only": true,
+      "max_conf": 0.855,
+      "best": {
+        "n": 294,
+        "file": "frames/000294.jpg",
+        "box": [
+          592.3,
+          9.4,
+          880.8,
+          719.8
+        ]
+      },
+      "sightings": [
+        {
+          "n": 294,
+          "file": "frames/000294.jpg",
+          "box": [
+            592.3,
+            9.4,
+            880.8,
+            719.8
+          ],
+          "conf": 0.839,
+          "edge": true,
+          "sharp": true,
+          "track": 114
+        },
+        {
+          "n": 300,
+          "file": "frames/000300.jpg",
+          "box": [
+            617.5,
+            0.0,
+            933.1,
+            682.8
+          ],
+          "conf": 0.595,
+          "edge": true,
+          "sharp": true,
+          "track": 114
+        },
+        {
+          "n": 306,
+          "file": "frames/000306.jpg",
+          "box": [
+            649.9,
+            9.1,
+            948.4,
+            718.2
+          ],
+          "conf": 0.605,
+          "edge": true,
+          "sharp": true,
+          "track": 114
+        },
+        {
+          "n": 311,
+          "file": "frames/000311.jpg",
+          "box": [
+            652.4,
+            14.2,
+            951.8,
+            717.9
+          ],
+          "conf": 0.591,
+          "edge": true,
+          "sharp": true,
+          "track": 114
+        },
+        {
+          "n": 317,
+          "file": "frames/000317.jpg",
+          "box": [
+            699.6,
+            31.8,
+            1001.3,
+            720.0
+          ],
+          "conf": 0.444,
+          "edge": true,
+          "sharp": true,
+          "track": 114
+        },
+        {
+          "n": 323,
+          "file": "frames/000323.jpg",
+          "box": [
+            751.9,
+            0.0,
+            1067.0,
+            706.2
+          ],
+          "conf": 0.855,
+          "edge": true,
+          "sharp": false,
+          "track": 114
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "track": 115,
+      "n_sightings": 13,
+      "edge_only": true,
+      "max_conf": 0.883,
+      "best": {
+        "n": 332,
+        "file": "frames/000332.jpg",
+        "box": [
+          774.1,
+          94.7,
+          1073.0,
+          720.0
+        ]
+      },
+      "sightings": [
+        {
+          "n": 294,
+          "file": "frames/000294.jpg",
+          "box": [
+            454.5,
+            9.7,
+            740.1,
+            718.4
+          ],
+          "conf": 0.777,
+          "edge": true,
+          "sharp": true,
+          "track": 115
+        },
+        {
+          "n": 300,
+          "file": "frames/000300.jpg",
+          "box": [
+            522.0,
+            0.0,
+            768.8,
+            681.2
+          ],
+          "conf": 0.691,
+          "edge": true,
+          "sharp": true,
+          "track": 115
+        },
+        {
+          "n": 306,
+          "file": "frames/000306.jpg",
+          "box": [
+            568.5,
+            11.5,
+            780.8,
+            715.3
+          ],
+          "conf": 0.603,
+          "edge": true,
+          "sharp": true,
+          "track": 115
+        },
+        {
+          "n": 311,
+          "file": "frames/000311.jpg",
+          "box": [
+            577.4,
+            13.9,
+            784.9,
+            716.7
+          ],
+          "conf": 0.487,
+          "edge": true,
+          "sharp": true,
+          "track": 115
+        },
+        {
+          "n": 317,
+          "file": "frames/000317.jpg",
+          "box": [
+            625.0,
+            32.3,
+            833.1,
+            720.0
+          ],
+          "conf": 0.487,
+          "edge": true,
+          "sharp": true,
+          "track": 115
+        },
+        {
+          "n": 323,
+          "file": "frames/000323.jpg",
+          "box": [
+            670.9,
+            0.0,
+            883.9,
+            703.7
+          ],
+          "conf": 0.858,
+          "edge": true,
+          "sharp": false,
+          "track": 115
+        },
+        {
+          "n": 331,
+          "file": "frames/000331.jpg",
+          "box": [
+            849.8,
+            101.9,
+            1137.0,
+            720.0
+          ],
+          "conf": 0.825,
+          "edge": true,
+          "sharp": false,
+          "track": 115
+        },
+        {
+          "n": 332,
+          "file": "frames/000332.jpg",
+          "box": [
+            774.1,
+            94.7,
+            1073.0,
+            720.0
+          ],
+          "conf": 0.883,
+          "edge": true,
+          "sharp": true,
+          "track": 115
+        },
+        {
+          "n": 338,
+          "file": "frames/000338.jpg",
+          "box": [
+            725.2,
+            3.1,
+            931.8,
+            655.8
+          ],
+          "conf": 0.736,
+          "edge": true,
+          "sharp": true,
+          "track": 115
+        },
+        {
+          "n": 343,
+          "file": "frames/000343.jpg",
+          "box": [
+            674.9,
+            1.9,
+            854.9,
+            681.1
+          ],
+          "conf": 0.787,
+          "edge": true,
+          "sharp": true,
+          "track": 115
+        },
+        {
+          "n": 349,
+          "file": "frames/000349.jpg",
+          "box": [
+            648.7,
+            0.4,
+            820.6,
+            699.9
+          ],
+          "conf": 0.862,
+          "edge": true,
+          "sharp": true,
+          "track": 115
+        },
+        {
+          "n": 354,
+          "file": "frames/000354.jpg",
+          "box": [
+            656.1,
+            0.0,
+            826.9,
+            705.5
+          ],
+          "conf": 0.859,
+          "edge": true,
+          "sharp": true,
+          "track": 115
+        },
+        {
+          "n": 360,
+          "file": "frames/000360.jpg",
+          "box": [
+            798.6,
+            0.0,
+            967.8,
+            711.5
+          ],
+          "conf": 0.671,
+          "edge": true,
+          "sharp": false,
+          "track": 115
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "track": 116,
+      "n_sightings": 6,
+      "edge_only": true,
+      "max_conf": 0.703,
+      "best": {
+        "n": 294,
+        "file": "frames/000294.jpg",
+        "box": [
+          395.4,
+          10.2,
+          612.4,
+          716.8
+        ]
+      },
+      "sightings": [
+        {
+          "n": 294,
+          "file": "frames/000294.jpg",
+          "box": [
+            395.4,
+            10.2,
+            612.4,
+            716.8
+          ],
+          "conf": 0.62,
+          "edge": true,
+          "sharp": true,
+          "track": 116
+        },
+        {
+          "n": 300,
+          "file": "frames/000300.jpg",
+          "box": [
+            448.8,
+            0.0,
+            670.4,
+            686.7
+          ],
+          "conf": 0.588,
+          "edge": true,
+          "sharp": true,
+          "track": 116
+        },
+        {
+          "n": 306,
+          "file": "frames/000306.jpg",
+          "box": [
+            499.6,
+            12.2,
+            697.8,
+            718.0
+          ],
+          "conf": 0.566,
+          "edge": true,
+          "sharp": true,
+          "track": 116
+        },
+        {
+          "n": 311,
+          "file": "frames/000311.jpg",
+          "box": [
+            507.5,
+            12.4,
+            705.2,
+            718.2
+          ],
+          "conf": 0.551,
+          "edge": true,
+          "sharp": true,
+          "track": 116
+        },
+        {
+          "n": 317,
+          "file": "frames/000317.jpg",
+          "box": [
+            558.5,
+            28.9,
+            755.4,
+            720.0
+          ],
+          "conf": 0.609,
+          "edge": true,
+          "sharp": true,
+          "track": 116
+        },
+        {
+          "n": 323,
+          "file": "frames/000323.jpg",
+          "box": [
+            607.9,
+            0.0,
+            794.7,
+            700.5
+          ],
+          "conf": 0.703,
+          "edge": true,
+          "sharp": false,
+          "track": 116
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "track": 117,
+      "n_sightings": 9,
+      "edge_only": false,
+      "max_conf": 0.892,
+      "best": {
+        "n": 332,
+        "file": "frames/000332.jpg",
+        "box": [
+          259.6,
+          46.3,
+          516.9,
+          670.6
+        ]
+      },
+      "sightings": [
+        {
+          "n": 294,
+          "file": "frames/000294.jpg",
+          "box": [
+            89.4,
+            10.2,
+            223.9,
+            711.5
+          ],
+          "conf": 0.587,
+          "edge": false,
+          "sharp": true,
+          "track": 117
+        },
+        {
+          "n": 328,
+          "file": "frames/000328.jpg",
+          "box": [
+            105.5,
+            34.7,
+            440.3,
+            720.0
+          ],
+          "conf": 0.832,
+          "edge": true,
+          "sharp": false,
+          "track": 117
+        },
+        {
+          "n": 331,
+          "file": "frames/000331.jpg",
+          "box": [
+            221.6,
+            11.2,
+            450.6,
+            708.0
+          ],
+          "conf": 0.889,
+          "edge": false,
+          "sharp": false,
+          "track": 117
+        },
+        {
+          "n": 332,
+          "file": "frames/000332.jpg",
+          "box": [
+            259.6,
+            46.3,
+            516.9,
+            670.6
+          ],
+          "conf": 0.892,
+          "edge": false,
+          "sharp": true,
+          "track": 117
+        },
+        {
+          "n": 338,
+          "file": "frames/000338.jpg",
+          "box": [
+            288.8,
+            0.0,
+            476.7,
+            647.1
+          ],
+          "conf": 0.875,
+          "edge": true,
+          "sharp": true,
+          "track": 117
+        },
+        {
+          "n": 343,
+          "file": "frames/000343.jpg",
+          "box": [
+            252.8,
+            14.6,
+            418.9,
+            692.7
+          ],
+          "conf": 0.867,
+          "edge": false,
+          "sharp": true,
+          "track": 117
+        },
+        {
+          "n": 349,
+          "file": "frames/000349.jpg",
+          "box": [
+            230.8,
+            16.1,
+            391.9,
+            714.9
+          ],
+          "conf": 0.854,
+          "edge": true,
+          "sharp": true,
+          "track": 117
+        },
+        {
+          "n": 354,
+          "file": "frames/000354.jpg",
+          "box": [
+            237.5,
+            10.2,
+            399.4,
+            720.0
+          ],
+          "conf": 0.848,
+          "edge": true,
+          "sharp": true,
+          "track": 117
+        },
+        {
+          "n": 360,
+          "file": "frames/000360.jpg",
+          "box": [
+            355.3,
+            0.0,
+            532.7,
+            720.0
+          ],
+          "conf": 0.869,
+          "edge": true,
+          "sharp": false,
+          "track": 117
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "track": 118,
+      "n_sightings": 6,
+      "edge_only": false,
+      "max_conf": 0.778,
+      "best": {
+        "n": 294,
+        "file": "frames/000294.jpg",
+        "box": [
+          260.9,
+          12.2,
+          379.9,
+          706.4
+        ]
+      },
+      "sightings": [
+        {
+          "n": 294,
+          "file": "frames/000294.jpg",
+          "box": [
+            260.9,
+            12.2,
+            379.9,
+            706.4
+          ],
+          "conf": 0.532,
+          "edge": false,
+          "sharp": true,
+          "track": 118
+        },
+        {
+          "n": 300,
+          "file": "frames/000300.jpg",
+          "box": [
+            225.3,
+            0.0,
+            368.3,
+            672.5
+          ],
+          "conf": 0.724,
+          "edge": true,
+          "sharp": true,
+          "track": 118
+        },
+        {
+          "n": 306,
+          "file": "frames/000306.jpg",
+          "box": [
+            246.5,
+            31.4,
+            380.5,
+            717.6
+          ],
+          "conf": 0.729,
+          "edge": true,
+          "sharp": true,
+          "track": 118
+        },
+        {
+          "n": 311,
+          "file": "frames/000311.jpg",
+          "box": [
+            249.5,
+            36.1,
+            377.7,
+            720.0
+          ],
+          "conf": 0.749,
+          "edge": true,
+          "sharp": true,
+          "track": 118
+        },
+        {
+          "n": 317,
+          "file": "frames/000317.jpg",
+          "box": [
+            305.7,
+            94.4,
+            434.7,
+            720.0
+          ],
+          "conf": 0.72,
+          "edge": true,
+          "sharp": true,
+          "track": 118
+        },
+        {
+          "n": 323,
+          "file": "frames/000323.jpg",
+          "box": [
+            301.5,
+            0.7,
+            438.1,
+            710.6
+          ],
+          "conf": 0.778,
+          "edge": true,
+          "sharp": false,
+          "track": 118
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "track": 124,
+      "n_sightings": 3,
+      "edge_only": true,
+      "max_conf": 0.84,
+      "best": {
+        "n": 311,
+        "file": "frames/000311.jpg",
+        "box": [
+          1131.3,
+          235.1,
+          1280.0,
+          710.7
+        ]
+      },
+      "sightings": [
+        {
+          "n": 306,
+          "file": "frames/000306.jpg",
+          "box": [
+            1129.7,
+            244.6,
+            1280.0,
+            717.6
+          ],
+          "conf": 0.827,
+          "edge": true,
+          "sharp": true,
+          "track": 124
+        },
+        {
+          "n": 311,
+          "file": "frames/000311.jpg",
+          "box": [
+            1131.3,
+            235.1,
+            1280.0,
+            710.7
+          ],
+          "conf": 0.84,
+          "edge": true,
+          "sharp": true,
+          "track": 124
+        },
+        {
+          "n": 317,
+          "file": "frames/000317.jpg",
+          "box": [
+            1191.3,
+            293.6,
+            1280.0,
+            720.0
+          ],
+          "conf": 0.783,
+          "edge": true,
+          "sharp": true,
+          "track": 124
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "track": 125,
+      "n_sightings": 4,
+      "edge_only": false,
+      "max_conf": 0.764,
+      "best": {
+        "n": 311,
+        "file": "frames/000311.jpg",
+        "box": [
+          1043.3,
+          102.1,
+          1204.7,
+          711.5
+        ]
+      },
+      "sightings": [
+        {
+          "n": 306,
+          "file": "frames/000306.jpg",
+          "box": [
+            1041.9,
+            112.5,
+            1199.2,
+            717.4
+          ],
+          "conf": 0.764,
+          "edge": true,
+          "sharp": true,
+          "track": 125
+        },
+        {
+          "n": 311,
+          "file": "frames/000311.jpg",
+          "box": [
+            1043.3,
+            102.1,
+            1204.7,
+            711.5
+          ],
+          "conf": 0.712,
+          "edge": false,
+          "sharp": true,
+          "track": 125
+        },
+        {
+          "n": 317,
+          "file": "frames/000317.jpg",
+          "box": [
+            1101.9,
+            162.7,
+            1259.4,
+            720.0
+          ],
+          "conf": 0.751,
+          "edge": true,
+          "sharp": true,
+          "track": 125
+        },
+        {
+          "n": 323,
+          "file": "frames/000323.jpg",
+          "box": [
+            1179.5,
+            35.2,
+            1280.0,
+            679.8
+          ],
+          "conf": 0.701,
+          "edge": true,
+          "sharp": false,
+          "track": 125
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "track": 126,
+      "n_sightings": 5,
+      "edge_only": false,
+      "max_conf": 0.827,
+      "best": {
+        "n": 311,
+        "file": "frames/000311.jpg",
+        "box": [
+          108.5,
+          12.2,
+          182.9,
+          712.6
+        ]
+      },
+      "sightings": [
+        {
+          "n": 306,
+          "file": "frames/000306.jpg",
+          "box": [
+            103.6,
+            17.0,
+            178.4,
+            720.0
+          ],
+          "conf": 0.567,
+          "edge": true,
+          "sharp": true,
+          "track": 126
+        },
+        {
+          "n": 311,
+          "file": "frames/000311.jpg",
+          "box": [
+            108.5,
+            12.2,
+            182.9,
+            712.6
+          ],
+          "conf": 0.602,
+          "edge": false,
+          "sharp": true,
+          "track": 126
+        },
+        {
+          "n": 317,
+          "file": "frames/000317.jpg",
+          "box": [
+            166.7,
+            19.1,
+            238.1,
+            720.0
+          ],
+          "conf": 0.525,
+          "edge": true,
+          "sharp": true,
+          "track": 126
+        },
+        {
+          "n": 323,
+          "file": "frames/000323.jpg",
+          "box": [
+            147.3,
+            0.0,
+            231.4,
+            696.6
+          ],
+          "conf": 0.572,
+          "edge": true,
+          "sharp": false,
+          "track": 126
+        },
+        {
+          "n": 331,
+          "file": "frames/000331.jpg",
+          "box": [
+            103.8,
+            28.6,
+            279.9,
+            720.0
+          ],
+          "conf": 0.827,
+          "edge": true,
+          "sharp": false,
+          "track": 126
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "track": 127,
+      "n_sightings": 14,
+      "edge_only": false,
+      "max_conf": 0.904,
+      "best": {
+        "n": 332,
+        "file": "frames/000332.jpg",
+        "box": [
+          592.5,
+          66.0,
+          862.3,
+          688.8
+        ]
+      },
+      "sightings": [
+        {
+          "n": 306,
+          "file": "frames/000306.jpg",
+          "box": [
+            445.8,
+            8.4,
+            533.9,
+            719.3
+          ],
+          "conf": 0.546,
+          "edge": true,
+          "sharp": true,
+          "track": 127
+        },
+        {
+          "n": 311,
+          "file": "frames/000311.jpg",
+          "box": [
+            446.1,
+            3.1,
+            539.2,
+            714.1
+          ],
+          "conf": 0.574,
+          "edge": true,
+          "sharp": true,
+          "track": 127
+        },
+        {
+          "n": 317,
+          "file": "frames/000317.jpg",
+          "box": [
+            485.6,
+            16.9,
+            590.7,
+            720.0
+          ],
+          "conf": 0.478,
+          "edge": true,
+          "sharp": true,
+          "track": 127
+        },
+        {
+          "n": 323,
+          "file": "frames/000323.jpg",
+          "box": [
+            506.4,
+            0.0,
+            611.4,
+            698.2
+          ],
+          "conf": 0.67,
+          "edge": true,
+          "sharp": false,
+          "track": 127
+        },
+        {
+          "n": 331,
+          "file": "frames/000331.jpg",
+          "box": [
+            630.1,
+            11.5,
+            850.0,
+            720.0
+          ],
+          "conf": 0.809,
+          "edge": true,
+          "sharp": false,
+          "track": 127
+        },
+        {
+          "n": 332,
+          "file": "frames/000332.jpg",
+          "box": [
+            592.5,
+            66.0,
+            862.3,
+            688.8
+          ],
+          "conf": 0.904,
+          "edge": false,
+          "sharp": true,
+          "track": 127
+        },
+        {
+          "n": 338,
+          "file": "frames/000338.jpg",
+          "box": [
+            575.7,
+            0.0,
+            761.2,
+            643.2
+          ],
+          "conf": 0.838,
+          "edge": true,
+          "sharp": true,
+          "track": 127
+        },
+        {
+          "n": 343,
+          "file": "frames/000343.jpg",
+          "box": [
+            533.9,
+            3.6,
+            692.1,
+            676.5
+          ],
+          "conf": 0.836,
+          "edge": true,
+          "sharp": true,
+          "track": 127
+        },
+        {
+          "n": 349,
+          "file": "frames/000349.jpg",
+          "box": [
+            513.8,
+            4.6,
+            658.7,
+            696.2
+          ],
+          "conf": 0.865,
+          "edge": true,
+          "sharp": true,
+          "track": 127
+        },
+        {
+          "n": 354,
+          "file": "frames/000354.jpg",
+          "box": [
+            521.2,
+            0.0,
+            662.7,
+            703.2
+          ],
+          "conf": 0.84,
+          "edge": true,
+          "sharp": true,
+          "track": 127
+        },
+        {
+          "n": 360,
+          "file": "frames/000360.jpg",
+          "box": [
+            643.0,
+            0.0,
+            822.4,
+            715.7
+          ],
+          "conf": 0.884,
+          "edge": true,
+          "sharp": false,
+          "track": 127
+        },
+        {
+          "n": 374,
+          "file": "frames/000374.jpg",
+          "box": [
+            334.6,
+            124.4,
+            777.6,
+            520.3
+          ],
+          "conf": 0.675,
+          "edge": false,
+          "sharp": false,
+          "track": 127
+        },
+        {
+          "n": 378,
+          "file": "frames/000378.jpg",
+          "box": [
+            197.0,
+            63.9,
+            480.4,
+            530.3
+          ],
+          "conf": 0.857,
+          "edge": false,
+          "sharp": false,
+          "track": 127
+        },
+        {
+          "n": 379,
+          "file": "frames/000379.jpg",
+          "box": [
+            138.6,
+            143.0,
+            330.6,
+            710.9
+          ],
+          "conf": 0.828,
+          "edge": false,
+          "sharp": true,
+          "track": 127
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "track": 128,
+      "n_sightings": 5,
+      "edge_only": true,
+      "max_conf": 0.846,
+      "best": {
+        "n": 311,
+        "file": "frames/000311.jpg",
+        "box": [
+          39.4,
+          3.7,
+          129.3,
+          714.8
+        ]
+      },
+      "sightings": [
+        {
+          "n": 306,
+          "file": "frames/000306.jpg",
+          "box": [
+            34.1,
+            12.9,
+            120.6,
+            720.0
+          ],
+          "conf": 0.47,
+          "edge": true,
+          "sharp": true,
+          "track": 128
+        },
+        {
+          "n": 311,
+          "file": "frames/000311.jpg",
+          "box": [
+            39.4,
+            3.7,
+            129.3,
+            714.8
+          ],
+          "conf": 0.517,
+          "edge": true,
+          "sharp": true,
+          "track": 128
+        },
+        {
+          "n": 317,
+          "file": "frames/000317.jpg",
+          "box": [
+            97.7,
+            15.3,
+            181.3,
+            720.0
+          ],
+          "conf": 0.442,
+          "edge": true,
+          "sharp": true,
+          "track": 128
+        },
+        {
+          "n": 323,
+          "file": "frames/000323.jpg",
+          "box": [
+            79.6,
+            0.0,
+            169.0,
+            695.7
+          ],
+          "conf": 0.547,
+          "edge": true,
+          "sharp": false,
+          "track": 128
+        },
+        {
+          "n": 331,
+          "file": "frames/000331.jpg",
+          "box": [
+            3.0,
+            44.8,
+            160.3,
+            720.0
+          ],
+          "conf": 0.846,
+          "edge": true,
+          "sharp": false,
+          "track": 128
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "track": 131,
+      "n_sightings": 9,
+      "edge_only": false,
+      "max_conf": 0.875,
+      "best": {
+        "n": 332,
+        "file": "frames/000332.jpg",
+        "box": [
+          452.5,
+          66.1,
+          692.7,
+          668.4
+        ]
+      },
+      "sightings": [
+        {
+          "n": 317,
+          "file": "frames/000317.jpg",
+          "box": [
+            442.4,
+            28.5,
+            518.2,
+            720.0
+          ],
+          "conf": 0.446,
+          "edge": true,
+          "sharp": true,
+          "track": 131
+        },
+        {
+          "n": 323,
+          "file": "frames/000323.jpg",
+          "box": [
+            445.4,
+            0.0,
+            540.1,
+            703.6
+          ],
+          "conf": 0.486,
+          "edge": true,
+          "sharp": false,
+          "track": 131
+        },
+        {
+          "n": 331,
+          "file": "frames/000331.jpg",
+          "box": [
+            461.9,
+            50.4,
+            676.4,
+            720.0
+          ],
+          "conf": 0.875,
+          "edge": true,
+          "sharp": false,
+          "track": 131
+        },
+        {
+          "n": 332,
+          "file": "frames/000332.jpg",
+          "box": [
+            452.5,
+            66.1,
+            692.7,
+            668.4
+          ],
+          "conf": 0.809,
+          "edge": false,
+          "sharp": true,
+          "track": 131
+        },
+        {
+          "n": 338,
+          "file": "frames/000338.jpg",
+          "box": [
+            465.0,
+            0.3,
+            608.1,
+            640.5
+          ],
+          "conf": 0.803,
+          "edge": true,
+          "sharp": true,
+          "track": 131
+        },
+        {
+          "n": 343,
+          "file": "frames/000343.jpg",
+          "box": [
+            426.4,
+            6.8,
+            543.3,
+            673.8
+          ],
+          "conf": 0.83,
+          "edge": true,
+          "sharp": true,
+          "track": 131
+        },
+        {
+          "n": 349,
+          "file": "frames/000349.jpg",
+          "box": [
+            402.0,
+            4.8,
+            513.0,
+            697.3
+          ],
+          "conf": 0.785,
+          "edge": true,
+          "sharp": true,
+          "track": 131
+        },
+        {
+          "n": 354,
+          "file": "frames/000354.jpg",
+          "box": [
+            409.1,
+            0.0,
+            519.7,
+            705.3
+          ],
+          "conf": 0.781,
+          "edge": true,
+          "sharp": true,
+          "track": 131
+        },
+        {
+          "n": 360,
+          "file": "frames/000360.jpg",
+          "box": [
+            532.3,
+            0.0,
+            656.4,
+            715.4
+          ],
+          "conf": 0.79,
+          "edge": true,
+          "sharp": false,
+          "track": 131
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "track": 142,
+      "n_sightings": 6,
+      "edge_only": false,
+      "max_conf": 0.892,
+      "best": {
+        "n": 338,
+        "file": "frames/000338.jpg",
+        "box": [
+          873.9,
+          13.1,
+          1073.3,
+          674.3
+        ]
+      },
+      "sightings": [
+        {
+          "n": 332,
+          "file": "frames/000332.jpg",
+          "box": [
+            971.1,
+            99.9,
+            1228.0,
+            720.0
+          ],
+          "conf": 0.892,
+          "edge": true,
+          "sharp": true,
+          "track": 142
+        },
+        {
+          "n": 338,
+          "file": "frames/000338.jpg",
+          "box": [
+            873.9,
+            13.1,
+            1073.3,
+            674.3
+          ],
+          "conf": 0.879,
+          "edge": false,
+          "sharp": true,
+          "track": 142
+        },
+        {
+          "n": 343,
+          "file": "frames/000343.jpg",
+          "box": [
+            816.4,
+            14.0,
+            994.3,
+            707.2
+          ],
+          "conf": 0.884,
+          "edge": false,
+          "sharp": true,
+          "track": 142
+        },
+        {
+          "n": 349,
+          "file": "frames/000349.jpg",
+          "box": [
+            791.7,
+            10.9,
+            959.8,
+            720.0
+          ],
+          "conf": 0.799,
+          "edge": true,
+          "sharp": true,
+          "track": 142
+        },
+        {
+          "n": 354,
+          "file": "frames/000354.jpg",
+          "box": [
+            799.2,
+            4.2,
+            964.7,
+            720.0
+          ],
+          "conf": 0.806,
+          "edge": true,
+          "sharp": true,
+          "track": 142
+        },
+        {
+          "n": 360,
+          "file": "frames/000360.jpg",
+          "box": [
+            933.5,
+            0.0,
+            1127.7,
+            720.0
+          ],
+          "conf": 0.853,
+          "edge": true,
+          "sharp": false,
+          "track": 142
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "track": 144,
+      "n_sightings": 4,
+      "edge_only": true,
+      "max_conf": 0.893,
+      "best": {
+        "n": 343,
+        "file": "frames/000343.jpg",
+        "box": [
+          982.4,
+          45.6,
+          1212.7,
+          713.1
+        ]
+      },
+      "sightings": [
+        {
+          "n": 343,
+          "file": "frames/000343.jpg",
+          "box": [
+            982.4,
+            45.6,
+            1212.7,
+            713.1
+          ],
+          "conf": 0.88,
+          "edge": true,
+          "sharp": true,
+          "track": 144
+        },
+        {
+          "n": 349,
+          "file": "frames/000349.jpg",
+          "box": [
+            953.4,
+            57.4,
+            1177.3,
+            716.3
+          ],
+          "conf": 0.893,
+          "edge": true,
+          "sharp": true,
+          "track": 144
+        },
+        {
+          "n": 354,
+          "file": "frames/000354.jpg",
+          "box": [
+            959.5,
+            57.4,
+            1182.8,
+            715.0
+          ],
+          "conf": 0.891,
+          "edge": true,
+          "sharp": true,
+          "track": 144
+        },
+        {
+          "n": 360,
+          "file": "frames/000360.jpg",
+          "box": [
+            1105.2,
+            52.0,
+            1280.0,
+            720.0
+          ],
+          "conf": 0.735,
+          "edge": true,
+          "sharp": false,
+          "track": 144
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "track": 145,
+      "n_sightings": 2,
+      "edge_only": true,
+      "max_conf": 0.84,
+      "best": {
+        "n": 354,
+        "file": "frames/000354.jpg",
+        "box": [
+          1154.8,
+          59.9,
+          1279.2,
+          717.5
+        ]
+      },
+      "sightings": [
+        {
+          "n": 349,
+          "file": "frames/000349.jpg",
+          "box": [
+            1149.9,
+            59.2,
+            1272.6,
+            718.9
+          ],
+          "conf": 0.839,
+          "edge": true,
+          "sharp": true,
+          "track": 145
+        },
+        {
+          "n": 354,
+          "file": "frames/000354.jpg",
+          "box": [
+            1154.8,
+            59.9,
+            1279.2,
+            717.5
+          ],
+          "conf": 0.84,
+          "edge": true,
+          "sharp": true,
+          "track": 145
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "track": 166,
+      "n_sightings": 4,
+      "edge_only": true,
+      "max_conf": 0.898,
+      "best": {
+        "n": 414,
+        "file": "frames/000414.jpg",
+        "box": [
+          164.8,
+          0.0,
+          308.7,
+          712.5
+        ]
+      },
+      "sightings": [
+        {
+          "n": 396,
+          "file": "frames/000396.jpg",
+          "box": [
+            239.6,
+            4.1,
+            384.0,
+            713.3
+          ],
+          "conf": 0.789,
+          "edge": true,
+          "sharp": false,
+          "track": 166
+        },
+        {
+          "n": 402,
+          "file": "frames/000402.jpg",
+          "box": [
+            233.8,
+            14.9,
+            367.2,
+            720.0
+          ],
+          "conf": 0.898,
+          "edge": true,
+          "sharp": false,
+          "track": 166
+        },
+        {
+          "n": 408,
+          "file": "frames/000408.jpg",
+          "box": [
+            233.2,
+            2.4,
+            363.9,
+            709.7
+          ],
+          "conf": 0.895,
+          "edge": true,
+          "sharp": false,
+          "track": 166
+        },
+        {
+          "n": 414,
+          "file": "frames/000414.jpg",
+          "box": [
+            164.8,
+            0.0,
+            308.7,
+            712.5
+          ],
+          "conf": 0.838,
+          "edge": true,
+          "sharp": false,
+          "track": 166
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "track": 167,
+      "n_sightings": 4,
+      "edge_only": true,
+      "max_conf": 0.861,
+      "best": {
+        "n": 402,
+        "file": "frames/000402.jpg",
+        "box": [
+          447.9,
+          15.1,
+          637.6,
+          720.0
+        ]
+      },
+      "sightings": [
+        {
+          "n": 396,
+          "file": "frames/000396.jpg",
+          "box": [
+            453.5,
+            6.7,
+            714.3,
+            714.6
+          ],
+          "conf": 0.405,
+          "edge": true,
+          "sharp": false,
+          "track": 167
+        },
+        {
+          "n": 402,
+          "file": "frames/000402.jpg",
+          "box": [
+            447.9,
+            15.1,
+            637.6,
+            720.0
+          ],
+          "conf": 0.767,
+          "edge": true,
+          "sharp": false,
+          "track": 167
+        },
+        {
+          "n": 408,
+          "file": "frames/000408.jpg",
+          "box": [
+            443.5,
+            3.1,
+            597.3,
+            710.8
+          ],
+          "conf": 0.753,
+          "edge": true,
+          "sharp": false,
+          "track": 167
+        },
+        {
+          "n": 414,
+          "file": "frames/000414.jpg",
+          "box": [
+            383.0,
+            0.0,
+            527.2,
+            712.8
+          ],
+          "conf": 0.861,
+          "edge": true,
+          "sharp": false,
+          "track": 167
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "track": 168,
+      "n_sightings": 10,
+      "edge_only": true,
+      "max_conf": 0.882,
+      "best": {
+        "n": 427,
+        "file": "frames/000427.jpg",
+        "box": [
+          105.2,
+          0.0,
+          430.9,
+          720.0
+        ]
+      },
+      "sightings": [
+        {
+          "n": 396,
+          "file": "frames/000396.jpg",
+          "box": [
+            382.7,
+            5.9,
+            463.6,
+            716.6
+          ],
+          "conf": 0.749,
+          "edge": true,
+          "sharp": false,
+          "track": 168
+        },
+        {
+          "n": 402,
+          "file": "frames/000402.jpg",
+          "box": [
+            376.5,
+            15.7,
+            456.4,
+            720.0
+          ],
+          "conf": 0.73,
+          "edge": true,
+          "sharp": false,
+          "track": 168
+        },
+        {
+          "n": 408,
+          "file": "frames/000408.jpg",
+          "box": [
+            373.2,
+            3.2,
+            452.9,
+            713.2
+          ],
+          "conf": 0.782,
+          "edge": true,
+          "sharp": false,
+          "track": 168
+        },
+        {
+          "n": 414,
+          "file": "frames/000414.jpg",
+          "box": [
+            304.7,
+            0.0,
+            392.1,
+            713.8
+          ],
+          "conf": 0.79,
+          "edge": true,
+          "sharp": false,
+          "track": 168
+        },
+        {
+          "n": 419,
+          "file": "frames/000419.jpg",
+          "box": [
+            242.7,
+            0.0,
+            458.7,
+            720.0
+          ],
+          "conf": 0.802,
+          "edge": true,
+          "sharp": false,
+          "track": 168
+        },
+        {
+          "n": 421,
+          "file": "frames/000421.jpg",
+          "box": [
+            19.4,
+            0.0,
+            285.1,
+            720.0
+          ],
+          "conf": 0.879,
+          "edge": true,
+          "sharp": true,
+          "track": 168
+        },
+        {
+          "n": 427,
+          "file": "frames/000427.jpg",
+          "box": [
+            105.2,
+            0.0,
+            430.9,
+            720.0
+          ],
+          "conf": 0.882,
+          "edge": true,
+          "sharp": true,
+          "track": 168
+        },
+        {
+          "n": 433,
+          "file": "frames/000433.jpg",
+          "box": [
+            84.6,
+            1.4,
+            418.3,
+            720.0
+          ],
+          "conf": 0.844,
+          "edge": true,
+          "sharp": true,
+          "track": 168
+        },
+        {
+          "n": 439,
+          "file": "frames/000439.jpg",
+          "box": [
+            90.6,
+            126.0,
+            418.0,
+            720.0
+          ],
+          "conf": 0.815,
+          "edge": true,
+          "sharp": true,
+          "track": 168
+        },
+        {
+          "n": 444,
+          "file": "frames/000444.jpg",
+          "box": [
+            72.6,
+            69.8,
+            411.8,
+            720.0
+          ],
+          "conf": 0.799,
+          "edge": true,
+          "sharp": true,
+          "track": 168
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "track": 169,
+      "n_sightings": 8,
+      "edge_only": false,
+      "max_conf": 0.836,
+      "best": {
+        "n": 419,
+        "file": "frames/000419.jpg",
+        "box": [
+          494.0,
+          25.0,
+          630.8,
+          657.3
+        ]
+      },
+      "sightings": [
+        {
+          "n": 419,
+          "file": "frames/000419.jpg",
+          "box": [
+            494.0,
+            25.0,
+            630.8,
+            657.3
+          ],
+          "conf": 0.801,
+          "edge": false,
+          "sharp": false,
+          "track": 169
+        },
+        {
+          "n": 421,
+          "file": "frames/000421.jpg",
+          "box": [
+            275.9,
+            3.0,
+            419.3,
+            691.1
+          ],
+          "conf": 0.771,
+          "edge": true,
+          "sharp": true,
+          "track": 169
+        },
+        {
+          "n": 427,
+          "file": "frames/000427.jpg",
+          "box": [
+            419.7,
+            0.0,
+            565.2,
+            716.2
+          ],
+          "conf": 0.773,
+          "edge": true,
+          "sharp": true,
+          "track": 169
+        },
+        {
+          "n": 433,
+          "file": "frames/000433.jpg",
+          "box": [
+            390.9,
+            3.7,
+            551.4,
+            720.0
+          ],
+          "conf": 0.799,
+          "edge": true,
+          "sharp": true,
+          "track": 169
+        },
+        {
+          "n": 439,
+          "file": "frames/000439.jpg",
+          "box": [
+            411.2,
+            216.0,
+            549.5,
+            720.0
+          ],
+          "conf": 0.783,
+          "edge": true,
+          "sharp": true,
+          "track": 169
+        },
+        {
+          "n": 444,
+          "file": "frames/000444.jpg",
+          "box": [
+            412.1,
+            194.8,
+            545.8,
+            713.1
+          ],
+          "conf": 0.813,
+          "edge": true,
+          "sharp": true,
+          "track": 169
+        },
+        {
+          "n": 455,
+          "file": "frames/000455.jpg",
+          "box": [
+            442.7,
+            0.0,
+            647.9,
+            720.0
+          ],
+          "conf": 0.836,
+          "edge": true,
+          "sharp": false,
+          "track": 169
+        },
+        {
+          "n": 457,
+          "file": "frames/000457.jpg",
+          "box": [
+            238.7,
+            1.1,
+            468.0,
+            720.0
+          ],
+          "conf": 0.752,
+          "edge": true,
+          "sharp": true,
+          "track": 169
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "track": 170,
+      "n_sightings": 5,
+      "edge_only": true,
+      "max_conf": 0.882,
+      "best": {
+        "n": 444,
+        "file": "frames/000444.jpg",
+        "box": [
+          551.5,
+          0.0,
+          722.9,
+          705.9
+        ]
+      },
+      "sightings": [
+        {
+          "n": 421,
+          "file": "frames/000421.jpg",
+          "box": [
+            403.9,
+            3.8,
+            560.4,
+            713.7
+          ],
+          "conf": 0.869,
+          "edge": true,
+          "sharp": true,
+          "track": 170
+        },
+        {
+          "n": 427,
+          "file": "frames/000427.jpg",
+          "box": [
+            561.2,
+            0.0,
+            733.2,
+            720.0
+          ],
+          "conf": 0.847,
+          "edge": true,
+          "sharp": true,
+          "track": 170
+        },
+        {
+          "n": 433,
+          "file": "frames/000433.jpg",
+          "box": [
+            550.4,
+            7.2,
+            716.6,
+            717.7
+          ],
+          "conf": 0.87,
+          "edge": true,
+          "sharp": true,
+          "track": 170
+        },
+        {
+          "n": 439,
+          "file": "frames/000439.jpg",
+          "box": [
+            550.0,
+            48.1,
+            718.1,
+            720.0
+          ],
+          "conf": 0.863,
+          "edge": true,
+          "sharp": true,
+          "track": 170
+        },
+        {
+          "n": 444,
+          "file": "frames/000444.jpg",
+          "box": [
+            551.5,
+            0.0,
+            722.9,
+            705.9
+          ],
+          "conf": 0.882,
+          "edge": true,
+          "sharp": true,
+          "track": 170
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "track": 171,
+      "n_sightings": 5,
+      "edge_only": false,
+      "max_conf": 0.666,
+      "best": {
+        "n": 444,
+        "file": "frames/000444.jpg",
+        "box": [
+          728.9,
+          136.7,
+          817.3,
+          707.2
+        ]
+      },
+      "sightings": [
+        {
+          "n": 421,
+          "file": "frames/000421.jpg",
+          "box": [
+            548.4,
+            8.0,
+            649.5,
+            713.3
+          ],
+          "conf": 0.583,
+          "edge": true,
+          "sharp": true,
+          "track": 171
+        },
+        {
+          "n": 427,
+          "file": "frames/000427.jpg",
+          "box": [
+            720.0,
+            0.0,
+            834.4,
+            720.0
+          ],
+          "conf": 0.507,
+          "edge": true,
+          "sharp": true,
+          "track": 171
+        },
+        {
+          "n": 433,
+          "file": "frames/000433.jpg",
+          "box": [
+            700.9,
+            8.1,
+            816.9,
+            718.2
+          ],
+          "conf": 0.666,
+          "edge": true,
+          "sharp": true,
+          "track": 171
+        },
+        {
+          "n": 439,
+          "file": "frames/000439.jpg",
+          "box": [
+            718.5,
+            174.3,
+            811.3,
+            720.0
+          ],
+          "conf": 0.618,
+          "edge": true,
+          "sharp": true,
+          "track": 171
+        },
+        {
+          "n": 444,
+          "file": "frames/000444.jpg",
+          "box": [
+            728.9,
+            136.7,
+            817.3,
+            707.2
+          ],
+          "conf": 0.586,
+          "edge": false,
+          "sharp": true,
+          "track": 171
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "track": 173,
+      "n_sightings": 5,
+      "edge_only": false,
+      "max_conf": 0.821,
+      "best": {
+        "n": 444,
+        "file": "frames/000444.jpg",
+        "box": [
+          862.6,
+          55.6,
+          1022.5,
+          706.7
+        ]
+      },
+      "sightings": [
+        {
+          "n": 421,
+          "file": "frames/000421.jpg",
+          "box": [
+            684.8,
+            2.2,
+            815.3,
+            711.5
+          ],
+          "conf": 0.514,
+          "edge": true,
+          "sharp": true,
+          "track": 173
+        },
+        {
+          "n": 427,
+          "file": "frames/000427.jpg",
+          "box": [
+            870.2,
+            0.0,
+            1030.0,
+            720.0
+          ],
+          "conf": 0.798,
+          "edge": true,
+          "sharp": true,
+          "track": 173
+        },
+        {
+          "n": 433,
+          "file": "frames/000433.jpg",
+          "box": [
+            857.2,
+            8.1,
+            1014.3,
+            719.0
+          ],
+          "conf": 0.741,
+          "edge": true,
+          "sharp": true,
+          "track": 173
+        },
+        {
+          "n": 439,
+          "file": "frames/000439.jpg",
+          "box": [
+            849.1,
+            112.7,
+            1008.5,
+            720.0
+          ],
+          "conf": 0.813,
+          "edge": true,
+          "sharp": true,
+          "track": 173
+        },
+        {
+          "n": 444,
+          "file": "frames/000444.jpg",
+          "box": [
+            862.6,
+            55.6,
+            1022.5,
+            706.7
+          ],
+          "conf": 0.821,
+          "edge": false,
+          "sharp": true,
+          "track": 173
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "track": 175,
+      "n_sightings": 4,
+      "edge_only": false,
+      "max_conf": 0.7,
+      "best": {
+        "n": 444,
+        "file": "frames/000444.jpg",
+        "box": [
+          814.7,
+          97.7,
+          874.0,
+          706.7
+        ]
+      },
+      "sightings": [
+        {
+          "n": 427,
+          "file": "frames/000427.jpg",
+          "box": [
+            817.0,
+            0.0,
+            887.1,
+            720.0
+          ],
+          "conf": 0.672,
+          "edge": true,
+          "sharp": true,
+          "track": 175
+        },
+        {
+          "n": 433,
+          "file": "frames/000433.jpg",
+          "box": [
+            802.8,
+            18.1,
+            870.9,
+            720.0
+          ],
+          "conf": 0.554,
+          "edge": true,
+          "sharp": true,
+          "track": 175
+        },
+        {
+          "n": 439,
+          "file": "frames/000439.jpg",
+          "box": [
+            806.6,
+            147.2,
+            865.5,
+            720.0
+          ],
+          "conf": 0.7,
+          "edge": true,
+          "sharp": true,
+          "track": 175
+        },
+        {
+          "n": 444,
+          "file": "frames/000444.jpg",
+          "box": [
+            814.7,
+            97.7,
+            874.0,
+            706.7
+          ],
+          "conf": 0.696,
+          "edge": false,
+          "sharp": true,
+          "track": 175
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "track": 178,
+      "n_sightings": 4,
+      "edge_only": false,
+      "max_conf": 0.866,
+      "best": {
+        "n": 492,
+        "file": "frames/000492.jpg",
+        "box": [
+          890.7,
+          122.6,
+          1112.0,
+          684.2
+        ]
+      },
+      "sightings": [
+        {
+          "n": 455,
+          "file": "frames/000455.jpg",
+          "box": [
+            702.6,
+            0.0,
+            874.0,
+            720.0
+          ],
+          "conf": 0.844,
+          "edge": true,
+          "sharp": false,
+          "track": 178
+        },
+        {
+          "n": 457,
+          "file": "frames/000457.jpg",
+          "box": [
+            590.8,
+            20.3,
+            761.5,
+            720.0
+          ],
+          "conf": 0.816,
+          "edge": true,
+          "sharp": true,
+          "track": 178
+        },
+        {
+          "n": 492,
+          "file": "frames/000492.jpg",
+          "box": [
+            890.7,
+            122.6,
+            1112.0,
+            684.2
+          ],
+          "conf": 0.866,
+          "edge": false,
+          "sharp": false,
+          "track": 178
+        },
+        {
+          "n": 497,
+          "file": "frames/000497.jpg",
+          "box": [
+            1055.4,
+            0.0,
+            1201.0,
+            498.5
+          ],
+          "conf": 0.865,
+          "edge": true,
+          "sharp": false,
+          "track": 178
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "track": 180,
+      "n_sightings": 2,
+      "edge_only": true,
+      "max_conf": 0.825,
+      "best": {
+        "n": 457,
+        "file": "frames/000457.jpg",
+        "box": [
+          57.9,
+          0.0,
+          226.7,
+          720.0
+        ]
+      },
+      "sightings": [
+        {
+          "n": 455,
+          "file": "frames/000455.jpg",
+          "box": [
+            163.6,
+            0.0,
+            351.8,
+            720.0
+          ],
+          "conf": 0.778,
+          "edge": true,
+          "sharp": false,
+          "track": 180
+        },
+        {
+          "n": 457,
+          "file": "frames/000457.jpg",
+          "box": [
+            57.9,
+            0.0,
+            226.7,
+            720.0
+          ],
+          "conf": 0.825,
+          "edge": true,
+          "sharp": true,
+          "track": 180
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "track": 184,
+      "n_sightings": 3,
+      "edge_only": false,
+      "max_conf": 0.796,
+      "best": {
+        "n": 465,
+        "file": "frames/000465.jpg",
+        "box": [
+          445.9,
+          99.1,
+          868.9,
+          688.4
+        ]
+      },
+      "sightings": [
+        {
+          "n": 457,
+          "file": "frames/000457.jpg",
+          "box": [
+            459.6,
+            5.2,
+            616.6,
+            720.0
+          ],
+          "conf": 0.796,
+          "edge": true,
+          "sharp": true,
+          "track": 184
+        },
+        {
+          "n": 463,
+          "file": "frames/000463.jpg",
+          "box": [
+            416.7,
+            155.5,
+            985.1,
+            622.9
+          ],
+          "conf": 0.734,
+          "edge": false,
+          "sharp": false,
+          "track": 184
+        },
+        {
+          "n": 465,
+          "file": "frames/000465.jpg",
+          "box": [
+            445.9,
+            99.1,
+            868.9,
+            688.4
+          ],
+          "conf": 0.699,
+          "edge": false,
+          "sharp": true,
+          "track": 184
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "track": 185,
+      "n_sightings": 3,
+      "edge_only": false,
+      "max_conf": 0.896,
+      "best": {
+        "n": 465,
+        "file": "frames/000465.jpg",
+        "box": [
+          831.1,
+          113.5,
+          1265.0,
+          697.0
+        ]
+      },
+      "sightings": [
+        {
+          "n": 457,
+          "file": "frames/000457.jpg",
+          "box": [
+            737.5,
+            205.2,
+            900.7,
+            720.0
+          ],
+          "conf": 0.838,
+          "edge": true,
+          "sharp": true,
+          "track": 185
+        },
+        {
+          "n": 463,
+          "file": "frames/000463.jpg",
+          "box": [
+            806.3,
+            121.8,
+            1280.0,
+            580.2
+          ],
+          "conf": 0.866,
+          "edge": true,
+          "sharp": false,
+          "track": 185
+        },
+        {
+          "n": 465,
+          "file": "frames/000465.jpg",
+          "box": [
+            831.1,
+            113.5,
+            1265.0,
+            697.0
+          ],
+          "conf": 0.896,
+          "edge": false,
+          "sharp": true,
+          "track": 185
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "track": 193,
+      "n_sightings": 3,
+      "edge_only": false,
+      "max_conf": 0.864,
+      "best": {
+        "n": 492,
+        "file": "frames/000492.jpg",
+        "box": [
+          1012.2,
+          95.3,
+          1207.6,
+          703.3
+        ]
+      },
+      "sightings": [
+        {
+          "n": 465,
+          "file": "frames/000465.jpg",
+          "box": [
+            803.6,
+            30.5,
+            940.0,
+            720.0
+          ],
+          "conf": 0.855,
+          "edge": true,
+          "sharp": true,
+          "track": 193
+        },
+        {
+          "n": 492,
+          "file": "frames/000492.jpg",
+          "box": [
+            1012.2,
+            95.3,
+            1207.6,
+            703.3
+          ],
+          "conf": 0.864,
+          "edge": false,
+          "sharp": false,
+          "track": 193
+        },
+        {
+          "n": 497,
+          "file": "frames/000497.jpg",
+          "box": [
+            1167.0,
+            0.0,
+            1280.0,
+            529.5
+          ],
+          "conf": 0.809,
+          "edge": true,
+          "sharp": false,
+          "track": 193
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "track": 227,
+      "n_sightings": 2,
+      "edge_only": false,
+      "max_conf": 0.723,
+      "best": {
+        "n": 1004,
+        "file": "frames/001004.jpg",
+        "box": [
+          675.6,
+          35.5,
+          755.9,
+          407.7
+        ]
+      },
+      "sightings": [
+        {
+          "n": 999,
+          "file": "frames/000999.jpg",
+          "box": [
+            523.4,
+            403.3,
+            587.9,
+            706.1
+          ],
+          "conf": 0.502,
+          "edge": false,
+          "sharp": false,
+          "track": 227
+        },
+        {
+          "n": 1004,
+          "file": "frames/001004.jpg",
+          "box": [
+            675.6,
+            35.5,
+            755.9,
+            407.7
+          ],
+          "conf": 0.723,
+          "edge": false,
+          "sharp": false,
+          "track": 227
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "track": 234,
+      "n_sightings": 2,
+      "edge_only": false,
+      "max_conf": 0.659,
+      "best": {
+        "n": 1004,
+        "file": "frames/001004.jpg",
+        "box": [
+          735.5,
+          22.9,
+          834.0,
+          398.0
+        ]
+      },
+      "sightings": [
+        {
+          "n": 999,
+          "file": "frames/000999.jpg",
+          "box": [
+            552.5,
+            373.6,
+            651.6,
+            692.8
+          ],
+          "conf": 0.404,
+          "edge": false,
+          "sharp": false,
+          "track": 234
+        },
+        {
+          "n": 1004,
+          "file": "frames/001004.jpg",
+          "box": [
+            735.5,
+            22.9,
+            834.0,
+            398.0
+          ],
+          "conf": 0.659,
+          "edge": false,
+          "sharp": false,
+          "track": 234
+        }
+      ]
+    }
+  ]
+}

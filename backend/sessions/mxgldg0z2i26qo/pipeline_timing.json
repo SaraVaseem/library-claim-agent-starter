@@ -1,0 +1,24 @@
+{
+  "session": "mxgldg0z2i26qo",
+  "sweep": 1,
+  "finished_at": "2026-12-09T20:43:00.378851+00:00",
+  "stages": [
+    {
+      "stage": "replay_quality",
+      "seconds": 11.7,
+      "exit_code": 0
+    },
+    {
+      "stage": "count_books",
+      "seconds": 54.6,
+      "exit_code": 0
+    },
+    {
+      "stage": "read_spines",
+      "seconds": 8.2,
+      "exit_code": 1
+    }
+  ],
+  "total_seconds": 74.5,
+  "seconds_after_sweep": 75
+}

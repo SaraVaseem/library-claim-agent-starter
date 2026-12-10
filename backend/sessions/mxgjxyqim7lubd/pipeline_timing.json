@@ -1,0 +1,34 @@
+{
+  "session": "mxgjxyqim7lubd",
+  "sweep": 1,
+  "finished_at": "2026-12-09T20:08:46.691339+00:00",
+  "stages": [
+    {
+      "stage": "replay_quality",
+      "seconds": 4.6,
+      "exit_code": 0
+    },
+    {
+      "stage": "count_books",
+      "seconds": 50.6,
+      "exit_code": 0
+    },
+    {
+      "stage": "read_spines",
+      "seconds": 345.6,
+      "exit_code": 0
+    },
+    {
+      "stage": "build_books",
+      "seconds": 24.5,
+      "exit_code": 0
+    },
+    {
+      "stage": "price_books",
+      "seconds": 0.4,
+      "exit_code": 1
+    }
+  ],
+  "total_seconds": 425.8,
+  "seconds_after_sweep": 426
+}

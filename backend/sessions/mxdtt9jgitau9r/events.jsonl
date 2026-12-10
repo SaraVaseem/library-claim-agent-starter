@@ -1,0 +1,336 @@
+{"client_ts": 1796681746341, "kind": "connect", "server_ts": 1796681746346}
+{"model": "gemini-4-live", "kind": "agent_connected", "server_ts": 1796681903213}
+{"since_voice_ms": 1218, "kind": "agent_first_audio", "server_ts": 1796681918370}
+{"name": "set_locale", "args": {"currency": "GBP", "country": "United Kingdom"}, "kind": "tool_call", "server_ts": 1796681925921}
+{"country": "United Kingdom", "currency": "GBP", "kind": "locale", "server_ts": 1796681925921}
+{"since_voice_ms": 1615, "kind": "agent_first_audio", "server_ts": 1796681926487}
+{"model": "gemini-4-live", "kind": "agent_connected", "server_ts": 1796681952760}
+{"since_voice_ms": 1249, "kind": "agent_first_audio", "server_ts": 1796681967675}
+{"name": "set_locale", "args": {"currency": "USD", "country": "United States"}, "kind": "tool_call", "server_ts": 1796681981009}
+{"country": "United States", "currency": "USD", "kind": "locale", "server_ts": 1796681981009}
+{"since_voice_ms": 1671, "kind": "agent_first_audio", "server_ts": 1796681981616}
+{"model": "gemini-4-live", "kind": "agent_connected", "server_ts": 1796682005806}
+{"since_voice_ms": 1054, "kind": "agent_first_audio", "server_ts": 1796682020265}
+{"name": "set_locale", "args": {"currency": "CAD", "country": "Canada"}, "kind": "tool_call", "server_ts": 1796682026859}
+{"country": "Canada", "currency": "CAD", "kind": "locale", "server_ts": 1796682026860}
+{"since_voice_ms": 1932, "kind": "agent_first_audio", "server_ts": 1796682027385}
+{"since_voice_ms": 1338, "kind": "agent_first_audio", "server_ts": 1796682040262}
+{"since_voice_ms": 1283, "kind": "agent_first_audio", "server_ts": 1796682049847}
+{"since_voice_ms": 1192, "kind": "agent_first_audio", "server_ts": 1796682058636}
+{"since_voice_ms": 1221, "kind": "agent_first_audio", "server_ts": 1796682066665}
+{"since_voice_ms": 748, "kind": "agent_first_audio", "server_ts": 1796682074272}
+{"client_ts": 1796682643322, "kind": "connect", "server_ts": 1796682643324}
+{"client_ts": 1796682844416, "kind": "connect", "server_ts": 1796682844418}
+{"client_ts": 1796682878353, "kind": "connect", "server_ts": 1796682878358}
+{"client_ts": 1796682893493, "kind": "connect", "server_ts": 1796682893494}
+{"client_ts": 1796682924729, "kind": "connect", "server_ts": 1796682924731}
+{"client_ts": 1796682997124, "kind": "connect", "server_ts": 1796682997126}
+{"model": "gemini-4-live", "kind": "agent_connected", "server_ts": 1796683188548}
+{"since_voice_ms": 3857, "kind": "agent_first_audio", "server_ts": 1796683202679}
+{"since_voice_ms": 1190, "kind": "agent_first_audio", "server_ts": 1796683209932}
+{"name": "set_locale", "args": {"country": "United States", "currency": "USD"}, "kind": "tool_call", "server_ts": 1796683216877}
+{"country": "United States", "currency": "USD", "kind": "locale", "server_ts": 1796683216877}
+{"since_voice_ms": 1929, "kind": "agent_first_audio", "server_ts": 1796683217432}
+{"since_voice_ms": 1179, "kind": "agent_first_audio", "server_ts": 1796683229772}
+{"n": 1, "client_id": 0, "client_ts": 1796683242605, "w": 640, "h": 480, "bytes": 43280, "file": "frames/000001.jpg", "kind": "frame", "server_ts": 1796683242628}
+{"n": 1, "kind": "agent_frame", "server_ts": 1796683242632}
+{"n": 2, "client_id": 1, "client_ts": 1796683243109, "w": 640, "h": 480, "bytes": 43910, "file": "frames/000002.jpg", "kind": "frame", "server_ts": 1796683243269}
+{"n": 3, "client_id": 2, "client_ts": 1796683243604, "w": 640, "h": 480, "bytes": 44156, "file": "frames/000003.jpg", "kind": "frame", "server_ts": 1796683243858}
+{"n": 3, "kind": "agent_frame", "server_ts": 1796683243861}
+{"n": 4, "client_id": 3, "client_ts": 1796683244105, "w": 640, "h": 480, "bytes": 44265, "file": "frames/000004.jpg", "kind": "frame", "server_ts": 1796683245123}
+{"n": 4, "kind": "agent_frame", "server_ts": 1796683245126}
+{"n": 5, "client_id": 4, "client_ts": 1796683245605, "w": 640, "h": 480, "bytes": 44532, "file": "frames/000005.jpg", "kind": "frame", "server_ts": 1796683246041}
+{"n": 5, "kind": "agent_frame", "server_ts": 1796683246044}
+{"n": 6, "client_id": 5, "client_ts": 1796683246117, "w": 640, "h": 480, "bytes": 44578, "file": "frames/000006.jpg", "kind": "frame", "server_ts": 1796683246263}
+{"since_voice_ms": 1333, "kind": "agent_first_audio", "server_ts": 1796683246266}
+{"n": 7, "client_id": 6, "client_ts": 1796683246603, "w": 640, "h": 480, "bytes": 44655, "file": "frames/000007.jpg", "kind": "frame", "server_ts": 1796683247248}
+{"n": 7, "kind": "agent_frame", "server_ts": 1796683247253}
+{"n": 8, "client_id": 7, "client_ts": 1796683247605, "w": 640, "h": 480, "bytes": 44602, "file": "frames/000008.jpg", "kind": "frame", "server_ts": 1796683248624}
+{"n": 8, "kind": "agent_frame", "server_ts": 1796683248627}
+{"n": 9, "client_id": 8, "client_ts": 1796683249109, "w": 640, "h": 480, "bytes": 44668, "file": "frames/000009.jpg", "kind": "frame", "server_ts": 1796683250130}
+{"n": 9, "kind": "agent_frame", "server_ts": 1796683250133}
+{"n": 10, "client_id": 9, "client_ts": 1796683250604, "w": 640, "h": 480, "bytes": 44713, "file": "frames/000010.jpg", "kind": "frame", "server_ts": 1796683251098}
+{"n": 10, "kind": "agent_frame", "server_ts": 1796683251102}
+{"n": 11, "client_id": 10, "client_ts": 1796683251104, "w": 640, "h": 480, "bytes": 44712, "file": "frames/000011.jpg", "kind": "frame", "server_ts": 1796683252128}
+{"n": 11, "kind": "agent_frame", "server_ts": 1796683252131}
+{"n": 12, "client_id": 11, "client_ts": 1796683252603, "w": 640, "h": 480, "bytes": 45104, "file": "frames/000012.jpg", "kind": "frame", "server_ts": 1796683254150}
+{"n": 12, "kind": "agent_frame", "server_ts": 1796683254156}
+{"n": 13, "client_id": 12, "client_ts": 1796683254610, "w": 640, "h": 480, "bytes": 45363, "file": "frames/000013.jpg", "kind": "frame", "server_ts": 1796683255634}
+{"n": 13, "kind": "agent_frame", "server_ts": 1796683255638}
+{"n": 14, "client_id": 13, "client_ts": 1796683256105, "w": 640, "h": 480, "bytes": 45480, "file": "frames/000014.jpg", "kind": "frame", "server_ts": 1796683257127}
+{"n": 14, "kind": "agent_frame", "server_ts": 1796683257131}
+{"n": 15, "client_id": 14, "client_ts": 1796683257605, "w": 640, "h": 480, "bytes": 45556, "file": "frames/000015.jpg", "kind": "frame", "server_ts": 1796683257968}
+{"n": 16, "client_id": 15, "client_ts": 1796683258106, "w": 640, "h": 480, "bytes": 45615, "file": "frames/000016.jpg", "kind": "frame", "server_ts": 1796683258274}
+{"n": 16, "kind": "agent_frame", "server_ts": 1796683258277}
+{"n": 17, "client_id": 16, "client_ts": 1796683258611, "w": 640, "h": 480, "bytes": 45571, "file": "frames/000017.jpg", "kind": "frame", "server_ts": 1796683259640}
+{"n": 17, "kind": "agent_frame", "server_ts": 1796683259643}
+{"n": 18, "client_id": 17, "client_ts": 1796683260110, "w": 640, "h": 480, "bytes": 45672, "file": "frames/000018.jpg", "kind": "frame", "server_ts": 1796683260711}
+{"n": 18, "kind": "agent_frame", "server_ts": 1796683260715}
+{"n": 19, "client_id": 18, "client_ts": 1796683261107, "w": 640, "h": 480, "bytes": 45774, "file": "frames/000019.jpg", "kind": "frame", "server_ts": 1796683262130}
+{"n": 19, "kind": "agent_frame", "server_ts": 1796683262133}
+{"n": 20, "client_id": 19, "client_ts": 1796683262616, "w": 640, "h": 480, "bytes": 44096, "file": "frames/000020.jpg", "kind": "frame", "server_ts": 1796683263111}
+{"n": 20, "kind": "agent_frame", "server_ts": 1796683263114}
+{"n": 21, "client_id": 20, "client_ts": 1796683263609, "w": 640, "h": 480, "bytes": 46892, "file": "frames/000021.jpg", "kind": "frame", "server_ts": 1796683264636}
+{"n": 21, "kind": "agent_frame", "server_ts": 1796683264639}
+{"n": 22, "client_id": 21, "client_ts": 1796683265106, "w": 640, "h": 480, "bytes": 47717, "file": "frames/000022.jpg", "kind": "frame", "server_ts": 1796683265285}
+{"n": 23, "client_id": 22, "client_ts": 1796683265603, "w": 640, "h": 480, "bytes": 49209, "file": "frames/000023.jpg", "kind": "frame", "server_ts": 1796683266034}
+{"n": 23, "kind": "agent_frame", "server_ts": 1796683266037}
+{"n": 24, "client_id": 23, "client_ts": 1796683266104, "w": 640, "h": 480, "bytes": 48817, "file": "frames/000024.jpg", "kind": "frame", "server_ts": 1796683266137}
+{"n": 25, "client_id": 24, "client_ts": 1796683266604, "w": 640, "h": 480, "bytes": 47790, "file": "frames/000025.jpg", "kind": "frame", "server_ts": 1796683266642}
+{"since_voice_ms": 1421, "kind": "agent_first_audio", "server_ts": 1796683266820}
+{"n": 26, "client_id": 25, "client_ts": 1796683267104, "w": 640, "h": 480, "bytes": 49591, "file": "frames/000026.jpg", "kind": "frame", "server_ts": 1796683267609}
+{"n": 26, "kind": "agent_frame", "server_ts": 1796683267612}
+{"n": 27, "client_id": 26, "client_ts": 1796683268107, "w": 640, "h": 480, "bytes": 49198, "file": "frames/000027.jpg", "kind": "frame", "server_ts": 1796683268667}
+{"n": 27, "kind": "agent_frame", "server_ts": 1796683268670}
+{"n": 28, "client_id": 27, "client_ts": 1796683269104, "w": 640, "h": 480, "bytes": 50831, "file": "frames/000028.jpg", "kind": "frame", "server_ts": 1796683269611}
+{"n": 28, "kind": "agent_frame", "server_ts": 1796683269614}
+{"n": 29, "client_id": 28, "client_ts": 1796683270107, "w": 640, "h": 480, "bytes": 49442, "file": "frames/000029.jpg", "kind": "frame", "server_ts": 1796683270325}
+{"n": 30, "client_id": 29, "client_ts": 1796683270609, "w": 640, "h": 480, "bytes": 49473, "file": "frames/000030.jpg", "kind": "frame", "server_ts": 1796683271629}
+{"n": 30, "kind": "agent_frame", "server_ts": 1796683271631}
+{"n": 31, "client_id": 30, "client_ts": 1796683272117, "w": 640, "h": 480, "bytes": 47592, "file": "frames/000031.jpg", "kind": "frame", "server_ts": 1796683274759}
+{"n": 31, "kind": "agent_frame", "server_ts": 1796683274763}
+{"n": 32, "client_id": 31, "client_ts": 1796683275104, "w": 640, "h": 480, "bytes": 44855, "file": "frames/000032.jpg", "kind": "frame", "server_ts": 1796683275135}
+{"n": 33, "client_id": 32, "client_ts": 1796683275604, "w": 640, "h": 480, "bytes": 44949, "file": "frames/000033.jpg", "kind": "frame", "server_ts": 1796683276141}
+{"n": 33, "kind": "agent_frame", "server_ts": 1796683276144}
+{"n": 34, "client_id": 33, "client_ts": 1796683276614, "w": 640, "h": 480, "bytes": 44899, "file": "frames/000034.jpg", "kind": "frame", "server_ts": 1796683277535}
+{"n": 34, "kind": "agent_frame", "server_ts": 1796683277538}
+{"n": 35, "client_id": 34, "client_ts": 1796683277612, "w": 640, "h": 480, "bytes": 45029, "file": "frames/000035.jpg", "kind": "frame", "server_ts": 1796683277673}
+{"n": 36, "client_id": 35, "client_ts": 1796683278111, "w": 640, "h": 480, "bytes": 44931, "file": "frames/000036.jpg", "kind": "frame", "server_ts": 1796683279134}
+{"n": 36, "kind": "agent_frame", "server_ts": 1796683279138}
+{"n": 37, "client_id": 36, "client_ts": 1796683279605, "w": 640, "h": 480, "bytes": 44992, "file": "frames/000037.jpg", "kind": "frame", "server_ts": 1796683279941}
+{"n": 38, "client_id": 37, "client_ts": 1796683280106, "w": 640, "h": 480, "bytes": 45078, "file": "frames/000038.jpg", "kind": "frame", "server_ts": 1796683281130}
+{"n": 38, "kind": "agent_frame", "server_ts": 1796683281133}
+{"n": 39, "client_id": 38, "client_ts": 1796683284608, "w": 640, "h": 480, "bytes": 5961, "file": "frames/000039.jpg", "kind": "frame", "server_ts": 1796683285638}
+{"n": 39, "kind": "agent_frame", "server_ts": 1796683285640}
+{"n": 40, "client_id": 39, "client_ts": 1796683284608, "w": 640, "h": 480, "bytes": 45417, "file": "frames/000040.jpg", "kind": "frame", "server_ts": 1796683285658}
+{"n": 41, "client_id": 40, "client_ts": 1796683286112, "w": 640, "h": 480, "bytes": 3114, "file": "frames/000041.jpg", "kind": "frame", "server_ts": 1796683287130}
+{"n": 41, "kind": "agent_frame", "server_ts": 1796683287131}
+{"since_voice_ms": 1256, "kind": "agent_first_audio", "server_ts": 1796683287262}
+{"n": 42, "client_id": 41, "client_ts": 1796683287609, "w": 640, "h": 480, "bytes": 8031, "file": "frames/000042.jpg", "kind": "frame", "server_ts": 1796683288068}
+{"n": 42, "kind": "agent_frame", "server_ts": 1796683288070}
+{"n": 43, "client_id": 42, "client_ts": 1796683288110, "w": 640, "h": 480, "bytes": 9275, "file": "frames/000043.jpg", "kind": "frame", "server_ts": 1796683289086}
+{"n": 43, "kind": "agent_frame", "server_ts": 1796683289088}
+{"n": 44, "client_id": 43, "client_ts": 1796683289111, "w": 640, "h": 480, "bytes": 8340, "file": "frames/000044.jpg", "kind": "frame", "server_ts": 1796683290076}
+{"n": 44, "kind": "agent_frame", "server_ts": 1796683290078}
+{"n": 45, "client_id": 44, "client_ts": 1796683290104, "w": 640, "h": 480, "bytes": 7942, "file": "frames/000045.jpg", "kind": "frame", "server_ts": 1796683290475}
+{"n": 46, "client_id": 45, "client_ts": 1796683290605, "w": 640, "h": 480, "bytes": 8229, "file": "frames/000046.jpg", "kind": "frame", "server_ts": 1796683291632}
+{"n": 46, "kind": "agent_frame", "server_ts": 1796683291635}
+{"n": 47, "client_id": 46, "client_ts": 1796683292107, "w": 640, "h": 480, "bytes": 17581, "file": "frames/000047.jpg", "kind": "frame", "server_ts": 1796683293126}
+{"n": 47, "kind": "agent_frame", "server_ts": 1796683293128}
+{"n": 48, "client_id": 47, "client_ts": 1796683293606, "w": 640, "h": 480, "bytes": 43970, "file": "frames/000048.jpg", "kind": "frame", "server_ts": 1796683294642}
+{"n": 48, "kind": "agent_frame", "server_ts": 1796683294645}
+{"n": 49, "client_id": 48, "client_ts": 1796683295112, "w": 640, "h": 480, "bytes": 44511, "file": "frames/000049.jpg", "kind": "frame", "server_ts": 1796683295284}
+{"n": 50, "client_id": 49, "client_ts": 1796683295605, "w": 640, "h": 480, "bytes": 44864, "file": "frames/000050.jpg", "kind": "frame", "server_ts": 1796683296634}
+{"n": 50, "kind": "agent_frame", "server_ts": 1796683296637}
+{"n": 51, "client_id": 50, "client_ts": 1796683297111, "w": 640, "h": 480, "bytes": 48066, "file": "frames/000051.jpg", "kind": "frame", "server_ts": 1796683297712}
+{"n": 51, "kind": "agent_frame", "server_ts": 1796683297716}
+{"n": 52, "client_id": 51, "client_ts": 1796683298110, "w": 640, "h": 480, "bytes": 47633, "file": "frames/000052.jpg", "kind": "frame", "server_ts": 1796683299135}
+{"n": 52, "kind": "agent_frame", "server_ts": 1796683299138}
+{"n": 53, "client_id": 52, "client_ts": 1796683299605, "w": 640, "h": 480, "bytes": 51709, "file": "frames/000053.jpg", "kind": "frame", "server_ts": 1796683299913}
+{"since_voice_ms": 1864, "kind": "agent_first_audio", "server_ts": 1796683300214}
+{"n": 54, "client_id": 53, "client_ts": 1796683300106, "w": 640, "h": 480, "bytes": 52798, "file": "frames/000054.jpg", "kind": "frame", "server_ts": 1796683302078}
+{"n": 54, "kind": "agent_frame", "server_ts": 1796683302082}
+{"n": 55, "client_id": 54, "client_ts": 1796683302106, "w": 640, "h": 480, "bytes": 53116, "file": "frames/000055.jpg", "kind": "frame", "server_ts": 1796683303168}
+{"n": 55, "kind": "agent_frame", "server_ts": 1796683303172}
+{"n": 56, "client_id": 55, "client_ts": 1796683303605, "w": 640, "h": 480, "bytes": 51942, "file": "frames/000056.jpg", "kind": "frame", "server_ts": 1796683304628}
+{"n": 56, "kind": "agent_frame", "server_ts": 1796683304631}
+{"n": 57, "client_id": 56, "client_ts": 1796683305106, "w": 640, "h": 480, "bytes": 42476, "file": "frames/000057.jpg", "kind": "frame", "server_ts": 1796683306132}
+{"n": 57, "kind": "agent_frame", "server_ts": 1796683306136}
+{"n": 58, "client_id": 57, "client_ts": 1796683306616, "w": 640, "h": 480, "bytes": 43116, "file": "frames/000058.jpg", "kind": "frame", "server_ts": 1796683307308}
+{"n": 58, "kind": "agent_frame", "server_ts": 1796683307312}
+{"n": 59, "client_id": 58, "client_ts": 1796683307605, "w": 640, "h": 480, "bytes": 43206, "file": "frames/000059.jpg", "kind": "frame", "server_ts": 1796683308641}
+{"n": 59, "kind": "agent_frame", "server_ts": 1796683308646}
+{"n": 60, "client_id": 59, "client_ts": 1796683309117, "w": 640, "h": 480, "bytes": 43281, "file": "frames/000060.jpg", "kind": "frame", "server_ts": 1796683309720}
+{"n": 60, "kind": "agent_frame", "server_ts": 1796683309722}
+{"n": 61, "client_id": 60, "client_ts": 1796683310110, "w": 640, "h": 480, "bytes": 43335, "file": "frames/000061.jpg", "kind": "frame", "server_ts": 1796683311135}
+{"n": 61, "kind": "agent_frame", "server_ts": 1796683311138}
+{"n": 62, "client_id": 61, "client_ts": 1796683311604, "w": 640, "h": 480, "bytes": 43112, "file": "frames/000062.jpg", "kind": "frame", "server_ts": 1796683312125}
+{"n": 62, "kind": "agent_frame", "server_ts": 1796683312129}
+{"n": 63, "client_id": 62, "client_ts": 1796683312603, "w": 640, "h": 480, "bytes": 42817, "file": "frames/000063.jpg", "kind": "frame", "server_ts": 1796683313633}
+{"n": 63, "kind": "agent_frame", "server_ts": 1796683313636}
+{"n": 64, "client_id": 63, "client_ts": 1796683314104, "w": 640, "h": 480, "bytes": 43360, "file": "frames/000064.jpg", "kind": "frame", "server_ts": 1796683314531}
+{"n": 65, "client_id": 64, "client_ts": 1796683314612, "w": 640, "h": 480, "bytes": 43353, "file": "frames/000065.jpg", "kind": "frame", "server_ts": 1796683315638}
+{"n": 65, "kind": "agent_frame", "server_ts": 1796683315640}
+{"n": 66, "client_id": 65, "client_ts": 1796683316104, "w": 640, "h": 480, "bytes": 44898, "file": "frames/000066.jpg", "kind": "frame", "server_ts": 1796683318294}
+{"n": 66, "kind": "agent_frame", "server_ts": 1796683318297}
+{"since_voice_ms": 1256, "kind": "agent_first_audio", "server_ts": 1796683318348}
+{"n": 67, "client_id": 66, "client_ts": 1796683318607, "w": 640, "h": 480, "bytes": 48604, "file": "frames/000067.jpg", "kind": "frame", "server_ts": 1796683319128}
+{"n": 68, "client_id": 67, "client_ts": 1796683319607, "w": 640, "h": 480, "bytes": 47913, "file": "frames/000068.jpg", "kind": "frame", "server_ts": 1796683320143}
+{"n": 68, "kind": "agent_frame", "server_ts": 1796683320147}
+{"n": 69, "client_id": 68, "client_ts": 1796683320608, "w": 640, "h": 480, "bytes": 51263, "file": "frames/000069.jpg", "kind": "frame", "server_ts": 1796683321145}
+{"n": 69, "kind": "agent_frame", "server_ts": 1796683321148}
+{"n": 70, "client_id": 69, "client_ts": 1796683321606, "w": 640, "h": 480, "bytes": 48251, "file": "frames/000070.jpg", "kind": "frame", "server_ts": 1796683322139}
+{"n": 70, "kind": "agent_frame", "server_ts": 1796683322143}
+{"n": 71, "client_id": 70, "client_ts": 1796683322609, "w": 640, "h": 480, "bytes": 43625, "file": "frames/000071.jpg", "kind": "frame", "server_ts": 1796683322974}
+{"n": 72, "client_id": 71, "client_ts": 1796683323105, "w": 640, "h": 480, "bytes": 43923, "file": "frames/000072.jpg", "kind": "frame", "server_ts": 1796683324130}
+{"n": 72, "kind": "agent_frame", "server_ts": 1796683324132}
+{"n": 73, "client_id": 72, "client_ts": 1796683324615, "w": 640, "h": 480, "bytes": 45257, "file": "frames/000073.jpg", "kind": "frame", "server_ts": 1796683325645}
+{"n": 73, "kind": "agent_frame", "server_ts": 1796683325648}
+{"n": 74, "client_id": 73, "client_ts": 1796683326107, "w": 640, "h": 480, "bytes": 45592, "file": "frames/000074.jpg", "kind": "frame", "server_ts": 1796683326555}
+{"n": 74, "kind": "agent_frame", "server_ts": 1796683326558}
+{"n": 75, "client_id": 74, "client_ts": 1796683326613, "w": 640, "h": 480, "bytes": 45600, "file": "frames/000075.jpg", "kind": "frame", "server_ts": 1796683327649}
+{"n": 75, "kind": "agent_frame", "server_ts": 1796683327652}
+{"n": 76, "client_id": 75, "client_ts": 1796683328105, "w": 640, "h": 480, "bytes": 45791, "file": "frames/000076.jpg", "kind": "frame", "server_ts": 1796683328348}
+{"n": 77, "client_id": 76, "client_ts": 1796683328612, "w": 640, "h": 480, "bytes": 45576, "file": "frames/000077.jpg", "kind": "frame", "server_ts": 1796683328849}
+{"n": 77, "kind": "agent_frame", "server_ts": 1796683328852}
+{"n": 78, "client_id": 77, "client_ts": 1796683329108, "w": 640, "h": 480, "bytes": 45778, "file": "frames/000078.jpg", "kind": "frame", "server_ts": 1796683329246}
+{"n": 79, "client_id": 78, "client_ts": 1796683329610, "w": 640, "h": 480, "bytes": 45856, "file": "frames/000079.jpg", "kind": "frame", "server_ts": 1796683329687}
+{"n": 80, "client_id": 79, "client_ts": 1796683330110, "w": 640, "h": 480, "bytes": 45745, "file": "frames/000080.jpg", "kind": "frame", "server_ts": 1796683331047}
+{"n": 80, "kind": "agent_frame", "server_ts": 1796683331049}
+{"n": 81, "client_id": 80, "client_ts": 1796683334111, "w": 640, "h": 480, "bytes": 46063, "file": "frames/000081.jpg", "kind": "frame", "server_ts": 1796683335134}
+{"n": 81, "kind": "agent_frame", "server_ts": 1796683335138}
+{"n": 82, "client_id": 81, "client_ts": 1796683334111, "w": 640, "h": 480, "bytes": 45859, "file": "frames/000082.jpg", "kind": "frame", "server_ts": 1796683335161}
+{"n": 83, "client_id": 82, "client_ts": 1796683335606, "w": 640, "h": 480, "bytes": 46046, "file": "frames/000083.jpg", "kind": "frame", "server_ts": 1796683336637}
+{"n": 83, "kind": "agent_frame", "server_ts": 1796683336640}
+{"n": 84, "client_id": 83, "client_ts": 1796683337104, "w": 640, "h": 480, "bytes": 46080, "file": "frames/000084.jpg", "kind": "frame", "server_ts": 1796683337570}
+{"n": 84, "kind": "agent_frame", "server_ts": 1796683337575}
+{"n": 85, "client_id": 84, "client_ts": 1796683337616, "w": 640, "h": 480, "bytes": 45430, "file": "frames/000085.jpg", "kind": "frame", "server_ts": 1796683338645}
+{"n": 85, "kind": "agent_frame", "server_ts": 1796683338648}
+{"n": 86, "client_id": 85, "client_ts": 1796683339106, "w": 640, "h": 480, "bytes": 43640, "file": "frames/000086.jpg", "kind": "frame", "server_ts": 1796683339970}
+{"n": 86, "kind": "agent_frame", "server_ts": 1796683339973}
+{"n": 87, "client_id": 86, "client_ts": 1796683340111, "w": 640, "h": 480, "bytes": 49206, "file": "frames/000087.jpg", "kind": "frame", "server_ts": 1796683341137}
+{"n": 87, "kind": "agent_frame", "server_ts": 1796683341141}
+{"n": 88, "client_id": 87, "client_ts": 1796683341604, "w": 640, "h": 480, "bytes": 47037, "file": "frames/000088.jpg", "kind": "frame", "server_ts": 1796683341807}
+{"since_voice_ms": 1432, "kind": "agent_first_audio", "server_ts": 1796683342110}
+{"n": 89, "client_id": 88, "client_ts": 1796683342109, "w": 640, "h": 480, "bytes": 48752, "file": "frames/000089.jpg", "kind": "frame", "server_ts": 1796683342378}
+{"n": 89, "kind": "agent_frame", "server_ts": 1796683342381}
+{"n": 90, "client_id": 89, "client_ts": 1796683342615, "w": 640, "h": 480, "bytes": 51617, "file": "frames/000090.jpg", "kind": "frame", "server_ts": 1796683343651}
+{"n": 90, "kind": "agent_frame", "server_ts": 1796683343655}
+{"n": 91, "client_id": 90, "client_ts": 1796683344109, "w": 640, "h": 480, "bytes": 44780, "file": "frames/000091.jpg", "kind": "frame", "server_ts": 1796683347197}
+{"n": 91, "kind": "agent_frame", "server_ts": 1796683347201}
+{"n": 92, "client_id": 91, "client_ts": 1796683347605, "w": 640, "h": 480, "bytes": 45508, "file": "frames/000092.jpg", "kind": "frame", "server_ts": 1796683348628}
+{"n": 92, "kind": "agent_frame", "server_ts": 1796683348631}
+{"n": 93, "client_id": 92, "client_ts": 1796683349106, "w": 640, "h": 480, "bytes": 44947, "file": "frames/000093.jpg", "kind": "frame", "server_ts": 1796683349591}
+{"n": 93, "kind": "agent_frame", "server_ts": 1796683349593}
+{"n": 94, "client_id": 93, "client_ts": 1796683349605, "w": 640, "h": 480, "bytes": 44818, "file": "frames/000094.jpg", "kind": "frame", "server_ts": 1796683350631}
+{"n": 94, "kind": "agent_frame", "server_ts": 1796683350634}
+{"n": 95, "client_id": 94, "client_ts": 1796683354116, "w": 640, "h": 480, "bytes": 37167, "file": "frames/000095.jpg", "kind": "frame", "server_ts": 1796683355146}
+{"n": 95, "kind": "agent_frame", "server_ts": 1796683355150}
+{"n": 96, "client_id": 95, "client_ts": 1796683355604, "w": 640, "h": 480, "bytes": 25734, "file": "frames/000096.jpg", "kind": "frame", "server_ts": 1796683356626}
+{"n": 96, "kind": "agent_frame", "server_ts": 1796683356629}
+{"n": 97, "client_id": 96, "client_ts": 1796683355604, "w": 640, "h": 480, "bytes": 44996, "file": "frames/000097.jpg", "kind": "frame", "server_ts": 1796683356646}
+{"n": 98, "client_id": 97, "client_ts": 1796683357104, "w": 640, "h": 480, "bytes": 19282, "file": "frames/000098.jpg", "kind": "frame", "server_ts": 1796683357577}
+{"n": 98, "kind": "agent_frame", "server_ts": 1796683357579}
+{"n": 99, "client_id": 98, "client_ts": 1796683357604, "w": 640, "h": 480, "bytes": 22021, "file": "frames/000099.jpg", "kind": "frame", "server_ts": 1796683358634}
+{"n": 99, "kind": "agent_frame", "server_ts": 1796683358636}
+{"n": 100, "client_id": 99, "client_ts": 1796683362614, "w": 640, "h": 480, "bytes": 41664, "file": "frames/000100.jpg", "kind": "frame", "server_ts": 1796683363643}
+{"n": 100, "kind": "agent_frame", "server_ts": 1796683363646}
+{"n": 101, "client_id": 100, "client_ts": 1796683362614, "w": 640, "h": 480, "bytes": 27166, "file": "frames/000101.jpg", "kind": "frame", "server_ts": 1796683363661}
+{"n": 102, "client_id": 101, "client_ts": 1796683364115, "w": 640, "h": 480, "bytes": 42489, "file": "frames/000102.jpg", "kind": "frame", "server_ts": 1796683365149}
+{"n": 102, "kind": "agent_frame", "server_ts": 1796683365153}
+{"n": 103, "client_id": 102, "client_ts": 1796683365610, "w": 640, "h": 480, "bytes": 42616, "file": "frames/000103.jpg", "kind": "frame", "server_ts": 1796683366058}
+{"n": 103, "kind": "agent_frame", "server_ts": 1796683366061}
+{"n": 104, "client_id": 103, "client_ts": 1796683366104, "w": 640, "h": 480, "bytes": 42710, "file": "frames/000104.jpg", "kind": "frame", "server_ts": 1796683366369}
+{"n": 105, "client_id": 104, "client_ts": 1796683366618, "w": 640, "h": 480, "bytes": 42719, "file": "frames/000105.jpg", "kind": "frame", "server_ts": 1796683366646}
+{"n": 106, "client_id": 105, "client_ts": 1796683367106, "w": 640, "h": 480, "bytes": 42799, "file": "frames/000106.jpg", "kind": "frame", "server_ts": 1796683367131}
+{"n": 106, "kind": "agent_frame", "server_ts": 1796683367133}
+{"n": 107, "client_id": 106, "client_ts": 1796683367604, "w": 640, "h": 480, "bytes": 42720, "file": "frames/000107.jpg", "kind": "frame", "server_ts": 1796683367639}
+{"n": 108, "client_id": 107, "client_ts": 1796683368106, "w": 640, "h": 480, "bytes": 42890, "file": "frames/000108.jpg", "kind": "frame", "server_ts": 1796683368473}
+{"n": 108, "kind": "agent_frame", "server_ts": 1796683368476}
+{"n": 109, "client_id": 108, "client_ts": 1796683368615, "w": 640, "h": 480, "bytes": 42788, "file": "frames/000109.jpg", "kind": "frame", "server_ts": 1796683369635}
+{"n": 109, "kind": "agent_frame", "server_ts": 1796683369638}
+{"n": 110, "client_id": 109, "client_ts": 1796683370104, "w": 640, "h": 480, "bytes": 42859, "file": "frames/000110.jpg", "kind": "frame", "server_ts": 1796683372020}
+{"n": 110, "kind": "agent_frame", "server_ts": 1796683372030}
+{"n": 111, "client_id": 110, "client_ts": 1796683372106, "w": 640, "h": 480, "bytes": 42897, "file": "frames/000111.jpg", "kind": "frame", "server_ts": 1796683373132}
+{"n": 111, "kind": "agent_frame", "server_ts": 1796683373135}
+{"n": 112, "client_id": 111, "client_ts": 1796683373605, "w": 640, "h": 480, "bytes": 42954, "file": "frames/000112.jpg", "kind": "frame", "server_ts": 1796683374628}
+{"n": 112, "kind": "agent_frame", "server_ts": 1796683374631}
+{"n": 113, "client_id": 112, "client_ts": 1796683378605, "w": 640, "h": 480, "bytes": 43154, "file": "frames/000113.jpg", "kind": "frame", "server_ts": 1796683379628}
+{"n": 113, "kind": "agent_frame", "server_ts": 1796683379632}
+{"n": 114, "client_id": 113, "client_ts": 1796683380104, "w": 640, "h": 480, "bytes": 43081, "file": "frames/000114.jpg", "kind": "frame", "server_ts": 1796683381125}
+{"n": 114, "kind": "agent_frame", "server_ts": 1796683381129}
+{"n": 115, "client_id": 114, "client_ts": 1796683380104, "w": 640, "h": 480, "bytes": 43003, "file": "frames/000115.jpg", "kind": "frame", "server_ts": 1796683381146}
+{"n": 116, "client_id": 115, "client_ts": 1796683381618, "w": 640, "h": 480, "bytes": 43115, "file": "frames/000116.jpg", "kind": "frame", "server_ts": 1796683382060}
+{"n": 116, "kind": "agent_frame", "server_ts": 1796683382063}
+{"n": 117, "client_id": 116, "client_ts": 1796683382103, "w": 640, "h": 480, "bytes": 43076, "file": "frames/000117.jpg", "kind": "frame", "server_ts": 1796683383140}
+{"n": 117, "kind": "agent_frame", "server_ts": 1796683383142}
+{"n": 118, "client_id": 117, "client_ts": 1796683383616, "w": 640, "h": 480, "bytes": 43158, "file": "frames/000118.jpg", "kind": "frame", "server_ts": 1796683384464}
+{"n": 118, "kind": "agent_frame", "server_ts": 1796683384467}
+{"since_voice_ms": 1508, "kind": "agent_first_audio", "server_ts": 1796683385523}
+{"n": 119, "client_id": 118, "client_ts": 1796683384614, "w": 640, "h": 480, "bytes": 43086, "file": "frames/000119.jpg", "kind": "frame", "server_ts": 1796683385564}
+{"n": 119, "kind": "agent_frame", "server_ts": 1796683385568}
+{"n": 120, "client_id": 119, "client_ts": 1796683385603, "w": 640, "h": 480, "bytes": 43154, "file": "frames/000120.jpg", "kind": "frame", "server_ts": 1796683385640}
+{"n": 121, "client_id": 120, "client_ts": 1796683386105, "w": 640, "h": 480, "bytes": 43145, "file": "frames/000121.jpg", "kind": "frame", "server_ts": 1796683386543}
+{"n": 121, "kind": "agent_frame", "server_ts": 1796683386547}
+{"n": 122, "client_id": 121, "client_ts": 1796683386610, "w": 640, "h": 480, "bytes": 43173, "file": "frames/000122.jpg", "kind": "frame", "server_ts": 1796683387534}
+{"n": 122, "kind": "agent_frame", "server_ts": 1796683387539}
+{"kind": "agent_interrupted", "server_ts": 1796683387955}
+{"n": 123, "client_id": 122, "client_ts": 1796683387605, "w": 640, "h": 480, "bytes": 43178, "file": "frames/000123.jpg", "kind": "frame", "server_ts": 1796683388628}
+{"n": 123, "kind": "agent_frame", "server_ts": 1796683388632}
+{"n": 124, "client_id": 123, "client_ts": 1796683389109, "w": 640, "h": 480, "bytes": 43257, "file": "frames/000124.jpg", "kind": "frame", "server_ts": 1796683389279}
+{"n": 125, "client_id": 124, "client_ts": 1796683389605, "w": 640, "h": 480, "bytes": 43216, "file": "frames/000125.jpg", "kind": "frame", "server_ts": 1796683390626}
+{"n": 125, "kind": "agent_frame", "server_ts": 1796683390629}
+{"n": 126, "client_id": 125, "client_ts": 1796683391108, "w": 640, "h": 480, "bytes": 43159, "file": "frames/000126.jpg", "kind": "frame", "server_ts": 1796683391686}
+{"n": 126, "kind": "agent_frame", "server_ts": 1796683391689}
+{"n": 127, "client_id": 126, "client_ts": 1796683392105, "w": 640, "h": 480, "bytes": 43107, "file": "frames/000127.jpg", "kind": "frame", "server_ts": 1796683393142}
+{"n": 127, "kind": "agent_frame", "server_ts": 1796683393144}
+{"since_voice_ms": 6738, "kind": "agent_first_audio", "server_ts": 1796683395981}
+{"n": 128, "client_id": 127, "client_ts": 1796683393611, "w": 640, "h": 480, "bytes": 43160, "file": "frames/000128.jpg", "kind": "frame", "server_ts": 1796683396155}
+{"n": 128, "kind": "agent_frame", "server_ts": 1796683396158}
+{"n": 129, "client_id": 128, "client_ts": 1796683396609, "w": 640, "h": 480, "bytes": 43202, "file": "frames/000129.jpg", "kind": "frame", "server_ts": 1796683397016}
+{"n": 130, "client_id": 129, "client_ts": 1796683397110, "w": 640, "h": 480, "bytes": 43174, "file": "frames/000130.jpg", "kind": "frame", "server_ts": 1796683398143}
+{"n": 130, "kind": "agent_frame", "server_ts": 1796683398147}
+{"n": 131, "client_id": 130, "client_ts": 1796683398605, "w": 640, "h": 480, "bytes": 43228, "file": "frames/000131.jpg", "kind": "frame", "server_ts": 1796683398904}
+{"n": 132, "client_id": 131, "client_ts": 1796683399105, "w": 640, "h": 480, "bytes": 43282, "file": "frames/000132.jpg", "kind": "frame", "server_ts": 1796683400131}
+{"n": 132, "kind": "agent_frame", "server_ts": 1796683400135}
+{"n": 133, "client_id": 132, "client_ts": 1796683404105, "w": 640, "h": 480, "bytes": 43243, "file": "frames/000133.jpg", "kind": "frame", "server_ts": 1796683405140}
+{"n": 133, "kind": "agent_frame", "server_ts": 1796683405143}
+{"n": 134, "client_id": 133, "client_ts": 1796683404105, "w": 640, "h": 480, "bytes": 43303, "file": "frames/000134.jpg", "kind": "frame", "server_ts": 1796683405161}
+{"n": 135, "client_id": 134, "client_ts": 1796683405607, "w": 640, "h": 480, "bytes": 43193, "file": "frames/000135.jpg", "kind": "frame", "server_ts": 1796683406648}
+{"n": 135, "kind": "agent_frame", "server_ts": 1796683406651}
+{"n": 136, "client_id": 135, "client_ts": 1796683407111, "w": 640, "h": 480, "bytes": 43274, "file": "frames/000136.jpg", "kind": "frame", "server_ts": 1796683408144}
+{"n": 136, "kind": "agent_frame", "server_ts": 1796683408147}
+{"n": 137, "client_id": 136, "client_ts": 1796683408609, "w": 640, "h": 480, "bytes": 43248, "file": "frames/000137.jpg", "kind": "frame", "server_ts": 1796683409408}
+{"n": 137, "kind": "agent_frame", "server_ts": 1796683409411}
+{"n": 138, "client_id": 137, "client_ts": 1796683409611, "w": 640, "h": 480, "bytes": 43265, "file": "frames/000138.jpg", "kind": "frame", "server_ts": 1796683409775}
+{"n": 139, "client_id": 138, "client_ts": 1796683410113, "w": 640, "h": 480, "bytes": 43311, "file": "frames/000139.jpg", "kind": "frame", "server_ts": 1796683410332}
+{"n": 139, "kind": "agent_frame", "server_ts": 1796683410335}
+{"n": 140, "client_id": 139, "client_ts": 1796683410604, "w": 640, "h": 480, "bytes": 43209, "file": "frames/000140.jpg", "kind": "frame", "server_ts": 1796683410642}
+{"since_voice_ms": 1427, "kind": "agent_first_audio", "server_ts": 1796683411077}
+{"n": 141, "client_id": 140, "client_ts": 1796683411104, "w": 640, "h": 480, "bytes": 43281, "file": "frames/000141.jpg", "kind": "frame", "server_ts": 1796683411134}
+{"n": 142, "client_id": 141, "client_ts": 1796683411605, "w": 640, "h": 480, "bytes": 43220, "file": "frames/000142.jpg", "kind": "frame", "server_ts": 1796683411640}
+{"n": 142, "kind": "agent_frame", "server_ts": 1796683411644}
+{"n": 143, "client_id": 142, "client_ts": 1796683412105, "w": 640, "h": 480, "bytes": 43199, "file": "frames/000143.jpg", "kind": "frame", "server_ts": 1796683412876}
+{"n": 143, "kind": "agent_frame", "server_ts": 1796683412879}
+{"n": 144, "client_id": 143, "client_ts": 1796683413104, "w": 640, "h": 480, "bytes": 43269, "file": "frames/000144.jpg", "kind": "frame", "server_ts": 1796683413141}
+{"n": 145, "client_id": 144, "client_ts": 1796683413610, "w": 640, "h": 480, "bytes": 43202, "file": "frames/000145.jpg", "kind": "frame", "server_ts": 1796683413995}
+{"n": 145, "kind": "agent_frame", "server_ts": 1796683413999}
+{"n": 146, "client_id": 145, "client_ts": 1796683414104, "w": 640, "h": 480, "bytes": 43247, "file": "frames/000146.jpg", "kind": "frame", "server_ts": 1796683414135}
+{"n": 147, "client_id": 146, "client_ts": 1796683414611, "w": 640, "h": 480, "bytes": 43264, "file": "frames/000147.jpg", "kind": "frame", "server_ts": 1796683415572}
+{"n": 147, "kind": "agent_frame", "server_ts": 1796683415576}
+{"n": 148, "client_id": 147, "client_ts": 1796683415605, "w": 640, "h": 480, "bytes": 43292, "file": "frames/000148.jpg", "kind": "frame", "server_ts": 1796683415640}
+{"n": 149, "client_id": 148, "client_ts": 1796683416104, "w": 640, "h": 480, "bytes": 43217, "file": "frames/000149.jpg", "kind": "frame", "server_ts": 1796683416144}
+{"n": 150, "client_id": 149, "client_ts": 1796683416605, "w": 640, "h": 480, "bytes": 43307, "file": "frames/000150.jpg", "kind": "frame", "server_ts": 1796683417198}
+{"n": 150, "kind": "agent_frame", "server_ts": 1796683417202}
+{"n": 151, "client_id": 150, "client_ts": 1796683417606, "w": 640, "h": 480, "bytes": 43222, "file": "frames/000151.jpg", "kind": "frame", "server_ts": 1796683417859}
+{"n": 152, "client_id": 151, "client_ts": 1796683418104, "w": 640, "h": 480, "bytes": 43328, "file": "frames/000152.jpg", "kind": "frame", "server_ts": 1796683418158}
+{"n": 152, "kind": "agent_frame", "server_ts": 1796683418162}
+{"since_voice_ms": 1374, "kind": "agent_first_audio", "server_ts": 1796683418514}
+{"n": 153, "client_id": 152, "client_ts": 1796683418617, "w": 640, "h": 480, "bytes": 43375, "file": "frames/000153.jpg", "kind": "frame", "server_ts": 1796683419391}
+{"n": 153, "kind": "agent_frame", "server_ts": 1796683419394}
+{"n": 154, "client_id": 153, "client_ts": 1796683419604, "w": 640, "h": 480, "bytes": 43211, "file": "frames/000154.jpg", "kind": "frame", "server_ts": 1796683419621}
+{"n": 155, "client_id": 154, "client_ts": 1796683420107, "w": 640, "h": 480, "bytes": 43285, "file": "frames/000155.jpg", "kind": "frame", "server_ts": 1796683420480}
+{"n": 155, "kind": "agent_frame", "server_ts": 1796683420483}
+{"n": 156, "client_id": 155, "client_ts": 1796683420614, "w": 640, "h": 480, "bytes": 43302, "file": "frames/000156.jpg", "kind": "frame", "server_ts": 1796683421635}
+{"n": 156, "kind": "agent_frame", "server_ts": 1796683421639}
+{"n": 157, "client_id": 156, "client_ts": 1796683422105, "w": 640, "h": 480, "bytes": 43265, "file": "frames/000157.jpg", "kind": "frame", "server_ts": 1796683422134}
+{"n": 158, "client_id": 157, "client_ts": 1796683422607, "w": 640, "h": 480, "bytes": 43184, "file": "frames/000158.jpg", "kind": "frame", "server_ts": 1796683422633}
+{"n": 158, "kind": "agent_frame", "server_ts": 1796683422635}
+{"n": 159, "client_id": 158, "client_ts": 1796683423105, "w": 640, "h": 480, "bytes": 43274, "file": "frames/000159.jpg", "kind": "frame", "server_ts": 1796683423146}
+{"n": 160, "client_id": 159, "client_ts": 1796683423607, "w": 640, "h": 480, "bytes": 43315, "file": "frames/000160.jpg", "kind": "frame", "server_ts": 1796683423781}
+{"n": 160, "kind": "agent_frame", "server_ts": 1796683423784}
+{"n": 161, "client_id": 160, "client_ts": 1796683424104, "w": 640, "h": 480, "bytes": 43290, "file": "frames/000161.jpg", "kind": "frame", "server_ts": 1796683424141}
+{"n": 162, "client_id": 161, "client_ts": 1796683424608, "w": 640, "h": 480, "bytes": 43256, "file": "frames/000162.jpg", "kind": "frame", "server_ts": 1796683424652}
+{"n": 163, "client_id": 162, "client_ts": 1796683425115, "w": 640, "h": 480, "bytes": 43264, "file": "frames/000163.jpg", "kind": "frame", "server_ts": 1796683425938}
+{"n": 163, "kind": "agent_frame", "server_ts": 1796683425940}
+{"n": 164, "client_id": 163, "client_ts": 1796683426104, "w": 640, "h": 480, "bytes": 43334, "file": "frames/000164.jpg", "kind": "frame", "server_ts": 1796683426188}
+{"client_ts": 1796683696912, "kind": "connect", "server_ts": 1796683696916}
+{"client_ts": 1796683733245, "kind": "connect", "server_ts": 1796683733248}
+{"client_ts": 1796683763303, "kind": "connect", "server_ts": 1796683763308}
+{"client_ts": 1796683774518, "kind": "connect", "server_ts": 1796683774522}
+{"client_ts": 1796683814992, "kind": "connect", "server_ts": 1796683814996}
+{"client_ts": 1796683848027, "kind": "connect", "server_ts": 1796683848031}
+{"client_ts": 1796683925924, "kind": "connect", "server_ts": 1796683925928}
+{"client_ts": 1796683969631, "kind": "connect", "server_ts": 1796683969634}
+{"client_ts": 1796684036576, "kind": "connect", "server_ts": 1796684036581}
+{"client_ts": 1796684097294, "kind": "connect", "server_ts": 1796684097295}

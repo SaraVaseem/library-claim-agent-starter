@@ -1,0 +1,14 @@
+{
+  "session": "mxgi236a057s6v",
+  "sweep": 2,
+  "finished_at": "2026-12-09T20:37:19.463213+00:00",
+  "stages": [
+    {
+      "stage": "read_spines",
+      "seconds": 0.5,
+      "exit_code": 1
+    }
+  ],
+  "total_seconds": 0.5,
+  "seconds_after_sweep": 5065
+}

@@ -1,0 +1,277 @@
+{"client_ts": 1796846390551, "kind": "connect", "server_ts": 1796846390571}
+{"you": "agent_20261209-115953_you.wav", "agent": "agent_20261209-115953_agent.wav", "kind": "agent_audio_files", "server_ts": 1796846393942}
+{"model": "gemini-4-live", "kind": "agent_connected", "server_ts": 1796846394803}
+{"who": "agent", "text": "Hello. I will ", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846398016}
+{"who": "agent", "text": "help you document", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846398270}
+{"who": "agent", "text": " the contents", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846398791}
+{"who": "agent", "text": " of your library for an", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846399787}
+{"who": "agent", "text": " insurance claim.", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846400808}
+{"who": "agent", "text": " To get started,", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846401772}
+{"who": "agent", "text": " please tell me which", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846402779}
+{"who": "agent", "text": " country you are in", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846403786}
+{"who": "agent", "text": " and which currency", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846404781}
+{"who": "agent", "text": " you would like the values", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846405786}
+{"who": "agent", "text": " recorded in.", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846406933}
+{"input": {"text": 2564}, "output": {"audio": 272}, "kind": "live_usage", "server_ts": 1796846408654}
+{"who": "you", "text": "USA and USA dollars.", "kind": "transcript", "server_ts": 1796846411748}
+{"who": "agent", "text": "You are in ", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846411749}
+{"since_voice_ms": 1189, "kind": "agent_first_audio", "server_ts": 1796846411750}
+{"who": "agent", "text": "the United States", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846411776}
+{"name": "set_locale", "args": {"country": "United States", "currency": "USD"}, "kind": "tool_call", "server_ts": 1796846411961}
+{"country": "United States", "currency": "USD", "kind": "locale", "server_ts": 1796846411963}
+{"who": "agent", "text": " and want values", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846412571}
+{"who": "agent", "text": " in USD.", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846413572}
+{"who": "agent", "text": " Please confirm", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846414627}
+{"who": "agent", "text": " if that is correct.", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846415741}
+{"input": {"text": 2610, "audio": 328}, "output": {"audio": 138}, "kind": "live_usage", "server_ts": 1796846417088}
+{"who": "agent", "text": "Brace the phone ", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846417612}
+{"since_voice_ms": 12, "kind": "agent_first_audio", "server_ts": 1796846417613}
+{"who": "agent", "text": "with both hands,", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846417686}
+{"who": "agent", "text": " start wide", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846418501}
+{"who": "agent", "text": " to capture the whole", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846419534}
+{"who": "agent", "text": " bookcase, then come", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846420506}
+{"who": "agent", "text": " close along each", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846421502}
+{"who": "agent", "text": " shelf. Move", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846422594}
+{"who": "agent", "text": " slowly so every", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846423500}
+{"who": "agent", "text": " title is clear,", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846424499}
+{"who": "agent", "text": " and walk around the", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846425499}
+{"who": "agent", "text": " corners, tilting", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846426500}
+{"who": "agent", "text": " up and down.", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846427500}
+{"kind": "agent_interrupted", "server_ts": 1796846427723}
+{"input": {"text": 2648, "audio": 466}, "output": {"audio": 286}, "kind": "live_usage", "server_ts": 1796846427724}
+{"who": "you", "text": "Okay.", "kind": "transcript", "server_ts": 1796846428923}
+{"who": "agent", "text": "...tilting up ", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846428925}
+{"since_voice_ms": 15, "kind": "agent_first_audio", "server_ts": 1796846428925}
+{"who": "agent", "text": "and down.", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846428977}
+{"who": "agent", "text": " Say done when the whole", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846429712}
+{"who": "agent", "text": " room is finished.", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846430724}
+{"who": "agent", "text": " Are you ready to begin?", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796846431712}
+{"input": {"text": 2690, "audio": 762}, "output": {"audio": 116}, "kind": "live_usage", "server_ts": 1796846433354}
+{"n": 1, "client_id": 0, "client_ts": 1796846434077, "w": 1280, "h": 720, "bytes": 107843, "file": "frames/000001.jpg", "blur": 614.4, "blur_thr": 60.0, "sharp": true, "dark": false, "shift": null, "keyframe": true, "kind": "frame", "server_ts": 1796846434160}
+{"n": 1, "kind": "agent_frame", "server_ts": 1796846434212}
+{"n": 2, "client_id": 1, "client_ts": 1796846434277, "w": 1280, "h": 720, "bytes": 101855, "file": "frames/000002.jpg", "blur": 396.7, "blur_thr": 60.0, "sharp": true, "dark": false, "shift": 0.006, "keyframe": false, "kind": "frame", "server_ts": 1796846434370}
+{"n": 3, "client_id": 2, "client_ts": 1796846434478, "w": 1280, "h": 720, "bytes": 107984, "file": "frames/000003.jpg", "blur": 623.6, "blur_thr": 60.0, "sharp": true, "dark": false, "shift": 0.001, "keyframe": false, "kind": "frame", "server_ts": 1796846434529}
+{"n": 4, "client_id": 3, "client_ts": 1796846434678, "w": 1280, "h": 720, "bytes": 82789, "file": "frames/000004.jpg", "blur": 224.4, "blur_thr": 60.0, "sharp": true, "dark": false, "shift": 0.08, "keyframe": false, "kind": "frame", "server_ts": 1796846434741}
+{"n": 5, "client_id": 4, "client_ts": 1796846434878, "w": 1280, "h": 720, "bytes": 96743, "file": "frames/000005.jpg", "blur": 490.7, "blur_thr": 60.0, "sharp": true, "dark": false, "shift": 0.054, "keyframe": false, "kind": "frame", "server_ts": 1796846434936}
+{"who": "you", "text": "Yes.", "kind": "transcript", "server_ts": 1796846435124}
+{"name": "start_sweep", "args": {}, "kind": "tool_call", "server_ts": 1796846435125}
+{"sweep_id": "mxgjxyqim7lubd-1", "start_frame_n": 5, "kind": "sweep_start", "server_ts": 1796846435126}
+{"input": {"text": 2715, "audio": 896}, "output": {"total": 6}, "kind": "live_usage", "server_ts": 1796846435128}
+{"n": 6, "client_id": 5, "client_ts": 1796846435078, "w": 1280, "h": 720, "bytes": 103799, "file": "frames/000006.jpg", "blur": 601.7, "blur_thr": 196.3, "sharp": true, "dark": false, "shift": 0.025, "keyframe": false, "kind": "frame", "server_ts": 1796846435202}
+{"n": 6, "kind": "agent_frame", "server_ts": 1796846435254}
+{"who": "agent", "text": "I have started ", "near_frame_n": 6, "kind": "transcript", "server_ts": 1796846435537}
+{"since_voice_ms": 1587, "kind": "agent_first_audio", "server_ts": 1796846435540}
+{"n": 7, "client_id": 6, "client_ts": 1796846435278, "w": 1280, "h": 720, "bytes": 103267, "file": "frames/000007.jpg", "blur": 564.1, "blur_thr": 218.5, "sharp": true, "dark": false, "shift": 0.008, "keyframe": false, "kind": "frame", "server_ts": 1796846435624}
+{"who": "agent", "text": "the sweep. Please", "near_frame_n": 7, "kind": "transcript", "server_ts": 1796846435779}
+{"n": 8, "client_id": 7, "client_ts": 1796846435677, "w": 1280, "h": 720, "bytes": 107480, "file": "frames/000008.jpg", "blur": 715.3, "blur_thr": 225.7, "sharp": true, "dark": false, "shift": 0.065, "keyframe": false, "kind": "frame", "server_ts": 1796846435869}
+{"n": 9, "client_id": 8, "client_ts": 1796846435878, "w": 1280, "h": 720, "bytes": 108085, "file": "frames/000009.jpg", "blur": 773.8, "blur_thr": 233.2, "sharp": true, "dark": false, "shift": 0.006, "keyframe": false, "kind": "frame", "server_ts": 1796846436199}
+{"n": 9, "kind": "agent_frame", "server_ts": 1796846436240}
+{"who": "agent", "text": " begin filming", "near_frame_n": 9, "kind": "transcript", "server_ts": 1796846436357}
+{"n": 10, "client_id": 9, "client_ts": 1796846436277, "w": 1280, "h": 720, "bytes": 106809, "file": "frames/000010.jpg", "blur": 730.8, "blur_thr": 240.7, "sharp": true, "dark": false, "shift": 0.023, "keyframe": false, "kind": "frame", "server_ts": 1796846436367}
+{"n": 11, "client_id": 10, "client_ts": 1796846436477, "w": 1280, "h": 720, "bytes": 78740, "file": "frames/000011.jpg", "blur": 118.9, "blur_thr": 243.2, "sharp": false, "dark": false, "shift": 0.041, "keyframe": false, "kind": "frame", "server_ts": 1796846436544}
+{"n": 12, "client_id": 11, "client_ts": 1796846436680, "w": 1280, "h": 720, "bytes": 78683, "file": "frames/000012.jpg", "blur": 137.2, "blur_thr": 243.2, "sharp": false, "dark": false, "shift": 0.087, "keyframe": false, "kind": "frame", "server_ts": 1796846437204}
+{"who": "agent", "text": " the room.", "near_frame_n": 12, "kind": "transcript", "server_ts": 1796846437553}
+{"n": 13, "client_id": 12, "client_ts": 1796846437278, "w": 1280, "h": 720, "bytes": 61887, "file": "frames/000013.jpg", "blur": 151.8, "blur_thr": 243.2, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796846437557}
+{"n": 14, "client_id": 13, "client_ts": 1796846437678, "w": 1280, "h": 720, "bytes": 59151, "file": "frames/000014.jpg", "blur": 210.3, "blur_thr": 243.2, "sharp": false, "dark": false, "shift": 0.253, "keyframe": false, "kind": "frame", "server_ts": 1796846438193}
+{"input": {"text": 2723, "audio": 896}, "output": {"audio": 93}, "kind": "live_usage", "server_ts": 1796846439076}
+{"n": 15, "client_id": 14, "client_ts": 1796846438277, "w": 1280, "h": 720, "bytes": 47635, "file": "frames/000015.jpg", "blur": 77.7, "blur_thr": 243.2, "sharp": false, "dark": false, "shift": 0.032, "keyframe": false, "kind": "frame", "server_ts": 1796846442552}
+{"sweeping": true, "issue": "slow_down", "n": 15, "client_ts": 1796846438277, "voice": true, "run_s": 1.8, "speed": 0.32, "from_n": 11, "kind": "capture_quality", "server_ts": 1796846442554}
+{"n": 15, "kind": "agent_frame", "server_ts": 1796846442590}
+{"issue": "slow_down", "n": 15, "kind": "camera_note_sent", "server_ts": 1796846442590}
+{"n": 16, "client_id": 15, "client_ts": 1796846441478, "w": 1280, "h": 720, "bytes": 66457, "file": "frames/000016.jpg", "blur": 72.4, "blur_thr": 243.2, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796846442753}
+{"who": "agent", "text": "Please slow down ", "near_frame_n": 16, "kind": "transcript", "server_ts": 1796846443146}
+{"since_voice_ms": 9199, "kind": "agent_first_audio", "server_ts": 1796846443150}
+{"who": "agent", "text": "a bit", "near_frame_n": 16, "kind": "transcript", "server_ts": 1796846443368}
+{"who": "agent", "text": " and pause briefly", "near_frame_n": 16, "kind": "transcript", "server_ts": 1796846443975}
+{"who": "agent", "text": " on each section so", "near_frame_n": 16, "kind": "transcript", "server_ts": 1796846444979}
+{"who": "agent", "text": " every book is clear.", "near_frame_n": 16, "kind": "transcript", "server_ts": 1796846446059}
+{"n": 17, "client_id": 16, "client_ts": 1796846442877, "w": 1280, "h": 720, "bytes": 76247, "file": "frames/000017.jpg", "blur": 451.6, "blur_thr": 243.2, "sharp": true, "dark": false, "shift": null, "keyframe": true, "kind": "frame", "server_ts": 1796846446389}
+{"sweeping": true, "issue": "gap", "n": 17, "client_ts": 1796846442877, "voice": true, "from_n": 11, "to_n": 16, "before_n": 10, "after_n": 17, "inliers": 6, "books_before": 16, "books_after": 0, "kind": "capture_quality", "server_ts": 1796846446392}
+{"n": 17, "kind": "agent_frame", "server_ts": 1796846446437}
+{"n": 18, "client_id": 17, "client_ts": 1796846442877, "w": 1280, "h": 720, "bytes": 77363, "file": "frames/000018.jpg", "blur": 306.3, "blur_thr": 240.7, "sharp": true, "dark": false, "shift": 0.079, "keyframe": false, "kind": "frame", "server_ts": 1796846446476}
+{"n": 19, "client_id": 18, "client_ts": 1796846445878, "w": 1280, "h": 720, "bytes": 96557, "file": "frames/000019.jpg", "blur": 664.1, "blur_thr": 233.2, "sharp": true, "dark": false, "shift": 0.184, "keyframe": false, "kind": "frame", "server_ts": 1796846446616}
+{"n": 20, "client_id": 19, "client_ts": 1796846446678, "w": 1280, "h": 720, "bytes": 98919, "file": "frames/000020.jpg", "blur": 858.1, "blur_thr": 240.7, "sharp": true, "dark": false, "shift": 0.068, "keyframe": true, "kind": "frame", "server_ts": 1796846447162}
+{"n": 21, "client_id": 20, "client_ts": 1796846446678, "w": 1280, "h": 720, "bytes": 59196, "file": "frames/000021.jpg", "blur": 73.8, "blur_thr": 243.2, "sharp": false, "dark": false, "shift": 0.101, "keyframe": false, "kind": "frame", "server_ts": 1796846447198}
+{"input": {"text": 2763, "audio": 989, "image": 594}, "output": {"audio": 122}, "kind": "live_usage", "server_ts": 1796846447819}
+{"n": 22, "client_id": 21, "client_ts": 1796846447277, "w": 1280, "h": 720, "bytes": 52710, "file": "frames/000022.jpg", "blur": 96.5, "blur_thr": 243.2, "sharp": false, "dark": false, "shift": 0.049, "keyframe": false, "kind": "frame", "server_ts": 1796846448193}
+{"issue": "gap", "n": 17, "kind": "camera_note_sent", "server_ts": 1796846448195}
+{"who": "agent", "text": "Please pan back ", "near_frame_n": 22, "kind": "transcript", "server_ts": 1796846449600}
+{"who": "agent", "text": "a little", "near_frame_n": 22, "kind": "transcript", "server_ts": 1796846449629}
+{"who": "agent", "text": " and go over that", "near_frame_n": 22, "kind": "transcript", "server_ts": 1796846450562}
+{"who": "agent", "text": " section again more slowly.", "near_frame_n": 22, "kind": "transcript", "server_ts": 1796846451759}
+{"n": 23, "client_id": 22, "client_ts": 1796846448278, "w": 1280, "h": 720, "bytes": 57842, "file": "frames/000023.jpg", "blur": 328.8, "blur_thr": 243.2, "sharp": true, "dark": false, "shift": 0.165, "keyframe": true, "kind": "frame", "server_ts": 1796846453529}
+{"sweeping": true, "issue": "gap", "n": 23, "client_ts": 1796846448278, "voice": false, "from_n": 21, "to_n": 22, "before_n": 20, "after_n": 23, "inliers": 7, "books_before": 8, "books_after": 3, "kind": "capture_quality", "server_ts": 1796846453531}
+{"n": 23, "kind": "agent_frame", "server_ts": 1796846453574}
+{"input": {"text": 2817, "audio": 1111, "image": 924}, "output": {"audio": 101}, "kind": "live_usage", "server_ts": 1796846453708}
+{"n": 24, "client_id": 23, "client_ts": 1796846451284, "w": 1280, "h": 720, "bytes": 73788, "file": "frames/000024.jpg", "blur": 424.5, "blur_thr": 240.7, "sharp": true, "dark": false, "shift": null, "keyframe": true, "kind": "frame", "server_ts": 1796846453731}
+{"n": 25, "client_id": 24, "client_ts": 1796846453877, "w": 1280, "h": 720, "bytes": 66239, "file": "frames/000025.jpg", "blur": 157.1, "blur_thr": 233.2, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796846454205}
+{"n": 26, "client_id": 25, "client_ts": 1796846454278, "w": 1280, "h": 720, "bytes": 65159, "file": "frames/000026.jpg", "blur": 177.2, "blur_thr": 233.2, "sharp": false, "dark": false, "shift": 0.039, "keyframe": false, "kind": "frame", "server_ts": 1796846454361}
+{"n": 27, "client_id": 26, "client_ts": 1796846454278, "w": 1280, "h": 720, "bytes": 62046, "file": "frames/000027.jpg", "blur": 286.1, "blur_thr": 233.2, "sharp": true, "dark": false, "shift": 0.109, "keyframe": true, "kind": "frame", "server_ts": 1796846454464}
+{"n": 27, "kind": "agent_frame", "server_ts": 1796846454513}
+{"n": 28, "client_id": 27, "client_ts": 1796846454479, "w": 1280, "h": 720, "bytes": 62183, "file": "frames/000028.jpg", "blur": 161.2, "blur_thr": 225.7, "sharp": false, "dark": false, "shift": 0.049, "keyframe": false, "kind": "frame", "server_ts": 1796846455193}
+{"n": 29, "client_id": 28, "client_ts": 1796846455277, "w": 1280, "h": 720, "bytes": 54770, "file": "frames/000029.jpg", "blur": 97.8, "blur_thr": 225.7, "sharp": false, "dark": false, "shift": 0.412, "keyframe": false, "kind": "frame", "server_ts": 1796846455552}
+{"n": 30, "client_id": 29, "client_ts": 1796846455677, "w": 1280, "h": 720, "bytes": 53775, "file": "frames/000030.jpg", "blur": 89.9, "blur_thr": 225.7, "sharp": false, "dark": false, "shift": 0.191, "keyframe": false, "kind": "frame", "server_ts": 1796846455865}
+{"n": 31, "client_id": 30, "client_ts": 1796846455879, "w": 1280, "h": 720, "bytes": 63007, "file": "frames/000031.jpg", "blur": 166.3, "blur_thr": 225.7, "sharp": false, "dark": false, "shift": 0.023, "keyframe": false, "kind": "frame", "server_ts": 1796846456196}
+{"n": 32, "client_id": 31, "client_ts": 1796846456277, "w": 1280, "h": 720, "bytes": 68681, "file": "frames/000032.jpg", "blur": 99.9, "blur_thr": 225.7, "sharp": false, "dark": false, "shift": 0.183, "keyframe": false, "kind": "frame", "server_ts": 1796846459228}
+{"sweeping": true, "issue": "slow_down", "n": 32, "client_ts": 1796846456277, "voice": true, "run_s": 1.8, "speed": 0.46, "from_n": 28, "kind": "capture_quality", "server_ts": 1796846459230}
+{"n": 32, "kind": "agent_frame", "server_ts": 1796846459271}
+{"issue": "slow_down", "n": 32, "kind": "camera_note_sent", "server_ts": 1796846459272}
+{"who": "agent", "text": "Please remember to ", "near_frame_n": 32, "kind": "transcript", "server_ts": 1796846459954}
+{"since_voice_ms": 6292, "kind": "agent_first_audio", "server_ts": 1796846459955}
+{"n": 33, "client_id": 32, "client_ts": 1796846459277, "w": 1280, "h": 720, "bytes": 79084, "file": "frames/000033.jpg", "blur": 197.3, "blur_thr": 225.7, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796846460007}
+{"n": 34, "client_id": 33, "client_ts": 1796846460078, "w": 1280, "h": 720, "bytes": 87375, "file": "frames/000034.jpg", "blur": 201.0, "blur_thr": 225.7, "sharp": false, "dark": false, "shift": 0.118, "keyframe": false, "kind": "frame", "server_ts": 1796846460203}
+{"n": 35, "client_id": 34, "client_ts": 1796846460277, "w": 1280, "h": 720, "bytes": 82107, "file": "frames/000035.jpg", "blur": 170.4, "blur_thr": 225.7, "sharp": false, "dark": false, "shift": 0.177, "keyframe": false, "kind": "frame", "server_ts": 1796846460360}
+{"who": "agent", "text": "keep moving slowly", "near_frame_n": 35, "kind": "transcript", "server_ts": 1796846460452}
+{"who": "agent", "text": " so every spine", "near_frame_n": 35, "kind": "transcript", "server_ts": 1796846460786}
+{"who": "agent", "text": " is clear.", "near_frame_n": 35, "kind": "transcript", "server_ts": 1796846461993}
+{"n": 36, "client_id": 35, "client_ts": 1796846460478, "w": 1280, "h": 720, "bytes": 98651, "file": "frames/000036.jpg", "blur": 754.3, "blur_thr": 225.7, "sharp": true, "dark": false, "shift": 0.091, "keyframe": true, "kind": "frame", "server_ts": 1796846463319}
+{"sweeping": true, "issue": "gap", "n": 36, "client_ts": 1796846460478, "voice": true, "from_n": 28, "to_n": 35, "before_n": 27, "after_n": 36, "inliers": 6, "books_before": 6, "books_after": 9, "kind": "capture_quality", "server_ts": 1796846463320}
+{"n": 36, "kind": "agent_frame", "server_ts": 1796846463361}
+{"input": {"text": 2859, "audio": 1212, "image": 1254}, "output": {"audio": 96}, "kind": "live_usage", "server_ts": 1796846463611}
+{"n": 37, "client_id": 36, "client_ts": 1796846463477, "w": 1280, "h": 720, "bytes": 110035, "file": "frames/000037.jpg", "blur": 606.5, "blur_thr": 233.2, "sharp": true, "dark": false, "shift": 0.04, "keyframe": false, "kind": "frame", "server_ts": 1796846463961}
+{"issue": "gap", "n": 36, "kind": "camera_note_sent", "server_ts": 1796846463962}
+{"n": 38, "client_id": 37, "client_ts": 1796846464078, "w": 1280, "h": 720, "bytes": 98227, "file": "frames/000038.jpg", "blur": 361.2, "blur_thr": 240.7, "sharp": true, "dark": false, "shift": 0.05, "keyframe": false, "kind": "frame", "server_ts": 1796846464204}
+{"n": 39, "client_id": 38, "client_ts": 1796846464278, "w": 1280, "h": 720, "bytes": 83321, "file": "frames/000039.jpg", "blur": 137.3, "blur_thr": 233.2, "sharp": false, "dark": false, "shift": 0.072, "keyframe": false, "kind": "frame", "server_ts": 1796846465172}
+{"n": 40, "client_id": 39, "client_ts": 1796846465277, "w": 1280, "h": 720, "bytes": 97266, "file": "frames/000040.jpg", "blur": 554.5, "blur_thr": 233.2, "sharp": true, "dark": false, "shift": 0.03, "keyframe": false, "kind": "frame", "server_ts": 1796846465520}
+{"n": 40, "kind": "agent_frame", "server_ts": 1796846465553}
+{"n": 41, "client_id": 40, "client_ts": 1796846465677, "w": 1280, "h": 720, "bytes": 83542, "file": "frames/000041.jpg", "blur": 186.7, "blur_thr": 225.7, "sharp": false, "dark": false, "shift": 0.058, "keyframe": false, "kind": "frame", "server_ts": 1796846466195}
+{"n": 42, "client_id": 41, "client_ts": 1796846466278, "w": 1280, "h": 720, "bytes": 84891, "file": "frames/000042.jpg", "blur": 353.5, "blur_thr": 225.7, "sharp": true, "dark": false, "shift": 0.208, "keyframe": true, "kind": "frame", "server_ts": 1796846466360}
+{"n": 43, "client_id": 42, "client_ts": 1796846466477, "w": 1280, "h": 720, "bytes": 75730, "file": "frames/000043.jpg", "blur": 226.9, "blur_thr": 223.7, "sharp": true, "dark": false, "shift": 0.068, "keyframe": false, "kind": "frame", "server_ts": 1796846467199}
+{"n": 43, "kind": "agent_frame", "server_ts": 1796846467241}
+{"n": 44, "client_id": 43, "client_ts": 1796846467278, "w": 1280, "h": 720, "bytes": 85225, "file": "frames/000044.jpg", "blur": 427.4, "blur_thr": 221.8, "sharp": true, "dark": false, "shift": 0.18, "keyframe": false, "kind": "frame", "server_ts": 1796846467384}
+{"n": 45, "client_id": 44, "client_ts": 1796846467477, "w": 1280, "h": 720, "bytes": 80587, "file": "frames/000045.jpg", "blur": 308.3, "blur_thr": 209.0, "sharp": true, "dark": false, "shift": 0.08, "keyframe": true, "kind": "frame", "server_ts": 1796846467562}
+{"n": 46, "client_id": 45, "client_ts": 1796846467677, "w": 1280, "h": 720, "bytes": 89847, "file": "frames/000046.jpg", "blur": 357.0, "blur_thr": 196.3, "sharp": true, "dark": false, "shift": 0.078, "keyframe": false, "kind": "frame", "server_ts": 1796846467944}
+{"n": 47, "client_id": 46, "client_ts": 1796846468077, "w": 1280, "h": 720, "bytes": 64219, "file": "frames/000047.jpg", "blur": 78.6, "blur_thr": 188.5, "sharp": false, "dark": false, "shift": 0.259, "keyframe": false, "kind": "frame", "server_ts": 1796846468200}
+{"n": 48, "client_id": 47, "client_ts": 1796846468289, "w": 1280, "h": 720, "bytes": 59399, "file": "frames/000048.jpg", "blur": 146.7, "blur_thr": 188.5, "sharp": false, "dark": false, "shift": 0.243, "keyframe": false, "kind": "frame", "server_ts": 1796846468752}
+{"n": 49, "client_id": 48, "client_ts": 1796846468878, "w": 1280, "h": 720, "bytes": 56949, "file": "frames/000049.jpg", "blur": 150.8, "blur_thr": 188.5, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796846469194}
+{"n": 50, "client_id": 49, "client_ts": 1796846469277, "w": 1280, "h": 720, "bytes": 52668, "file": "frames/000050.jpg", "blur": 90.9, "blur_thr": 188.5, "sharp": false, "dark": false, "shift": 0.174, "keyframe": false, "kind": "frame", "server_ts": 1796846469955}
+{"n": 50, "kind": "agent_frame", "server_ts": 1796846469994}
+{"n": 51, "client_id": 50, "client_ts": 1796846470078, "w": 1280, "h": 720, "bytes": 67197, "file": "frames/000051.jpg", "blur": 297.5, "blur_thr": 188.5, "sharp": true, "dark": false, "shift": null, "keyframe": true, "kind": "frame", "server_ts": 1796846475235}
+{"sweeping": true, "issue": "gap", "n": 51, "client_ts": 1796846470078, "voice": true, "from_n": 47, "to_n": 50, "before_n": 46, "after_n": 51, "inliers": 4, "books_before": 7, "books_after": 6, "kind": "capture_quality", "server_ts": 1796846475236}
+{"n": 51, "kind": "agent_frame", "server_ts": 1796846475281}
+{"issue": "gap", "n": 51, "kind": "camera_note_sent", "server_ts": 1796846475282}
+{"n": 52, "client_id": 51, "client_ts": 1796846473277, "w": 1280, "h": 720, "bytes": 67142, "file": "frames/000052.jpg", "blur": 162.7, "blur_thr": 180.7, "sharp": false, "dark": false, "shift": 0.182, "keyframe": false, "kind": "frame", "server_ts": 1796846475423}
+{"n": 53, "client_id": 52, "client_ts": 1796846475477, "w": 1280, "h": 720, "bytes": 79869, "file": "frames/000053.jpg", "blur": 453.9, "blur_thr": 180.7, "sharp": true, "dark": false, "shift": null, "keyframe": true, "kind": "frame", "server_ts": 1796846475971}
+{"who": "agent", "text": "Please pan back ", "near_frame_n": 53, "kind": "transcript", "server_ts": 1796846476012}
+{"since_voice_ms": 182, "kind": "agent_first_audio", "server_ts": 1796846476013}
+{"n": 54, "client_id": 53, "client_ts": 1796846475477, "w": 1280, "h": 720, "bytes": 84042, "file": "frames/000054.jpg", "blur": 646.3, "blur_thr": 181.1, "sharp": true, "dark": false, "shift": 0.043, "keyframe": false, "kind": "frame", "server_ts": 1796846476017}
+{"n": 55, "client_id": 54, "client_ts": 1796846476078, "w": 1280, "h": 720, "bytes": 88111, "file": "frames/000055.jpg", "blur": 431.3, "blur_thr": 181.6, "sharp": true, "dark": false, "shift": 0.096, "keyframe": false, "kind": "frame", "server_ts": 1796846476198}
+{"n": 55, "kind": "agent_frame", "server_ts": 1796846476238}
+{"who": "agent", "text": "and cover", "near_frame_n": 55, "kind": "transcript", "server_ts": 1796846476390}
+{"n": 56, "client_id": 55, "client_ts": 1796846476278, "w": 1280, "h": 720, "bytes": 88735, "file": "frames/000056.jpg", "blur": 692.8, "blur_thr": 181.1, "sharp": true, "dark": false, "shift": 0.04, "keyframe": false, "kind": "frame", "server_ts": 1796846476449}
+{"who": "agent", "text": " that section again,", "near_frame_n": 56, "kind": "transcript", "server_ts": 1796846476825}
+{"n": 57, "client_id": 56, "client_ts": 1796846476477, "w": 1280, "h": 720, "bytes": 82489, "file": "frames/000057.jpg", "blur": 404.6, "blur_thr": 181.1, "sharp": true, "dark": false, "shift": 0.033, "keyframe": false, "kind": "frame", "server_ts": 1796846476882}
+{"n": 58, "client_id": 57, "client_ts": 1796846477077, "w": 1280, "h": 720, "bytes": 58215, "file": "frames/000058.jpg", "blur": 157.6, "blur_thr": 181.1, "sharp": false, "dark": false, "shift": 0.416, "keyframe": false, "kind": "frame", "server_ts": 1796846477159}
+{"n": 59, "client_id": 58, "client_ts": 1796846477278, "w": 1280, "h": 720, "bytes": 31133, "file": "frames/000059.jpg", "blur": 21.6, "blur_thr": 181.1, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796846477617}
+{"who": "agent", "text": " moving slowly.", "near_frame_n": 59, "kind": "transcript", "server_ts": 1796846477845}
+{"n": 60, "client_id": 59, "client_ts": 1796846477677, "w": 1280, "h": 720, "bytes": 49271, "file": "frames/000060.jpg", "blur": 54.2, "blur_thr": 181.1, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796846477903}
+{"input": {"text": 2944, "audio": 1308, "image": 1980}, "output": {"audio": 94}, "kind": "live_usage", "server_ts": 1796846479562}
+{"n": 61, "client_id": 60, "client_ts": 1796846478078, "w": 1280, "h": 720, "bytes": 64828, "file": "frames/000061.jpg", "blur": 220.1, "blur_thr": 181.1, "sharp": true, "dark": false, "shift": 0.133, "keyframe": true, "kind": "frame", "server_ts": 1796846483198}
+{"sweeping": true, "issue": "gap", "n": 61, "client_ts": 1796846478078, "voice": true, "from_n": 58, "to_n": 60, "before_n": 57, "after_n": 61, "inliers": 0, "books_before": 6, "books_after": 5, "kind": "capture_quality", "server_ts": 1796846483199}
+{"n": 61, "kind": "agent_frame", "server_ts": 1796846483237}
+{"issue": "gap", "n": 61, "kind": "camera_note_sent", "server_ts": 1796846483238}
+{"n": 62, "client_id": 61, "client_ts": 1796846481277, "w": 1280, "h": 720, "bytes": 51213, "file": "frames/000062.jpg", "blur": 79.8, "blur_thr": 176.6, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796846483408}
+{"who": "agent", "text": "Please go back ", "near_frame_n": 62, "kind": "transcript", "server_ts": 1796846484001}
+{"since_voice_ms": 7930, "kind": "agent_first_audio", "server_ts": 1796846484001}
+{"n": 63, "client_id": 62, "client_ts": 1796846483478, "w": 1280, "h": 720, "bytes": 70524, "file": "frames/000063.jpg", "blur": 490.1, "blur_thr": 176.6, "sharp": true, "dark": false, "shift": 0.074, "keyframe": true, "kind": "frame", "server_ts": 1796846484065}
+{"n": 64, "client_id": 63, "client_ts": 1796846484078, "w": 1280, "h": 720, "bytes": 70345, "file": "frames/000064.jpg", "blur": 498.4, "blur_thr": 181.1, "sharp": true, "dark": false, "shift": 0.006, "keyframe": false, "kind": "frame", "server_ts": 1796846484207}
+{"n": 64, "kind": "agent_frame", "server_ts": 1796846484268}
+{"n": 65, "client_id": 64, "client_ts": 1796846484078, "w": 1280, "h": 720, "bytes": 69953, "file": "frames/000065.jpg", "blur": 483.8, "blur_thr": 181.1, "sharp": true, "dark": false, "shift": 0.006, "keyframe": false, "kind": "frame", "server_ts": 1796846484337}
+{"n": 66, "client_id": 65, "client_ts": 1796846484277, "w": 1280, "h": 720, "bytes": 70756, "file": "frames/000066.jpg", "blur": 520.9, "blur_thr": 181.1, "sharp": true, "dark": false, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796846484428}
+{"who": "agent", "text": "and cover that", "near_frame_n": 66, "kind": "transcript", "server_ts": 1796846484460}
+{"who": "agent", "text": " section again, more", "near_frame_n": 66, "kind": "transcript", "server_ts": 1796846484767}
+{"n": 67, "client_id": 66, "client_ts": 1796846484480, "w": 1280, "h": 720, "bytes": 71053, "file": "frames/000067.jpg", "blur": 523.7, "blur_thr": 181.1, "sharp": true, "dark": false, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796846484825}
+{"n": 68, "client_id": 67, "client_ts": 1796846484877, "w": 1280, "h": 720, "bytes": 70294, "file": "frames/000068.jpg", "blur": 500.6, "blur_thr": 181.1, "sharp": true, "dark": false, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796846485205}
+{"n": 68, "kind": "agent_frame", "server_ts": 1796846485244}
+{"n": 69, "client_id": 68, "client_ts": 1796846485278, "w": 1280, "h": 720, "bytes": 71604, "file": "frames/000069.jpg", "blur": 522.2, "blur_thr": 181.1, "sharp": true, "dark": false, "shift": 0.01, "keyframe": false, "kind": "frame", "server_ts": 1796846485561}
+{"who": "agent", "text": " slowly.", "near_frame_n": 69, "kind": "transcript", "server_ts": 1796846485761}
+{"n": 70, "client_id": 69, "client_ts": 1796846485677, "w": 1280, "h": 720, "bytes": 63558, "file": "frames/000070.jpg", "blur": 206.0, "blur_thr": 181.1, "sharp": true, "dark": false, "shift": 0.014, "keyframe": false, "kind": "frame", "server_ts": 1796846485831}
+{"n": 71, "client_id": 70, "client_ts": 1796846485877, "w": 1280, "h": 720, "bytes": 63114, "file": "frames/000071.jpg", "blur": 198.3, "blur_thr": 177.0, "sharp": true, "dark": false, "shift": 0.05, "keyframe": false, "kind": "frame", "server_ts": 1796846486194}
+{"n": 71, "kind": "agent_frame", "server_ts": 1796846486233}
+{"n": 72, "client_id": 71, "client_ts": 1796846486278, "w": 1280, "h": 720, "bytes": 58313, "file": "frames/000072.jpg", "blur": 90.7, "blur_thr": 177.0, "sharp": false, "dark": false, "shift": 0.166, "keyframe": false, "kind": "frame", "server_ts": 1796846486758}
+{"input": {"text": 2993, "audio": 1402, "image": 2310}, "output": {"audio": 84}, "kind": "live_usage", "server_ts": 1796846487111}
+{"n": 73, "client_id": 72, "client_ts": 1796846486879, "w": 1280, "h": 720, "bytes": 63048, "file": "frames/000073.jpg", "blur": 127.7, "blur_thr": 177.0, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796846487198}
+{"n": 74, "client_id": 73, "client_ts": 1796846487278, "w": 1280, "h": 720, "bytes": 60642, "file": "frames/000074.jpg", "blur": 143.8, "blur_thr": 177.0, "sharp": false, "dark": false, "shift": 0.282, "keyframe": false, "kind": "frame", "server_ts": 1796846487964}
+{"n": 75, "client_id": 74, "client_ts": 1796846488077, "w": 1280, "h": 720, "bytes": 38253, "file": "frames/000075.jpg", "blur": 36.4, "blur_thr": 177.0, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796846490744}
+{"sweeping": true, "issue": "slow_down", "n": 75, "client_ts": 1796846488077, "voice": true, "run_s": 1.8, "speed": 0.56, "from_n": 72, "kind": "capture_quality", "server_ts": 1796846490746}
+{"n": 75, "kind": "agent_frame", "server_ts": 1796846490785}
+{"issue": "slow_down", "n": 75, "kind": "camera_note_sent", "server_ts": 1796846490785}
+{"n": 76, "client_id": 75, "client_ts": 1796846490877, "w": 1280, "h": 720, "bytes": 31262, "file": "frames/000076.jpg", "blur": 31.6, "blur_thr": 177.0, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796846491200}
+{"n": 77, "client_id": 76, "client_ts": 1796846491277, "w": 1280, "h": 720, "bytes": 38312, "file": "frames/000077.jpg", "blur": 35.7, "blur_thr": 177.0, "sharp": false, "dark": false, "shift": 0.393, "keyframe": false, "kind": "frame", "server_ts": 1796846491565}
+{"n": 78, "client_id": 77, "client_ts": 1796846491678, "w": 1280, "h": 720, "bytes": 33984, "file": "frames/000078.jpg", "blur": 16.4, "blur_thr": 177.0, "sharp": false, "dark": false, "shift": 0.162, "keyframe": false, "kind": "frame", "server_ts": 1796846491771}
+{"who": "agent", "text": "Please remember to slow ", "near_frame_n": 78, "kind": "transcript", "server_ts": 1796846491999}
+{"since_voice_ms": 1121, "kind": "agent_first_audio", "server_ts": 1796846492000}
+{"who": "agent", "text": "down so the", "near_frame_n": 78, "kind": "transcript", "server_ts": 1796846492042}
+{"n": 79, "client_id": 78, "client_ts": 1796846491877, "w": 1280, "h": 720, "bytes": 34054, "file": "frames/000079.jpg", "blur": 15.3, "blur_thr": 177.0, "sharp": false, "dark": false, "shift": 0.087, "keyframe": false, "kind": "frame", "server_ts": 1796846492067}
+{"n": 80, "client_id": 79, "client_ts": 1796846492079, "w": 1280, "h": 720, "bytes": 41125, "file": "frames/000080.jpg", "blur": 25.5, "blur_thr": 177.0, "sharp": false, "dark": false, "shift": 0.192, "keyframe": false, "kind": "frame", "server_ts": 1796846492193}
+{"n": 81, "client_id": 80, "client_ts": 1796846492277, "w": 1280, "h": 720, "bytes": 55652, "file": "frames/000081.jpg", "blur": 40.9, "blur_thr": 177.0, "sharp": false, "dark": false, "shift": null, "keyframe": false, "kind": "frame", "server_ts": 1796846492336}
+{"n": 82, "client_id": 81, "client_ts": 1796846492478, "w": 1280, "h": 720, "bytes": 44672, "file": "frames/000082.jpg", "blur": 34.0, "blur_thr": 177.0, "sharp": false, "dark": false, "shift": 0.114, "keyframe": false, "kind": "frame", "server_ts": 1796846492535}
+{"n": 83, "client_id": 82, "client_ts": 1796846492677, "w": 1280, "h": 720, "bytes": 51339, "file": "frames/000083.jpg", "blur": 36.2, "blur_thr": 177.0, "sharp": false, "dark": false, "shift": 0.158, "keyframe": false, "kind": "frame", "server_ts": 1796846492725}
+{"who": "agent", "text": " titles stay clear", "near_frame_n": 83, "kind": "transcript", "server_ts": 1796846492805}
+{"n": 84, "client_id": 83, "client_ts": 1796846492878, "w": 1280, "h": 720, "bytes": 64986, "file": "frames/000084.jpg", "blur": 62.9, "blur_thr": 177.0, "sharp": false, "dark": false, "shift": 0.093, "keyframe": false, "kind": "frame", "server_ts": 1796846493140}
+{"n": 85, "client_id": 84, "client_ts": 1796846493278, "w": 1280, "h": 720, "bytes": 85003, "file": "frames/000085.jpg", "blur": 124.7, "blur_thr": 177.0, "sharp": false, "dark": false, "shift": 0.063, "keyframe": false, "kind": "frame", "server_ts": 1796846493552}
+{"n": 85, "kind": "agent_frame", "server_ts": 1796846493592}
+{"who": "agent", "text": " enough to read.", "near_frame_n": 85, "kind": "transcript", "server_ts": 1796846493805}
+{"input": {"text": 3033, "audio": 1486, "image": 2970}, "output": {"audio": 92}, "kind": "live_usage", "server_ts": 1796846495482}
+{"n": 86, "client_id": 85, "client_ts": 1796846493678, "w": 1280, "h": 720, "bytes": 101511, "file": "frames/000086.jpg", "blur": 180.5, "blur_thr": 177.0, "sharp": true, "dark": false, "shift": 0.081, "keyframe": true, "kind": "frame", "server_ts": 1796846496342}
+{"sweeping": true, "issue": "gap", "n": 86, "client_ts": 1796846493678, "voice": true, "from_n": 72, "to_n": 85, "before_n": 71, "after_n": 86, "inliers": 6, "books_before": 6, "books_after": 0, "kind": "capture_quality", "server_ts": 1796846496343}
+{"n": 86, "kind": "agent_frame", "server_ts": 1796846496388}
+{"issue": "gap", "n": 86, "kind": "camera_note_sent", "server_ts": 1796846496389}
+{"n": 87, "client_id": 86, "client_ts": 1796846496478, "w": 1280, "h": 720, "bytes": 114128, "file": "frames/000087.jpg", "blur": 317.4, "blur_thr": 171.7, "sharp": true, "dark": false, "shift": null, "keyframe": true, "kind": "frame", "server_ts": 1796846496939}
+{"who": "agent", "text": "Please pan back ", "near_frame_n": 87, "kind": "transcript", "server_ts": 1796846497118}
+{"since_voice_ms": 327, "kind": "agent_first_audio", "server_ts": 1796846497121}
+{"kind": "agent_interrupted", "server_ts": 1796846497135}
+{"input": {"text": 3084, "audio": 1578, "image": 3300}, "output": {"audio": 25}, "kind": "live_usage", "server_ts": 1796846497139}
+{"n": 88, "client_id": 87, "client_ts": 1796846497078, "w": 1280, "h": 720, "bytes": 113368, "file": "frames/000088.jpg", "blur": 212.4, "blur_thr": 170.4, "sharp": true, "dark": false, "shift": 0.031, "keyframe": false, "kind": "frame", "server_ts": 1796846497188}
+{"n": 89, "client_id": 88, "client_ts": 1796846497278, "w": 1280, "h": 720, "bytes": 123270, "file": "frames/000089.jpg", "blur": 348.7, "blur_thr": 170.4, "sharp": true, "dark": false, "shift": 0.013, "keyframe": false, "kind": "frame", "server_ts": 1796846497394}
+{"n": 89, "kind": "agent_frame", "server_ts": 1796846497433}
+{"n": 90, "client_id": 89, "client_ts": 1796846497478, "w": 1280, "h": 720, "bytes": 128431, "file": "frames/000090.jpg", "blur": 362.2, "blur_thr": 166.4, "sharp": true, "dark": false, "shift": 0.009, "keyframe": false, "kind": "frame", "server_ts": 1796846497543}
+{"n": 91, "client_id": 90, "client_ts": 1796846497682, "w": 1280, "h": 720, "bytes": 138025, "file": "frames/000091.jpg", "blur": 511.1, "blur_thr": 166.4, "sharp": true, "dark": false, "shift": 0.016, "keyframe": false, "kind": "frame", "server_ts": 1796846498129}
+{"n": 92, "client_id": 91, "client_ts": 1796846498278, "w": 1280, "h": 720, "bytes": 135405, "file": "frames/000092.jpg", "blur": 431.8, "blur_thr": 166.4, "sharp": true, "dark": false, "shift": 0.023, "keyframe": false, "kind": "frame", "server_ts": 1796846498772}
+{"n": 92, "kind": "agent_frame", "server_ts": 1796846498828}
+{"n": 93, "client_id": 92, "client_ts": 1796846498877, "w": 1280, "h": 720, "bytes": 114368, "file": "frames/000093.jpg", "blur": 215.2, "blur_thr": 166.4, "sharp": true, "dark": false, "shift": 0.015, "keyframe": false, "kind": "frame", "server_ts": 1796846499206}
+{"n": 94, "client_id": 93, "client_ts": 1796846499278, "w": 1280, "h": 720, "bytes": 102511, "file": "frames/000094.jpg", "blur": 194.0, "blur_thr": 166.4, "sharp": true, "dark": false, "shift": 0.034, "keyframe": false, "kind": "frame", "server_ts": 1796846499352}
+{"n": 95, "client_id": 94, "client_ts": 1796846499478, "w": 1280, "h": 720, "bytes": 108788, "file": "frames/000095.jpg", "blur": 199.3, "blur_thr": 153.4, "sharp": true, "dark": false, "shift": 0.012, "keyframe": false, "kind": "frame", "server_ts": 1796846499952}
+{"n": 95, "kind": "agent_frame", "server_ts": 1796846499994}
+{"n": 96, "client_id": 95, "client_ts": 1796846500078, "w": 1280, "h": 720, "bytes": 121215, "file": "frames/000096.jpg", "blur": 323.9, "blur_thr": 153.4, "sharp": true, "dark": false, "shift": 0.006, "keyframe": false, "kind": "frame", "server_ts": 1796846500150}
+{"who": "you", "text": "Okay, I'm done.", "kind": "transcript", "server_ts": 1796846500249}
+{"name": "end_sweep", "args": {}, "kind": "tool_call", "server_ts": 1796846500250}
+{"sweep_id": "mxgjxyqim7lubd-1", "end_frame_n": 96, "duration_s": 65.1, "kind": "sweep_end", "server_ts": 1796846500254}
+{"input": {"text": 3110, "audio": 1642, "image": 3564}, "output": {"total": 6}, "kind": "live_usage", "server_ts": 1796846500268}
+{"n": 97, "client_id": 96, "client_ts": 1796846500284, "w": 1280, "h": 720, "bytes": 126030, "file": "frames/000097.jpg", "blur": 405.1, "blur_thr": 153.4, "sharp": true, "dark": false, "shift": 0.005, "keyframe": false, "kind": "frame", "server_ts": 1796846500382}
+{"sweep_id": "mxgjxyqim7lubd-1", "processed": 33, "dropped": 54, "books": 3, "items": 0, "seconds": 64.66464352607727, "kind": "live_inventory", "server_ts": 1796846500464}
+{"n": 98, "client_id": 97, "client_ts": 1796846500477, "w": 1280, "h": 720, "bytes": 126507, "file": "frames/000098.jpg", "blur": 390.6, "blur_thr": 153.4, "sharp": true, "dark": false, "shift": 0.017, "keyframe": false, "kind": "frame", "server_ts": 1796846500587}
+{"issue": "inventory", "n": null, "kind": "camera_note_sent", "server_ts": 1796846500590}
+{"n": 99, "client_id": 98, "client_ts": 1796846500677, "w": 1280, "h": 720, "bytes": 130806, "file": "frames/000099.jpg", "blur": 440.4, "blur_thr": 159.0, "sharp": true, "dark": false, "shift": 0.005, "keyframe": false, "kind": "frame", "server_ts": 1796846500748}
+{"n": 100, "client_id": 99, "client_ts": 1796846500878, "w": 1280, "h": 720, "bytes": 127078, "file": "frames/000100.jpg", "blur": 369.8, "blur_thr": 161.9, "sharp": true, "dark": false, "shift": 0.014, "keyframe": false, "kind": "frame", "server_ts": 1796846500933}
+{"n": 100, "kind": "agent_frame", "server_ts": 1796846500979}
+{"who": "agent", "text": "I've logged the books ", "near_frame_n": 100, "kind": "transcript", "server_ts": 1796846501447}
+{"since_voice_ms": 2376, "kind": "agent_first_audio", "server_ts": 1796846501447}
+{"n": 101, "client_id": 100, "client_ts": 1796846501077, "w": 1280, "h": 720, "bytes": 130188, "file": "frames/000101.jpg", "blur": 409.4, "blur_thr": 161.9, "sharp": true, "dark": false, "shift": 0.013, "keyframe": false, "kind": "frame", "server_ts": 1796846501460}
+{"n": 102, "client_id": 101, "client_ts": 1796846501477, "w": 1280, "h": 720, "bytes": 138103, "file": "frames/000102.jpg", "blur": 521.9, "blur_thr": 161.9, "sharp": true, "dark": false, "shift": 0.004, "keyframe": false, "kind": "frame", "server_ts": 1796846501548}
+{"n": 103, "client_id": 102, "client_ts": 1796846501679, "w": 1280, "h": 720, "bytes": 137415, "file": "frames/000103.jpg", "blur": 518.8, "blur_thr": 161.9, "sharp": true, "dark": false, "shift": 0.009, "keyframe": false, "kind": "frame", "server_ts": 1796846501744}
+{"who": "agent", "text": "on the shelves.", "near_frame_n": 103, "kind": "transcript", "server_ts": 1796846501833}
+{"n": 104, "client_id": 103, "client_ts": 1796846501878, "w": 1280, "h": 720, "bytes": 136179, "file": "frames/000104.jpg", "blur": 502.6, "blur_thr": 161.9, "sharp": true, "dark": false, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796846501943}
+{"n": 104, "kind": "agent_frame", "server_ts": 1796846501975}
+{"n": 105, "client_id": 104, "client_ts": 1796846502077, "w": 1280, "h": 720, "bytes": 136330, "file": "frames/000105.jpg", "blur": 518.2, "blur_thr": 161.9, "sharp": true, "dark": false, "shift": 0.007, "keyframe": false, "kind": "frame", "server_ts": 1796846502129}
+{"who": "agent", "text": " The claim packet", "near_frame_n": 105, "kind": "transcript", "server_ts": 1796846502195}
+{"n": 106, "client_id": 105, "client_ts": 1796846502277, "w": 1280, "h": 720, "bytes": 136525, "file": "frames/000106.jpg", "blur": 506.8, "blur_thr": 162.9, "sharp": true, "dark": false, "shift": 0.004, "keyframe": false, "kind": "frame", "server_ts": 1796846502329}
+{"n": 107, "client_id": 106, "client_ts": 1796846502478, "w": 1280, "h": 720, "bytes": 135613, "file": "frames/000107.jpg", "blur": 467.0, "blur_thr": 168.2, "sharp": true, "dark": false, "shift": 0.001, "keyframe": false, "kind": "frame", "server_ts": 1796846502561}
+{"who": "agent", "text": " is being prepared", "near_frame_n": 107, "kind": "transcript", "server_ts": 1796846503202}
+{"n": 108, "client_id": 107, "client_ts": 1796846502678, "w": 1280, "h": 720, "bytes": 135980, "file": "frames/000108.jpg", "blur": 495.1, "blur_thr": 168.2, "sharp": true, "dark": false, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796846504058}
+{"n": 108, "kind": "agent_frame", "server_ts": 1796846504094}
+{"n": 109, "client_id": 108, "client_ts": 1796846504078, "w": 1280, "h": 720, "bytes": 131631, "file": "frames/000109.jpg", "blur": 406.7, "blur_thr": 168.2, "sharp": true, "dark": false, "shift": 0.03, "keyframe": false, "kind": "frame", "server_ts": 1796846504138}
+{"who": "agent", "text": " now. This will", "near_frame_n": 109, "kind": "transcript", "server_ts": 1796846504193}
+{"n": 110, "client_id": 109, "client_ts": 1796846504278, "w": 1280, "h": 720, "bytes": 138951, "file": "frames/000110.jpg", "blur": 527.8, "blur_thr": 163.2, "sharp": true, "dark": false, "shift": 0.006, "keyframe": false, "kind": "frame", "server_ts": 1796846504346}
+{"n": 111, "client_id": 110, "client_ts": 1796846504477, "w": 1280, "h": 720, "bytes": 143570, "file": "frames/000111.jpg", "blur": 583.1, "blur_thr": 163.2, "sharp": true, "dark": false, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796846504530}
+{"who": "agent", "text": " take a few minutes,", "near_frame_n": 111, "kind": "transcript", "server_ts": 1796846505201}
+{"n": 112, "client_id": 111, "client_ts": 1796846504677, "w": 1280, "h": 720, "bytes": 145417, "file": "frames/000112.jpg", "blur": 609.2, "blur_thr": 163.2, "sharp": true, "dark": false, "shift": 0.003, "keyframe": false, "kind": "frame", "server_ts": 1796846505268}
+{"n": 112, "kind": "agent_frame", "server_ts": 1796846505317}
+{"who": "agent", "text": " and I will read you a summary", "near_frame_n": 112, "kind": "transcript", "server_ts": 1796846506195}
+{"who": "agent", "text": " when it is ready.", "near_frame_n": 112, "kind": "transcript", "server_ts": 1796846507192}
+{"input": {"text": 3183, "audio": 1642, "image": 3564}, "output": {"audio": 189}, "kind": "live_usage", "server_ts": 1796846508752}
+{"sweep_n": 1, "kind": "packet_failed", "server_ts": 1796846926741}
+{"client_ts": 1796847069816, "kind": "connect", "server_ts": 1796847069835}
+{"client_ts": 1796847117580, "kind": "connect", "server_ts": 1796847117593}
+{"client_ts": 1796847145651, "kind": "connect", "server_ts": 1796847145670}
+{"client_ts": 1796847177626, "kind": "connect", "server_ts": 1796847177656}

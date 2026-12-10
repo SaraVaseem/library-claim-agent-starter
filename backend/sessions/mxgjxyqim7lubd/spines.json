@@ -1,0 +1,545 @@
+{
+  "session": "mxgjxyqim7lubd",
+  "engine": "easyocr",
+  "books": 22,
+  "read": 8,
+  "unreadable": 14,
+  "no_whole_view": 0,
+  "pending": 0,
+  "seconds": 330.2,
+  "spines": [
+    {
+      "id": 1,
+      "status": "unreadable",
+      "text": "",
+      "lines": [],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 0,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0001.png",
+      "frame_ref": "frames/000010.jpg",
+      "box": [
+        549.8,
+        66.4,
+        639.6,
+        343.0
+      ]
+    },
+    {
+      "id": 2,
+      "status": "unreadable",
+      "text": "",
+      "lines": [],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 0,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0002.png",
+      "frame_ref": "frames/000010.jpg",
+      "box": [
+        884.2,
+        104.7,
+        935.6,
+        340.0
+      ]
+    },
+    {
+      "id": 3,
+      "status": "unreadable",
+      "text": "",
+      "lines": [],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 0,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0003.png",
+      "frame_ref": "frames/000010.jpg",
+      "box": [
+        957.3,
+        95.6,
+        1018.5,
+        337.2
+      ]
+    },
+    {
+      "id": 4,
+      "status": "read",
+      "text": "untang",
+      "lines": [
+        {
+          "text": "untang",
+          "conf": 0.543
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 3.26,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0004.png",
+      "frame_ref": "frames/000010.jpg",
+      "box": [
+        627.7,
+        100.5,
+        680.9,
+        345.4
+      ]
+    },
+    {
+      "id": 5,
+      "status": "unreadable",
+      "text": "",
+      "lines": [],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 0,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0005.png",
+      "frame_ref": "frames/000010.jpg",
+      "box": [
+        925.4,
+        105.3,
+        966.1,
+        341.5
+      ]
+    },
+    {
+      "id": 6,
+      "status": "unreadable",
+      "text": "",
+      "lines": [],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 0,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0006.png",
+      "frame_ref": "frames/000010.jpg",
+      "box": [
+        693.5,
+        86.5,
+        741.5,
+        345.8
+      ]
+    },
+    {
+      "id": 7,
+      "status": "read",
+      "text": "Sie Serer",
+      "lines": [
+        {
+          "text": "Sie Serer",
+          "conf": 0.487
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 3.9,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0007.png",
+      "frame_ref": "frames/000006.jpg",
+      "box": [
+        405.9,
+        526.7,
+        476.4,
+        718.9
+      ]
+    },
+    {
+      "id": 8,
+      "status": "unreadable",
+      "text": "3 7",
+      "lines": [
+        {
+          "text": "3",
+          "conf": 0.764
+        },
+        {
+          "text": "7",
+          "conf": 0.311
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 1.07,
+      "rotation": "none",
+      "fields": null,
+      "crop": "spine_crops/b0008.png",
+      "frame_ref": "frames/000006.jpg",
+      "box": [
+        872.8,
+        215.4,
+        911.1,
+        450.2
+      ]
+    },
+    {
+      "id": 9,
+      "status": "unreadable",
+      "text": "8",
+      "lines": [
+        {
+          "text": "8",
+          "conf": 0.74
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 0.74,
+      "rotation": "none",
+      "fields": null,
+      "crop": "spine_crops/b0009.png",
+      "frame_ref": "frames/000010.jpg",
+      "box": [
+        469.2,
+        70.3,
+        544.3,
+        337.5
+      ]
+    },
+    {
+      "id": 10,
+      "status": "unreadable",
+      "text": "",
+      "lines": [],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 0,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0010.png",
+      "frame_ref": "frames/000036.jpg",
+      "box": [
+        366.5,
+        191.5,
+        420.0,
+        455.7
+      ]
+    },
+    {
+      "id": 11,
+      "status": "unreadable",
+      "text": "",
+      "lines": [],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 0,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0011.png",
+      "frame_ref": "frames/000036.jpg",
+      "box": [
+        512.0,
+        211.1,
+        568.1,
+        461.9
+      ]
+    },
+    {
+      "id": 12,
+      "status": "unreadable",
+      "text": "1",
+      "lines": [
+        {
+          "text": "1",
+          "conf": 0.5
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 0.5,
+      "rotation": "none",
+      "fields": null,
+      "crop": "spine_crops/b0012.png",
+      "frame_ref": "frames/000036.jpg",
+      "box": [
+        441.2,
+        183.3,
+        489.5,
+        457.0
+      ]
+    },
+    {
+      "id": 13,
+      "status": "unreadable",
+      "text": "",
+      "lines": [],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 0,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0013.png",
+      "frame_ref": "frames/000036.jpg",
+      "box": [
+        478.9,
+        178.5,
+        529.6,
+        457.7
+      ]
+    },
+    {
+      "id": 14,
+      "status": "unreadable",
+      "text": "",
+      "lines": [],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 0,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0014.png",
+      "frame_ref": "frames/000036.jpg",
+      "box": [
+        598.1,
+        238.5,
+        648.6,
+        458.0
+      ]
+    },
+    {
+      "id": 15,
+      "status": "unreadable",
+      "text": "",
+      "lines": [],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 0,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0015.png",
+      "frame_ref": "frames/000036.jpg",
+      "box": [
+        551.9,
+        237.9,
+        605.0,
+        458.5
+      ]
+    },
+    {
+      "id": 16,
+      "status": "read",
+      "text": "1 2 1 1 1",
+      "lines": [
+        {
+          "text": "1",
+          "conf": 0.866
+        },
+        {
+          "text": "2",
+          "conf": 0.44
+        },
+        {
+          "text": "1",
+          "conf": 0.932
+        },
+        {
+          "text": "1",
+          "conf": 0.818
+        },
+        {
+          "text": "1",
+          "conf": 0.818
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 3.87,
+      "rotation": "none",
+      "fields": null,
+      "crop": "spine_crops/b0016.png",
+      "frame_ref": "frames/000051.jpg",
+      "box": [
+        121.6,
+        0.0,
+        280.3,
+        656.7
+      ]
+    },
+    {
+      "id": 17,
+      "status": "unreadable",
+      "text": "",
+      "lines": [],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 0,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0017.png",
+      "frame_ref": "frames/000043.jpg",
+      "box": [
+        530.7,
+        321.0,
+        637.1,
+        639.8
+      ]
+    },
+    {
+      "id": 18,
+      "status": "read",
+      "text": "SECRETS OF DIVINE LOVE A Spiritual Journey into the Heart 0f Islam",
+      "lines": [
+        {
+          "text": "SECRETS OF DIVINE LOVE",
+          "conf": 0.719
+        },
+        {
+          "text": "A Spiritual Journey into the Heart 0f Islam",
+          "conf": 0.556
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 33.68,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0018.png",
+      "frame_ref": "frames/000056.jpg",
+      "box": [
+        560.9,
+        0.0,
+        716.1,
+        708.2
+      ]
+    },
+    {
+      "id": 19,
+      "status": "read",
+      "text": "THE WAY OF SUFI CHIVAI Ialcolm X The End of White World Su",
+      "lines": [
+        {
+          "text": "THE WAY OF SUFI CHIVAI",
+          "conf": 0.728
+        },
+        {
+          "text": "Ialcolm X",
+          "conf": 0.471
+        },
+        {
+          "text": "The End of White World Su",
+          "conf": 0.809
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 33.05,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0019.png",
+      "frame_ref": "frames/000056.jpg",
+      "box": [
+        841.6,
+        8.7,
+        1011.9,
+        718.7
+      ]
+    },
+    {
+      "id": 20,
+      "status": "read",
+      "text": "14 MPASS HOME MARWA",
+      "lines": [
+        {
+          "text": "14",
+          "conf": 0.435
+        },
+        {
+          "text": "MPASS HOME",
+          "conf": 1.0
+        },
+        {
+          "text": "MARWA",
+          "conf": 1.0
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 14.87,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0020.png",
+      "frame_ref": "frames/000056.jpg",
+      "box": [
+        687.8,
+        0.0,
+        865.1,
+        716.8
+      ]
+    },
+    {
+      "id": 21,
+      "status": "read",
+      "text": "y Has Nobody Told Me This Before? DR JULIE SMITH",
+      "lines": [
+        {
+          "text": "y Has",
+          "conf": 0.996
+        },
+        {
+          "text": "Nobody",
+          "conf": 1.0
+        },
+        {
+          "text": "Told Me This Before?",
+          "conf": 0.688
+        },
+        {
+          "text": "DR JULIE SMITH",
+          "conf": 0.496
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 26.94,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0021.png",
+      "frame_ref": "frames/000069.jpg",
+      "box": [
+        677.3,
+        0.0,
+        815.4,
+        712.4
+      ]
+    },
+    {
+      "id": 22,
+      "status": "read",
+      "text": "G#D in the Qur'an JACK Miles",
+      "lines": [
+        {
+          "text": "G#D",
+          "conf": 0.763
+        },
+        {
+          "text": "in the Qur'an",
+          "conf": 0.707
+        },
+        {
+          "text": "JACK Miles",
+          "conf": 0.702
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 14.91,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0022.png",
+      "frame_ref": "frames/000069.jpg",
+      "box": [
+        791.7,
+        0.0,
+        927.4,
+        713.3
+      ]
+    }
+  ]
+}

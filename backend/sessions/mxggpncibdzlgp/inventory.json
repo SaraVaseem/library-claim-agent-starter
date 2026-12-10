@@ -1,0 +1,142 @@
+{
+  "books": [
+    {
+      "id": "b0013",
+      "frame_ref": "frames/000315.jpg",
+      "status": "unidentified",
+      "track_id": 1,
+      "box": [
+        653.8,
+        87.2,
+        780.6,
+        674.0
+      ],
+      "live": true
+    },
+    {
+      "id": "b0014",
+      "frame_ref": "frames/000315.jpg",
+      "status": "unidentified",
+      "track_id": 2,
+      "box": [
+        453.4,
+        65.5,
+        606.7,
+        669.8
+      ],
+      "live": true
+    },
+    {
+      "id": "b0015",
+      "frame_ref": "frames/000315.jpg",
+      "status": "unidentified",
+      "track_id": 3,
+      "box": [
+        739.2,
+        81.9,
+        915.0,
+        673.8
+      ],
+      "live": true
+    },
+    {
+      "id": "b0016",
+      "frame_ref": "frames/000315.jpg",
+      "status": "unidentified",
+      "track_id": 4,
+      "box": [
+        873.6,
+        107.8,
+        1022.0,
+        672.8
+      ],
+      "live": true
+    },
+    {
+      "id": "b0017",
+      "frame_ref": "frames/000315.jpg",
+      "status": "unidentified",
+      "track_id": 5,
+      "box": [
+        291.7,
+        8.9,
+        485.0,
+        653.3
+      ],
+      "live": true
+    },
+    {
+      "id": "b0018",
+      "frame_ref": "frames/000315.jpg",
+      "status": "unidentified",
+      "track_id": 6,
+      "box": [
+        577.3,
+        66.3,
+        689.4,
+        674.3
+      ],
+      "live": true
+    },
+    {
+      "id": "b0019",
+      "frame_ref": "frames/000320.jpg",
+      "status": "unidentified",
+      "track_id": 9,
+      "box": [
+        925.1,
+        56.9,
+        1122.3,
+        694.6
+      ],
+      "live": true
+    },
+    {
+      "id": "b0020",
+      "frame_ref": "frames/000320.jpg",
+      "status": "unidentified",
+      "track_id": 10,
+      "box": [
+        878.5,
+        83.1,
+        984.3,
+        687.3
+      ],
+      "live": true
+    },
+    {
+      "id": "b0021",
+      "frame_ref": "frames/000337.jpg",
+      "status": "unidentified",
+      "track_id": 12,
+      "box": [
+        1053.8,
+        60.2,
+        1238.2,
+        708.5
+      ],
+      "live": true
+    },
+    {
+      "id": "b0022",
+      "frame_ref": "frames/000320.jpg",
+      "status": "unidentified",
+      "track_id": 11,
+      "box": [
+        1068.3,
+        31.8,
+        1208.9,
+        705.0
+      ],
+      "live": true
+    }
+  ],
+  "items": [],
+  "review": [],
+  "notes": [],
+  "n": {
+    "b": 22,
+    "i": 0,
+    "n": 0
+  }
+}

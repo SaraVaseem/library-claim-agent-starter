@@ -1,0 +1,4739 @@
+{
+  "schema_version": "contract-1",
+  "sweep": {
+    "id": "mxgzsbdobig9ko-1",
+    "captured_at": "2026-12-10T03:24:41.579000+00:00",
+    "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "duration_s": 316.5,
+    "country": "USA",
+    "currency": "USD",
+    "locale_assumed": false,
+    "ended_at": "2026-12-10T03:29:58.110000+00:00",
+    "frames": [
+      7,
+      1019
+    ]
+  },
+  "room": {
+    "length_m": null,
+    "width_m": null,
+    "height_m": null,
+    "floor_area_m2": null,
+    "wall_area_m2": null,
+    "shelved_wall_area_m2": null,
+    "scale_method": "",
+    "confidence": 0.65,
+    "confidence_basis": "scale from the depth model only",
+    "floor_area_ft2": null,
+    "wall_area_ft2": null,
+    "shelved_wall_area_ft2": null,
+    "wall_area_gross_m2": null,
+    "openings_m2": null,
+    "perimeter_m": null,
+    "footprint": "",
+    "floor_basis": "",
+    "ceiling_basis": "",
+    "openings": [],
+    "shelving": [],
+    "flags": [],
+    "evidence": {
+      "top_down_plan": "room/topdown.png",
+      "frames_placed": null,
+      "frames_used": null
+    }
+  },
+  "books": [
+    {
+      "id": "b0001",
+      "shelf": "",
+      "position": null,
+      "frame_ref": "frames/000024.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          135.7,
+          62.5,
+          195.6,
+          325.3
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 2,
+        "track_id": 1,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0002",
+      "shelf": "S01",
+      "position": 1,
+      "frame_ref": "frames/000029.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          125.0,
+          121.4,
+          200.3,
+          416.8
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 2,
+        "track_id": 2,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0003",
+      "shelf": "S01",
+      "position": 2,
+      "frame_ref": "frames/000029.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          178.6,
+          131.9,
+          255.3,
+          429.0
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 2,
+        "track_id": 3,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0004",
+      "shelf": "S02",
+      "position": 1,
+      "frame_ref": "frames/000039.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          14.7,
+          75.0,
+          195.9,
+          665.4
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 9,
+        "track_id": 4,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0005",
+      "shelf": "S02",
+      "position": 9,
+      "frame_ref": "frames/000046.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          213.2,
+          106.6,
+          694.3,
+          647.6
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 6,
+        "track_id": 5,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0006",
+      "shelf": "S02",
+      "position": 15,
+      "frame_ref": "frames/000062.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          702.5,
+          26.4,
+          814.6,
+          711.0
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 3,
+        "track_id": 6,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0007",
+      "shelf": "S02",
+      "position": 22,
+      "frame_ref": "frames/000062.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          963.4,
+          204.9,
+          1224.2,
+          710.0
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 3,
+        "track_id": 7,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0008",
+      "shelf": "S02",
+      "position": 18,
+      "frame_ref": "frames/000062.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          763.4,
+          66.7,
+          916.3,
+          709.4
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 3,
+        "track_id": 8,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0009",
+      "shelf": "S02",
+      "position": 6,
+      "frame_ref": "frames/000078.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          663.2,
+          13.3,
+          935.2,
+          695.0
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 8,
+        "track_id": 9,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0010",
+      "shelf": "S02",
+      "position": 21,
+      "frame_ref": "frames/000062.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          864.1,
+          58.0,
+          1018.2,
+          707.6
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 3,
+        "track_id": 10,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0011",
+      "shelf": "S02",
+      "position": 7,
+      "frame_ref": "frames/000056.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          171.5,
+          8.2,
+          439.1,
+          720.0
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 3,
+        "track_id": 11,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0012",
+      "shelf": "S02",
+      "position": 25,
+      "frame_ref": "frames/000062.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          1167.6,
+          0.0,
+          1280.0,
+          709.9
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 3,
+        "track_id": 12,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0013",
+      "shelf": "S02",
+      "position": 26,
+      "frame_ref": "frames/000084.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          1078.1,
+          15.0,
+          1275.3,
+          720.0
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 3,
+        "track_id": 13,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0014",
+      "shelf": "S02",
+      "position": 10,
+      "frame_ref": "frames/000084.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          259.6,
+          16.9,
+          391.6,
+          720.0
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 3,
+        "track_id": 14,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0015",
+      "shelf": "S02",
+      "position": 16,
+      "frame_ref": "frames/000084.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          462.0,
+          17.5,
+          603.8,
+          720.0
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 3,
+        "track_id": 15,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0016",
+      "shelf": "S02",
+      "position": 3,
+      "frame_ref": "frames/000113.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          210.6,
+          0.5,
+          584.5,
+          686.3
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 13,
+        "track_id": 16,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0017",
+      "shelf": "S02",
+      "position": 23,
+      "frame_ref": "frames/000078.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          890.2,
+          0.0,
+          1009.8,
+          705.0
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 3,
+        "track_id": 17,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0018",
+      "shelf": "S02",
+      "position": 4,
+      "frame_ref": "frames/000078.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          0.0,
+          0.0,
+          65.6,
+          707.5
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 2,
+        "track_id": 18,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0019",
+      "shelf": "S02",
+      "position": 2,
+      "frame_ref": "frames/000134.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          167.0,
+          62.6,
+          339.1,
+          700.9
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 13,
+        "track_id": 19,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0020",
+      "shelf": "S02",
+      "position": 8,
+      "frame_ref": "frames/000118.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          140.3,
+          4.9,
+          348.1,
+          712.0
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 9,
+        "track_id": 20,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0021",
+      "shelf": "S02",
+      "position": 12,
+      "frame_ref": "frames/000205.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          630.7,
+          26.0,
+          829.1,
+          698.2
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 17,
+        "track_id": 21,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0022",
+      "shelf": "S02",
+      "position": 17,
+      "frame_ref": "frames/000101.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          611.0,
+          26.8,
+          866.6,
+          710.1
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 22,
+        "track_id": 22,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0023",
+      "shelf": "S02",
+      "position": 19,
+      "frame_ref": "frames/000101.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          549.4,
+          31.5,
+          750.2,
+          706.6
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 9,
+        "track_id": 23,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0024",
+      "shelf": "S02",
+      "position": 20,
+      "frame_ref": "frames/000145.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          982.1,
+          1.1,
+          1228.5,
+          717.3
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 17,
+        "track_id": 24,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0025",
+      "shelf": "S02",
+      "position": 13,
+      "frame_ref": "frames/000145.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          422.9,
+          2.0,
+          569.0,
+          717.4
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 4,
+        "track_id": 25,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0026",
+      "shelf": "S02",
+      "position": 27,
+      "frame_ref": "frames/000129.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          1111.7,
+          12.4,
+          1280.0,
+          720.0
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 4,
+        "track_id": 26,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0027",
+      "shelf": "S02",
+      "position": 5,
+      "frame_ref": "frames/000145.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          4.0,
+          5.2,
+          213.4,
+          711.8
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 2,
+        "track_id": 27,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0028",
+      "shelf": "S02",
+      "position": 28,
+      "frame_ref": "frames/000159.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          954.1,
+          34.0,
+          1217.2,
+          720.0
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 10,
+        "track_id": 28,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0029",
+      "shelf": "S02",
+      "position": 14,
+      "frame_ref": "frames/000158.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          170.0,
+          11.2,
+          619.7,
+          712.3
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 12,
+        "track_id": 29,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0030",
+      "shelf": "S02",
+      "position": 11,
+      "frame_ref": "frames/000183.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          89.3,
+          12.5,
+          367.3,
+          716.4
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 11,
+        "track_id": 30,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0031",
+      "shelf": "S02",
+      "position": 24,
+      "frame_ref": "frames/000193.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          1106.4,
+          37.5,
+          1211.2,
+          711.2
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 3,
+        "track_id": 31,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0032",
+      "shelf": "S03",
+      "position": 4,
+      "frame_ref": "frames/000240.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          435.6,
+          0.0,
+          673.8,
+          707.0
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 7,
+        "track_id": 32,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0033",
+      "shelf": "S03",
+      "position": 5,
+      "frame_ref": "frames/000240.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          626.3,
+          0.0,
+          820.9,
+          708.2
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 7,
+        "track_id": 33,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0034",
+      "shelf": "S03",
+      "position": 2,
+      "frame_ref": "frames/000240.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          179.6,
+          0.0,
+          343.0,
+          702.7
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 7,
+        "track_id": 34,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0035",
+      "shelf": "S03",
+      "position": 1,
+      "frame_ref": "frames/000294.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          733.3,
+          32.0,
+          939.5,
+          669.5
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 10,
+        "track_id": 35,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0036",
+      "shelf": "S03",
+      "position": 3,
+      "frame_ref": "frames/000246.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          332.9,
+          8.4,
+          471.2,
+          711.4
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 7,
+        "track_id": 36,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0037",
+      "shelf": "S03",
+      "position": 6,
+      "frame_ref": "frames/000240.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          757.0,
+          0.0,
+          1059.9,
+          708.3
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 7,
+        "track_id": 37,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0038",
+      "shelf": "S03",
+      "position": 10,
+      "frame_ref": "frames/000258.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          1081.9,
+          7.9,
+          1213.5,
+          711.6
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 7,
+        "track_id": 38,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0039",
+      "shelf": "S03",
+      "position": 8,
+      "frame_ref": "frames/000240.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          1010.5,
+          0.0,
+          1183.5,
+          704.4
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 7,
+        "track_id": 39,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0040",
+      "shelf": "S03",
+      "position": 7,
+      "frame_ref": "frames/000252.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          964.2,
+          5.3,
+          1099.7,
+          716.6
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 6,
+        "track_id": 40,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0041",
+      "shelf": "S03",
+      "position": 9,
+      "frame_ref": "frames/000269.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          1036.3,
+          26.7,
+          1146.0,
+          708.6
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 6,
+        "track_id": 41,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0042",
+      "shelf": "S04",
+      "position": 10,
+      "frame_ref": "frames/000311.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          814.2,
+          13.3,
+          1146.1,
+          720.0
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 6,
+        "track_id": 42,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0043",
+      "shelf": "S04",
+      "position": 9,
+      "frame_ref": "frames/000294.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          592.3,
+          9.4,
+          880.8,
+          719.8
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 6,
+        "track_id": 43,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0044",
+      "shelf": "S04",
+      "position": 7,
+      "frame_ref": "frames/000332.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          774.1,
+          94.7,
+          1073.0,
+          720.0
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 13,
+        "track_id": 44,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0045",
+      "shelf": "S04",
+      "position": 8,
+      "frame_ref": "frames/000294.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          395.4,
+          10.2,
+          612.4,
+          716.8
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 6,
+        "track_id": 45,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0046",
+      "shelf": "S04",
+      "position": 2,
+      "frame_ref": "frames/000332.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          259.6,
+          46.3,
+          516.9,
+          670.6
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 9,
+        "track_id": 46,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0047",
+      "shelf": "S04",
+      "position": 6,
+      "frame_ref": "frames/000294.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          260.9,
+          12.2,
+          379.9,
+          706.4
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 6,
+        "track_id": 47,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0048",
+      "shelf": "S04",
+      "position": 14,
+      "frame_ref": "frames/000311.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          1131.3,
+          235.1,
+          1280.0,
+          710.7
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 3,
+        "track_id": 48,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0049",
+      "shelf": "S04",
+      "position": 12,
+      "frame_ref": "frames/000311.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          1043.3,
+          102.1,
+          1204.7,
+          711.5
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 4,
+        "track_id": 49,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0050",
+      "shelf": "S04",
+      "position": 3,
+      "frame_ref": "frames/000311.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          108.5,
+          12.2,
+          182.9,
+          712.6
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 5,
+        "track_id": 50,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0051",
+      "shelf": "S04",
+      "position": 5,
+      "frame_ref": "frames/000332.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          592.5,
+          66.0,
+          862.3,
+          688.8
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 14,
+        "track_id": 51,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0052",
+      "shelf": "S04",
+      "position": 1,
+      "frame_ref": "frames/000311.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          39.4,
+          3.7,
+          129.3,
+          714.8
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 5,
+        "track_id": 52,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0053",
+      "shelf": "S04",
+      "position": 4,
+      "frame_ref": "frames/000332.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          452.5,
+          66.1,
+          692.7,
+          668.4
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 9,
+        "track_id": 53,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0054",
+      "shelf": "S04",
+      "position": 11,
+      "frame_ref": "frames/000338.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          873.9,
+          13.1,
+          1073.3,
+          674.3
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 6,
+        "track_id": 54,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0055",
+      "shelf": "S04",
+      "position": 13,
+      "frame_ref": "frames/000343.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          982.4,
+          45.6,
+          1212.7,
+          713.1
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 4,
+        "track_id": 55,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0056",
+      "shelf": "S04",
+      "position": 15,
+      "frame_ref": "frames/000354.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          1154.8,
+          59.9,
+          1279.2,
+          717.5
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 2,
+        "track_id": 56,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0057",
+      "shelf": "S05",
+      "position": 4,
+      "frame_ref": "frames/000414.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          164.8,
+          0.0,
+          308.7,
+          712.5
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 4,
+        "track_id": 57,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0058",
+      "shelf": "S05",
+      "position": 9,
+      "frame_ref": "frames/000402.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          447.9,
+          15.1,
+          637.6,
+          720.0
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 4,
+        "track_id": 58,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0059",
+      "shelf": "S05",
+      "position": 1,
+      "frame_ref": "frames/000427.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          105.2,
+          0.0,
+          430.9,
+          720.0
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 10,
+        "track_id": 59,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0060",
+      "shelf": "S05",
+      "position": 2,
+      "frame_ref": "frames/000419.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          494.0,
+          25.0,
+          630.8,
+          657.3
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 8,
+        "track_id": 60,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0061",
+      "shelf": "S05",
+      "position": 3,
+      "frame_ref": "frames/000444.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          551.5,
+          0.0,
+          722.9,
+          705.9
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 5,
+        "track_id": 61,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0062",
+      "shelf": "S05",
+      "position": 5,
+      "frame_ref": "frames/000444.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          728.9,
+          136.7,
+          817.3,
+          707.2
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 5,
+        "track_id": 62,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0063",
+      "shelf": "S05",
+      "position": 10,
+      "frame_ref": "frames/000444.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          862.6,
+          55.6,
+          1022.5,
+          706.7
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 5,
+        "track_id": 63,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0064",
+      "shelf": "S05",
+      "position": 7,
+      "frame_ref": "frames/000444.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          814.7,
+          97.7,
+          874.0,
+          706.7
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 4,
+        "track_id": 64,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0065",
+      "shelf": "S05",
+      "position": 8,
+      "frame_ref": "frames/000492.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          890.7,
+          122.6,
+          1112.0,
+          684.2
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 4,
+        "track_id": 65,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0066",
+      "shelf": "S05",
+      "position": 6,
+      "frame_ref": "frames/000457.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          57.9,
+          0.0,
+          226.7,
+          720.0
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 2,
+        "track_id": 66,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0067",
+      "shelf": "S06",
+      "position": 1,
+      "frame_ref": "frames/000465.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          445.9,
+          99.1,
+          868.9,
+          688.4
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 3,
+        "track_id": 67,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0068",
+      "shelf": "S06",
+      "position": 2,
+      "frame_ref": "frames/000465.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          831.1,
+          113.5,
+          1265.0,
+          697.0
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 3,
+        "track_id": 68,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0069",
+      "shelf": "S05",
+      "position": 11,
+      "frame_ref": "frames/000492.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          1012.2,
+          95.3,
+          1207.6,
+          703.3
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 3,
+        "track_id": 69,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0070",
+      "shelf": "S07",
+      "position": 1,
+      "frame_ref": "frames/001004.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          675.6,
+          35.5,
+          755.9,
+          407.7
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 2,
+        "track_id": 70,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    },
+    {
+      "id": "b0071",
+      "shelf": "S07",
+      "position": 2,
+      "frame_ref": "frames/001004.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": null
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      },
+      "publisher": "",
+      "dimensions_source": "",
+      "identified_by": "",
+      "appraisal_reasons": [],
+      "evidence": {
+        "box": [
+          735.5,
+          22.9,
+          834.0,
+          398.0
+        ],
+        "spine_crop": "",
+        "spine_text": "",
+        "sightings": 2,
+        "track_id": 71,
+        "identity_sources": [],
+        "amazon_listing": null,
+        "priced_from": null
+      },
+      "review_reasons": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against",
+        "not identified: not priced"
+      ],
+      "excluded_by_policyholder": ""
+    }
+  ],
+  "items": [],
+  "book_count_method": {
+    "method": "botsort",
+    "model": "yolo26x.pt",
+    "imgsz": 640,
+    "min_hits": 2,
+    "match_thresh": 0.8
+  },
+  "items_rejected_as_false_detections": 0,
+  "policyholder_statements": [],
+  "second_country_tests": [],
+  "totals": {
+    "book_count": 71,
+    "books_identified": 0,
+    "books_unidentified": 71,
+    "shelf_run_m": null,
+    "books_replacement_cost": 0.0,
+    "books_used_value": 0.0,
+    "items_replacement_cost_low": 0.0,
+    "items_replacement_cost_high": 0.0,
+    "excluded_from_totals": 71,
+    "currency": "USD",
+    "books_needs_appraisal": 0,
+    "books_priced": 0,
+    "books_with_used_value": 0,
+    "items_priced": 0,
+    "total_replacement_cost_low": 0.0,
+    "total_replacement_cost_high": 0.0,
+    "shelf_run_basis": "no spine thickness known",
+    "method": "Computed by packet.py from the lines above. Books: identified books with a sourced Amazon replacement (featured new offer incl. shipping) and used value (median of Good or better offers). Items: one listing (low = high) or the middle half of comparable listings. Unidentified books, books or items needing appraisal and lines without a sourced price are listed under exclusions and left out."
+  },
+  "exclusions": [
+    {
+      "ref_id": "b0001",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0002",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0003",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0004",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0005",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0006",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0007",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0008",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0009",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0010",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0011",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0012",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0013",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0014",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0015",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0016",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0017",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0018",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0019",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0020",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0021",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0022",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0023",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0024",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0025",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0026",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0027",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0028",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0029",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0030",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0031",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0032",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0033",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0034",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0035",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0036",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0037",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0038",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0039",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0040",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0041",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0042",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0043",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0044",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0045",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0046",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0047",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0048",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0049",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0050",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0051",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0052",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0053",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0054",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0055",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0056",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0057",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0058",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0059",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0060",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0061",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0062",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0063",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0064",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0065",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0066",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0067",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0068",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0069",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0070",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    },
+    {
+      "ref_id": "b0071",
+      "kind": "book",
+      "reason": "not identified, so not priced"
+    }
+  ],
+  "review_queue": [
+    {
+      "ref_id": "b0001",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000024.jpg"
+    },
+    {
+      "ref_id": "b0002",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000029.jpg"
+    },
+    {
+      "ref_id": "b0003",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000029.jpg"
+    },
+    {
+      "ref_id": "b0004",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000039.jpg"
+    },
+    {
+      "ref_id": "b0005",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000046.jpg"
+    },
+    {
+      "ref_id": "b0006",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000062.jpg"
+    },
+    {
+      "ref_id": "b0007",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000062.jpg"
+    },
+    {
+      "ref_id": "b0008",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000062.jpg"
+    },
+    {
+      "ref_id": "b0009",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000078.jpg"
+    },
+    {
+      "ref_id": "b0010",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000062.jpg"
+    },
+    {
+      "ref_id": "b0011",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000056.jpg"
+    },
+    {
+      "ref_id": "b0012",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000062.jpg"
+    },
+    {
+      "ref_id": "b0013",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000084.jpg"
+    },
+    {
+      "ref_id": "b0014",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000084.jpg"
+    },
+    {
+      "ref_id": "b0015",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000084.jpg"
+    },
+    {
+      "ref_id": "b0016",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000113.jpg"
+    },
+    {
+      "ref_id": "b0017",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000078.jpg"
+    },
+    {
+      "ref_id": "b0018",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000078.jpg"
+    },
+    {
+      "ref_id": "b0019",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000134.jpg"
+    },
+    {
+      "ref_id": "b0020",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000118.jpg"
+    },
+    {
+      "ref_id": "b0021",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000205.jpg"
+    },
+    {
+      "ref_id": "b0022",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000101.jpg"
+    },
+    {
+      "ref_id": "b0023",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000101.jpg"
+    },
+    {
+      "ref_id": "b0024",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000145.jpg"
+    },
+    {
+      "ref_id": "b0025",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000145.jpg"
+    },
+    {
+      "ref_id": "b0026",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000129.jpg"
+    },
+    {
+      "ref_id": "b0027",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000145.jpg"
+    },
+    {
+      "ref_id": "b0028",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000159.jpg"
+    },
+    {
+      "ref_id": "b0029",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000158.jpg"
+    },
+    {
+      "ref_id": "b0030",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000183.jpg"
+    },
+    {
+      "ref_id": "b0031",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000193.jpg"
+    },
+    {
+      "ref_id": "b0032",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000240.jpg"
+    },
+    {
+      "ref_id": "b0033",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000240.jpg"
+    },
+    {
+      "ref_id": "b0034",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000240.jpg"
+    },
+    {
+      "ref_id": "b0035",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000294.jpg"
+    },
+    {
+      "ref_id": "b0036",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000246.jpg"
+    },
+    {
+      "ref_id": "b0037",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000240.jpg"
+    },
+    {
+      "ref_id": "b0038",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000258.jpg"
+    },
+    {
+      "ref_id": "b0039",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000240.jpg"
+    },
+    {
+      "ref_id": "b0040",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000252.jpg"
+    },
+    {
+      "ref_id": "b0041",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000269.jpg"
+    },
+    {
+      "ref_id": "b0042",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000311.jpg"
+    },
+    {
+      "ref_id": "b0043",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000294.jpg"
+    },
+    {
+      "ref_id": "b0044",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000332.jpg"
+    },
+    {
+      "ref_id": "b0045",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000294.jpg"
+    },
+    {
+      "ref_id": "b0046",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000332.jpg"
+    },
+    {
+      "ref_id": "b0047",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000294.jpg"
+    },
+    {
+      "ref_id": "b0048",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000311.jpg"
+    },
+    {
+      "ref_id": "b0049",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000311.jpg"
+    },
+    {
+      "ref_id": "b0050",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000311.jpg"
+    },
+    {
+      "ref_id": "b0051",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000332.jpg"
+    },
+    {
+      "ref_id": "b0052",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000311.jpg"
+    },
+    {
+      "ref_id": "b0053",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000332.jpg"
+    },
+    {
+      "ref_id": "b0054",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000338.jpg"
+    },
+    {
+      "ref_id": "b0055",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000343.jpg"
+    },
+    {
+      "ref_id": "b0056",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000354.jpg"
+    },
+    {
+      "ref_id": "b0057",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000414.jpg"
+    },
+    {
+      "ref_id": "b0058",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000402.jpg"
+    },
+    {
+      "ref_id": "b0059",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000427.jpg"
+    },
+    {
+      "ref_id": "b0060",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000419.jpg"
+    },
+    {
+      "ref_id": "b0061",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000444.jpg"
+    },
+    {
+      "ref_id": "b0062",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000444.jpg"
+    },
+    {
+      "ref_id": "b0063",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000444.jpg"
+    },
+    {
+      "ref_id": "b0064",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000444.jpg"
+    },
+    {
+      "ref_id": "b0065",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000492.jpg"
+    },
+    {
+      "ref_id": "b0066",
+      "reason": "only ever seen cut off by the frame edge; spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000457.jpg"
+    },
+    {
+      "ref_id": "b0067",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000465.jpg"
+    },
+    {
+      "ref_id": "b0068",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000465.jpg"
+    },
+    {
+      "ref_id": "b0069",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/000492.jpg"
+    },
+    {
+      "ref_id": "b0070",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/001004.jpg"
+    },
+    {
+      "ref_id": "b0071",
+      "reason": "spine text unreadable; no dimensions: no database size and no identified books in its frames to measure against; not identified: not priced",
+      "kind": "book",
+      "frame_ref": "frames/001004.jpg"
+    },
+    {
+      "ref_id": "stage:read_spines",
+      "kind": "pipeline",
+      "frame_ref": "",
+      "reason": "read_spines failed: exit 1: AttributeError: module 'spine_ocr' has no attribute 'good'"
+    },
+    {
+      "ref_id": "stage:price_books",
+      "kind": "pipeline",
+      "frame_ref": "",
+      "reason": "price_books failed: exit 1: PermissionError: [WinError 5] Access is denied: 'C:\\\\Users\\\\tahse\\\\Downloads\\\\library-claim-agent-starter\\\\backend\\\\sessions\\\\mxgzsbdobig9ko\\\\inventory.tmp' -> 'C:\\\\Users\\\\tahse\\\\Downloads\\\\library-cl"
+    },
+    {
+      "ref_id": "stage:build_items",
+      "kind": "pipeline",
+      "frame_ref": "",
+      "reason": "build_items failed: exit 1: google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.'"
+    },
+    {
+      "ref_id": "stage:build_room",
+      "kind": "pipeline",
+      "frame_ref": "",
+      "reason": "build_room timed out: stopped after 600 s (time limit)"
+    }
+  ],
+  "pipeline": [
+    {
+      "stage": "replay_quality",
+      "status": "ok",
+      "seconds": 40.7
+    },
+    {
+      "stage": "count_books",
+      "status": "ok",
+      "seconds": 224.7
+    },
+    {
+      "stage": "read_spines",
+      "status": "failed",
+      "seconds": 26.5,
+      "detail": "exit 1: AttributeError: module 'spine_ocr' has no attribute 'good'",
+      "output": "empty stand-in written"
+    },
+    {
+      "stage": "build_books",
+      "status": "ok",
+      "seconds": 1.3
+    },
+    {
+      "stage": "price_books",
+      "status": "failed",
+      "seconds": 0.8,
+      "detail": "exit 1: PermissionError: [WinError 5] Access is denied: 'C:\\\\Users\\\\tahse\\\\Downloads\\\\library-claim-agent-starter\\\\backend\\\\sessions\\\\mxgzsbdobig9ko\\\\inventory.tmp' -> 'C:\\\\Users\\\\tahse\\\\Downloads\\\\library-cl",
+      "output": "partial output from this run kept"
+    },
+    {
+      "stage": "build_items",
+      "status": "failed",
+      "seconds": 163.7,
+      "detail": "exit 1: google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.'",
+      "output": "empty stand-in written"
+    },
+    {
+      "stage": "build_room",
+      "status": "timed_out",
+      "seconds": 600.0,
+      "detail": "stopped after 600 s (time limit)",
+      "output": "empty stand-in written"
+    }
+  ],
+  "generated_at": "2026-12-10T03:47:36.982353+00:00",
+  "seconds_after_sweep": 1059,
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "no room measurements (run build_room.py)",
+      "packet generated 1059 s after the sweep ended (target 300 s)"
+    ]
+  }
+}

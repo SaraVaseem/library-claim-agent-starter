@@ -1,0 +1,2539 @@
+{
+  "session": "mxgzsbdobig9ko",
+  "books": [
+    {
+      "id": "b0001",
+      "track_id": 1,
+      "shelf": null,
+      "position": null,
+      "sweep_order": 1,
+      "frame_ref": "frames/000024.jpg",
+      "box": [
+        135.7,
+        62.5,
+        195.6,
+        325.3
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": null
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0002",
+      "track_id": 2,
+      "shelf": "S01",
+      "position": 1,
+      "sweep_order": 2,
+      "frame_ref": "frames/000029.jpg",
+      "box": [
+        125.0,
+        121.4,
+        200.3,
+        416.8
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "2 books seen level together (2 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0003",
+      "track_id": 3,
+      "shelf": "S01",
+      "position": 2,
+      "sweep_order": 3,
+      "frame_ref": "frames/000029.jpg",
+      "box": [
+        178.6,
+        131.9,
+        255.3,
+        429.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "2 books seen level together (2 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0004",
+      "track_id": 4,
+      "shelf": "S02",
+      "position": 1,
+      "sweep_order": 4,
+      "frame_ref": "frames/000039.jpg",
+      "box": [
+        14.7,
+        75.0,
+        195.9,
+        665.4
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 9,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0005",
+      "track_id": 5,
+      "shelf": "S02",
+      "position": 9,
+      "sweep_order": 5,
+      "frame_ref": "frames/000046.jpg",
+      "box": [
+        213.2,
+        106.6,
+        694.3,
+        647.6
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 6,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0006",
+      "track_id": 6,
+      "shelf": "S02",
+      "position": 15,
+      "sweep_order": 6,
+      "frame_ref": "frames/000062.jpg",
+      "box": [
+        702.5,
+        26.4,
+        814.6,
+        711.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0007",
+      "track_id": 7,
+      "shelf": "S02",
+      "position": 22,
+      "sweep_order": 7,
+      "frame_ref": "frames/000062.jpg",
+      "box": [
+        963.4,
+        204.9,
+        1224.2,
+        710.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0008",
+      "track_id": 8,
+      "shelf": "S02",
+      "position": 18,
+      "sweep_order": 8,
+      "frame_ref": "frames/000062.jpg",
+      "box": [
+        763.4,
+        66.7,
+        916.3,
+        709.4
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0009",
+      "track_id": 9,
+      "shelf": "S02",
+      "position": 6,
+      "sweep_order": 9,
+      "frame_ref": "frames/000078.jpg",
+      "box": [
+        663.2,
+        13.3,
+        935.2,
+        695.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 8,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0010",
+      "track_id": 10,
+      "shelf": "S02",
+      "position": 21,
+      "sweep_order": 10,
+      "frame_ref": "frames/000062.jpg",
+      "box": [
+        864.1,
+        58.0,
+        1018.2,
+        707.6
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0011",
+      "track_id": 11,
+      "shelf": "S02",
+      "position": 7,
+      "sweep_order": 11,
+      "frame_ref": "frames/000056.jpg",
+      "box": [
+        171.5,
+        8.2,
+        439.1,
+        720.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0012",
+      "track_id": 12,
+      "shelf": "S02",
+      "position": 25,
+      "sweep_order": 12,
+      "frame_ref": "frames/000062.jpg",
+      "box": [
+        1167.6,
+        0.0,
+        1280.0,
+        709.9
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0013",
+      "track_id": 13,
+      "shelf": "S02",
+      "position": 26,
+      "sweep_order": 13,
+      "frame_ref": "frames/000084.jpg",
+      "box": [
+        1078.1,
+        15.0,
+        1275.3,
+        720.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0014",
+      "track_id": 14,
+      "shelf": "S02",
+      "position": 10,
+      "sweep_order": 14,
+      "frame_ref": "frames/000084.jpg",
+      "box": [
+        259.6,
+        16.9,
+        391.6,
+        720.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0015",
+      "track_id": 15,
+      "shelf": "S02",
+      "position": 16,
+      "sweep_order": 15,
+      "frame_ref": "frames/000084.jpg",
+      "box": [
+        462.0,
+        17.5,
+        603.8,
+        720.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0016",
+      "track_id": 16,
+      "shelf": "S02",
+      "position": 3,
+      "sweep_order": 16,
+      "frame_ref": "frames/000113.jpg",
+      "box": [
+        210.6,
+        0.5,
+        584.5,
+        686.3
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 13,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0017",
+      "track_id": 17,
+      "shelf": "S02",
+      "position": 23,
+      "sweep_order": 17,
+      "frame_ref": "frames/000078.jpg",
+      "box": [
+        890.2,
+        0.0,
+        1009.8,
+        705.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0018",
+      "track_id": 18,
+      "shelf": "S02",
+      "position": 4,
+      "sweep_order": 18,
+      "frame_ref": "frames/000078.jpg",
+      "box": [
+        0.0,
+        0.0,
+        65.6,
+        707.5
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0019",
+      "track_id": 19,
+      "shelf": "S02",
+      "position": 2,
+      "sweep_order": 19,
+      "frame_ref": "frames/000134.jpg",
+      "box": [
+        167.0,
+        62.6,
+        339.1,
+        700.9
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 13,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0020",
+      "track_id": 20,
+      "shelf": "S02",
+      "position": 8,
+      "sweep_order": 20,
+      "frame_ref": "frames/000118.jpg",
+      "box": [
+        140.3,
+        4.9,
+        348.1,
+        712.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 9,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0021",
+      "track_id": 21,
+      "shelf": "S02",
+      "position": 12,
+      "sweep_order": 21,
+      "frame_ref": "frames/000205.jpg",
+      "box": [
+        630.7,
+        26.0,
+        829.1,
+        698.2
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 17,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0022",
+      "track_id": 22,
+      "shelf": "S02",
+      "position": 17,
+      "sweep_order": 22,
+      "frame_ref": "frames/000101.jpg",
+      "box": [
+        611.0,
+        26.8,
+        866.6,
+        710.1
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 22,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0023",
+      "track_id": 23,
+      "shelf": "S02",
+      "position": 19,
+      "sweep_order": 23,
+      "frame_ref": "frames/000101.jpg",
+      "box": [
+        549.4,
+        31.5,
+        750.2,
+        706.6
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 9,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0024",
+      "track_id": 24,
+      "shelf": "S02",
+      "position": 20,
+      "sweep_order": 24,
+      "frame_ref": "frames/000145.jpg",
+      "box": [
+        982.1,
+        1.1,
+        1228.5,
+        717.3
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 17,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0025",
+      "track_id": 25,
+      "shelf": "S02",
+      "position": 13,
+      "sweep_order": 25,
+      "frame_ref": "frames/000145.jpg",
+      "box": [
+        422.9,
+        2.0,
+        569.0,
+        717.4
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 4,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0026",
+      "track_id": 26,
+      "shelf": "S02",
+      "position": 27,
+      "sweep_order": 26,
+      "frame_ref": "frames/000129.jpg",
+      "box": [
+        1111.7,
+        12.4,
+        1280.0,
+        720.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 4,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0027",
+      "track_id": 27,
+      "shelf": "S02",
+      "position": 5,
+      "sweep_order": 27,
+      "frame_ref": "frames/000145.jpg",
+      "box": [
+        4.0,
+        5.2,
+        213.4,
+        711.8
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0028",
+      "track_id": 28,
+      "shelf": "S02",
+      "position": 28,
+      "sweep_order": 28,
+      "frame_ref": "frames/000159.jpg",
+      "box": [
+        954.1,
+        34.0,
+        1217.2,
+        720.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 10,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0029",
+      "track_id": 29,
+      "shelf": "S02",
+      "position": 14,
+      "sweep_order": 29,
+      "frame_ref": "frames/000158.jpg",
+      "box": [
+        170.0,
+        11.2,
+        619.7,
+        712.3
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 12,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0030",
+      "track_id": 30,
+      "shelf": "S02",
+      "position": 11,
+      "sweep_order": 30,
+      "frame_ref": "frames/000183.jpg",
+      "box": [
+        89.3,
+        12.5,
+        367.3,
+        716.4
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 11,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0031",
+      "track_id": 31,
+      "shelf": "S02",
+      "position": 24,
+      "sweep_order": 31,
+      "frame_ref": "frames/000193.jpg",
+      "box": [
+        1106.4,
+        37.5,
+        1211.2,
+        711.2
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0032",
+      "track_id": 32,
+      "shelf": "S03",
+      "position": 4,
+      "sweep_order": 32,
+      "frame_ref": "frames/000240.jpg",
+      "box": [
+        435.6,
+        0.0,
+        673.8,
+        707.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 7,
+        "sources": [],
+        "shelf_basis": "10 books seen level together (298 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0033",
+      "track_id": 33,
+      "shelf": "S03",
+      "position": 5,
+      "sweep_order": 33,
+      "frame_ref": "frames/000240.jpg",
+      "box": [
+        626.3,
+        0.0,
+        820.9,
+        708.2
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 7,
+        "sources": [],
+        "shelf_basis": "10 books seen level together (298 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0034",
+      "track_id": 34,
+      "shelf": "S03",
+      "position": 2,
+      "sweep_order": 34,
+      "frame_ref": "frames/000240.jpg",
+      "box": [
+        179.6,
+        0.0,
+        343.0,
+        702.7
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 7,
+        "sources": [],
+        "shelf_basis": "10 books seen level together (298 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0035",
+      "track_id": 35,
+      "shelf": "S03",
+      "position": 1,
+      "sweep_order": 35,
+      "frame_ref": "frames/000294.jpg",
+      "box": [
+        733.3,
+        32.0,
+        939.5,
+        669.5
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 10,
+        "sources": [],
+        "shelf_basis": "10 books seen level together (298 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0036",
+      "track_id": 36,
+      "shelf": "S03",
+      "position": 3,
+      "sweep_order": 36,
+      "frame_ref": "frames/000246.jpg",
+      "box": [
+        332.9,
+        8.4,
+        471.2,
+        711.4
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 7,
+        "sources": [],
+        "shelf_basis": "10 books seen level together (298 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0037",
+      "track_id": 37,
+      "shelf": "S03",
+      "position": 6,
+      "sweep_order": 37,
+      "frame_ref": "frames/000240.jpg",
+      "box": [
+        757.0,
+        0.0,
+        1059.9,
+        708.3
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 7,
+        "sources": [],
+        "shelf_basis": "10 books seen level together (298 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0038",
+      "track_id": 38,
+      "shelf": "S03",
+      "position": 10,
+      "sweep_order": 38,
+      "frame_ref": "frames/000258.jpg",
+      "box": [
+        1081.9,
+        7.9,
+        1213.5,
+        711.6
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 7,
+        "sources": [],
+        "shelf_basis": "10 books seen level together (298 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0039",
+      "track_id": 39,
+      "shelf": "S03",
+      "position": 8,
+      "sweep_order": 39,
+      "frame_ref": "frames/000240.jpg",
+      "box": [
+        1010.5,
+        0.0,
+        1183.5,
+        704.4
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 7,
+        "sources": [],
+        "shelf_basis": "10 books seen level together (298 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0040",
+      "track_id": 40,
+      "shelf": "S03",
+      "position": 7,
+      "sweep_order": 40,
+      "frame_ref": "frames/000252.jpg",
+      "box": [
+        964.2,
+        5.3,
+        1099.7,
+        716.6
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 6,
+        "sources": [],
+        "shelf_basis": "10 books seen level together (298 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0041",
+      "track_id": 41,
+      "shelf": "S03",
+      "position": 9,
+      "sweep_order": 41,
+      "frame_ref": "frames/000269.jpg",
+      "box": [
+        1036.3,
+        26.7,
+        1146.0,
+        708.6
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 6,
+        "sources": [],
+        "shelf_basis": "10 books seen level together (298 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0042",
+      "track_id": 42,
+      "shelf": "S04",
+      "position": 10,
+      "sweep_order": 42,
+      "frame_ref": "frames/000311.jpg",
+      "box": [
+        814.2,
+        13.3,
+        1146.1,
+        720.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 6,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0043",
+      "track_id": 43,
+      "shelf": "S04",
+      "position": 9,
+      "sweep_order": 43,
+      "frame_ref": "frames/000294.jpg",
+      "box": [
+        592.3,
+        9.4,
+        880.8,
+        719.8
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 6,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0044",
+      "track_id": 44,
+      "shelf": "S04",
+      "position": 7,
+      "sweep_order": 44,
+      "frame_ref": "frames/000332.jpg",
+      "box": [
+        774.1,
+        94.7,
+        1073.0,
+        720.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 13,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0045",
+      "track_id": 45,
+      "shelf": "S04",
+      "position": 8,
+      "sweep_order": 45,
+      "frame_ref": "frames/000294.jpg",
+      "box": [
+        395.4,
+        10.2,
+        612.4,
+        716.8
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 6,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0046",
+      "track_id": 46,
+      "shelf": "S04",
+      "position": 2,
+      "sweep_order": 46,
+      "frame_ref": "frames/000332.jpg",
+      "box": [
+        259.6,
+        46.3,
+        516.9,
+        670.6
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 9,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0047",
+      "track_id": 47,
+      "shelf": "S04",
+      "position": 6,
+      "sweep_order": 47,
+      "frame_ref": "frames/000294.jpg",
+      "box": [
+        260.9,
+        12.2,
+        379.9,
+        706.4
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 6,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0048",
+      "track_id": 48,
+      "shelf": "S04",
+      "position": 14,
+      "sweep_order": 48,
+      "frame_ref": "frames/000311.jpg",
+      "box": [
+        1131.3,
+        235.1,
+        1280.0,
+        710.7
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0049",
+      "track_id": 49,
+      "shelf": "S04",
+      "position": 12,
+      "sweep_order": 49,
+      "frame_ref": "frames/000311.jpg",
+      "box": [
+        1043.3,
+        102.1,
+        1204.7,
+        711.5
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 4,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0050",
+      "track_id": 50,
+      "shelf": "S04",
+      "position": 3,
+      "sweep_order": 50,
+      "frame_ref": "frames/000311.jpg",
+      "box": [
+        108.5,
+        12.2,
+        182.9,
+        712.6
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 5,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0051",
+      "track_id": 51,
+      "shelf": "S04",
+      "position": 5,
+      "sweep_order": 51,
+      "frame_ref": "frames/000332.jpg",
+      "box": [
+        592.5,
+        66.0,
+        862.3,
+        688.8
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 14,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0052",
+      "track_id": 52,
+      "shelf": "S04",
+      "position": 1,
+      "sweep_order": 52,
+      "frame_ref": "frames/000311.jpg",
+      "box": [
+        39.4,
+        3.7,
+        129.3,
+        714.8
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 5,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0053",
+      "track_id": 53,
+      "shelf": "S04",
+      "position": 4,
+      "sweep_order": 53,
+      "frame_ref": "frames/000332.jpg",
+      "box": [
+        452.5,
+        66.1,
+        692.7,
+        668.4
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 9,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0054",
+      "track_id": 54,
+      "shelf": "S04",
+      "position": 11,
+      "sweep_order": 54,
+      "frame_ref": "frames/000338.jpg",
+      "box": [
+        873.9,
+        13.1,
+        1073.3,
+        674.3
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 6,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0055",
+      "track_id": 55,
+      "shelf": "S04",
+      "position": 13,
+      "sweep_order": 55,
+      "frame_ref": "frames/000343.jpg",
+      "box": [
+        982.4,
+        45.6,
+        1212.7,
+        713.1
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 4,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0056",
+      "track_id": 56,
+      "shelf": "S04",
+      "position": 15,
+      "sweep_order": 56,
+      "frame_ref": "frames/000354.jpg",
+      "box": [
+        1154.8,
+        59.9,
+        1279.2,
+        717.5
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0057",
+      "track_id": 57,
+      "shelf": "S05",
+      "position": 4,
+      "sweep_order": 57,
+      "frame_ref": "frames/000414.jpg",
+      "box": [
+        164.8,
+        0.0,
+        308.7,
+        712.5
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 4,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0058",
+      "track_id": 58,
+      "shelf": "S05",
+      "position": 9,
+      "sweep_order": 58,
+      "frame_ref": "frames/000402.jpg",
+      "box": [
+        447.9,
+        15.1,
+        637.6,
+        720.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 4,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0059",
+      "track_id": 59,
+      "shelf": "S05",
+      "position": 1,
+      "sweep_order": 59,
+      "frame_ref": "frames/000427.jpg",
+      "box": [
+        105.2,
+        0.0,
+        430.9,
+        720.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 10,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0060",
+      "track_id": 60,
+      "shelf": "S05",
+      "position": 2,
+      "sweep_order": 60,
+      "frame_ref": "frames/000419.jpg",
+      "box": [
+        494.0,
+        25.0,
+        630.8,
+        657.3
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 8,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0061",
+      "track_id": 61,
+      "shelf": "S05",
+      "position": 3,
+      "sweep_order": 61,
+      "frame_ref": "frames/000444.jpg",
+      "box": [
+        551.5,
+        0.0,
+        722.9,
+        705.9
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 5,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0062",
+      "track_id": 62,
+      "shelf": "S05",
+      "position": 5,
+      "sweep_order": 62,
+      "frame_ref": "frames/000444.jpg",
+      "box": [
+        728.9,
+        136.7,
+        817.3,
+        707.2
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 5,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0063",
+      "track_id": 63,
+      "shelf": "S05",
+      "position": 10,
+      "sweep_order": 63,
+      "frame_ref": "frames/000444.jpg",
+      "box": [
+        862.6,
+        55.6,
+        1022.5,
+        706.7
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 5,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0064",
+      "track_id": 64,
+      "shelf": "S05",
+      "position": 7,
+      "sweep_order": 64,
+      "frame_ref": "frames/000444.jpg",
+      "box": [
+        814.7,
+        97.7,
+        874.0,
+        706.7
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 4,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0065",
+      "track_id": 65,
+      "shelf": "S05",
+      "position": 8,
+      "sweep_order": 65,
+      "frame_ref": "frames/000492.jpg",
+      "box": [
+        890.7,
+        122.6,
+        1112.0,
+        684.2
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 4,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0066",
+      "track_id": 66,
+      "shelf": "S05",
+      "position": 6,
+      "sweep_order": 66,
+      "frame_ref": "frames/000457.jpg",
+      "box": [
+        57.9,
+        0.0,
+        226.7,
+        720.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "review": [
+        "only ever seen cut off by the frame edge",
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0067",
+      "track_id": 67,
+      "shelf": "S06",
+      "position": 1,
+      "sweep_order": 67,
+      "frame_ref": "frames/000465.jpg",
+      "box": [
+        445.9,
+        99.1,
+        868.9,
+        688.4
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "2 books seen level together (3 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0068",
+      "track_id": 68,
+      "shelf": "S06",
+      "position": 2,
+      "sweep_order": 68,
+      "frame_ref": "frames/000465.jpg",
+      "box": [
+        831.1,
+        113.5,
+        1265.0,
+        697.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "2 books seen level together (3 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0069",
+      "track_id": 69,
+      "shelf": "S05",
+      "position": 11,
+      "sweep_order": 69,
+      "frame_ref": "frames/000492.jpg",
+      "box": [
+        1012.2,
+        95.3,
+        1207.6,
+        703.3
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0070",
+      "track_id": 70,
+      "shelf": "S07",
+      "position": 1,
+      "sweep_order": 70,
+      "frame_ref": "frames/001004.jpg",
+      "box": [
+        675.6,
+        35.5,
+        755.9,
+        407.7
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "2 books seen level together (2 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    },
+    {
+      "id": "b0071",
+      "track_id": 71,
+      "shelf": "S07",
+      "position": 2,
+      "sweep_order": 71,
+      "frame_ref": "frames/001004.jpg",
+      "box": [
+        735.5,
+        22.9,
+        834.0,
+        398.0
+      ],
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "publisher": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "dims_source": null,
+      "id_confidence": null,
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "2 books seen level together (2 frame votes)"
+      },
+      "review": [
+        "spine text unreadable",
+        "no dimensions: no database size and no identified books in its frames to measure against"
+      ]
+    }
+  ],
+  "identified": 0,
+  "unidentified": 71,
+  "with_isbn": 0,
+  "with_dimensions": 0,
+  "frames_with_scale": 0,
+  "needs_review": 71,
+  "shelf_run": {
+    "known_m": 0.0,
+    "books_with_thickness": 0,
+    "books_filled_with_median": 71,
+    "median_thickness_cm": null,
+    "estimated_total_m": 0.0,
+    "by_source": {}
+  },
+  "api_requests": 0
+}

@@ -1,0 +1,51 @@
+{
+  "books": [
+    {
+      "id": "b0001",
+      "frame_ref": "frames/000179.jpg",
+      "status": "unidentified",
+      "track_id": 12,
+      "box": [
+        865.0,
+        205.2,
+        1150.9,
+        656.6
+      ],
+      "live": true
+    },
+    {
+      "id": "b0002",
+      "frame_ref": "frames/000179.jpg",
+      "status": "unidentified",
+      "track_id": 13,
+      "box": [
+        695.6,
+        67.2,
+        971.9,
+        675.4
+      ],
+      "live": true
+    },
+    {
+      "id": "b0003",
+      "frame_ref": "frames/000245.jpg",
+      "status": "unidentified",
+      "track_id": 41,
+      "box": [
+        609.5,
+        36.9,
+        1167.1,
+        685.4
+      ],
+      "live": true
+    }
+  ],
+  "items": [],
+  "review": [],
+  "notes": [],
+  "n": {
+    "b": 3,
+    "i": 0,
+    "n": 0
+  }
+}

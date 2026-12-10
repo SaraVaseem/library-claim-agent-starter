@@ -1,0 +1,683 @@
+{
+  "session": "mxgkfbymil0vnd",
+  "engine": "easyocr",
+  "books": 25,
+  "read": 24,
+  "unreadable": 1,
+  "no_whole_view": 0,
+  "pending": 0,
+  "seconds": 619.9,
+  "spines": [
+    {
+      "id": 1,
+      "status": "unreadable",
+      "text": "",
+      "lines": [],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 0,
+      "rotation": "none",
+      "fields": null,
+      "crop": "spine_crops/b0001.png",
+      "frame_ref": "frames/000102.jpg",
+      "box": [
+        1078.3,
+        529.3,
+        1236.2,
+        713.3
+      ]
+    },
+    {
+      "id": 2,
+      "status": "read",
+      "text": "8 FAZILET CALENDA",
+      "lines": [
+        {
+          "text": "8",
+          "conf": 0.998
+        },
+        {
+          "text": "FAZILET CALENDA",
+          "conf": 0.987
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 14.82,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0002.png",
+      "frame_ref": "frames/000120.jpg",
+      "box": [
+        597.4,
+        8.2,
+        773.8,
+        672.2
+      ]
+    },
+    {
+      "id": 3,
+      "status": "read",
+      "text": "101 Seerah Stories and Dua",
+      "lines": [
+        {
+          "text": "101 Seerah Stories",
+          "conf": 0.99
+        },
+        {
+          "text": "and Dua",
+          "conf": 0.999
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 21.83,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0003.png",
+      "frame_ref": "frames/000114.jpg",
+      "box": [
+        435.5,
+        11.8,
+        580.6,
+        718.1
+      ]
+    },
+    {
+      "id": 4,
+      "status": "read",
+      "text": "REPENTANCE",
+      "lines": [
+        {
+          "text": "REPENTANCE",
+          "conf": 0.982
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 9.82,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0004.png",
+      "frame_ref": "frames/000114.jpg",
+      "box": [
+        824.6,
+        171.1,
+        886.0,
+        715.6
+      ]
+    },
+    {
+      "id": 5,
+      "status": "read",
+      "text": "Soul A Guide to Personal Development",
+      "lines": [
+        {
+          "text": "Soul",
+          "conf": 0.996
+        },
+        {
+          "text": "A Guide to Personal Development",
+          "conf": 0.657
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 21.72,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0005.png",
+      "frame_ref": "frames/000120.jpg",
+      "box": [
+        204.4,
+        0.0,
+        298.4,
+        678.6
+      ]
+    },
+    {
+      "id": 6,
+      "status": "read",
+      "text": "Kateeb Quadri and Salad Quadri",
+      "lines": [
+        {
+          "text": "Kateeb Quadri and Salad Quadri",
+          "conf": 0.31
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 8.06,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0006.png",
+      "frame_ref": "frames/000120.jpg",
+      "box": [
+        376.2,
+        0.0,
+        447.7,
+        680.7
+      ]
+    },
+    {
+      "id": 7,
+      "status": "read",
+      "text": "SUPPORTING THE DISTRESSED AGAINST THE TRICKS OF SAIAN",
+      "lines": [
+        {
+          "text": "SUPPORTING THE DISTRESSED AGAINST THE TRICKS OF SAIAN",
+          "conf": 0.842
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 38.73,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0007.png",
+      "frame_ref": "frames/000142.jpg",
+      "box": [
+        395.2,
+        0.0,
+        532.8,
+        699.5
+      ]
+    },
+    {
+      "id": 8,
+      "status": "read",
+      "text": "101 Seerah Stories and Dua",
+      "lines": [
+        {
+          "text": "101 Seerah Stories",
+          "conf": 0.838
+        },
+        {
+          "text": "and Dua",
+          "conf": 0.996
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 19.38,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0008.png",
+      "frame_ref": "frames/000165.jpg",
+      "box": [
+        497.1,
+        0.0,
+        650.5,
+        707.9
+      ]
+    },
+    {
+      "id": 9,
+      "status": "read",
+      "text": "A Guide to Personal Development Soul Mansur",
+      "lines": [
+        {
+          "text": "A Guide to Personal Development",
+          "conf": 0.827
+        },
+        {
+          "text": "Soul",
+          "conf": 1.0
+        },
+        {
+          "text": "Mansur",
+          "conf": 0.937
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 31.95,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0009.png",
+      "frame_ref": "frames/000165.jpg",
+      "box": [
+        292.5,
+        0.0,
+        368.0,
+        704.9
+      ]
+    },
+    {
+      "id": 10,
+      "status": "read",
+      "text": "SECRETS OF DIVINE LOVE",
+      "lines": [
+        {
+          "text": "SECRETS OF DIVINE LOVE",
+          "conf": 0.738
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 14.02,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0010.png",
+      "frame_ref": "frames/000176.jpg",
+      "box": [
+        413.8,
+        51.7,
+        515.5,
+        720.0
+      ]
+    },
+    {
+      "id": 11,
+      "status": "read",
+      "text": "T H E TR 0 N HEA LIN G",
+      "lines": [
+        {
+          "text": "T H E",
+          "conf": 0.853
+        },
+        {
+          "text": "TR 0 N",
+          "conf": 0.682
+        },
+        {
+          "text": "HEA LIN G",
+          "conf": 0.583
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 9.37,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0011.png",
+      "frame_ref": "frames/000165.jpg",
+      "box": [
+        360.3,
+        0.0,
+        447.1,
+        706.2
+      ]
+    },
+    {
+      "id": 12,
+      "status": "read",
+      "text": "IN THE COMPANY OF SCHOLARS FURHA A COMMENTARY ON AL-NAWAWI'S HADITH",
+      "lines": [
+        {
+          "text": "IN THE COMPANY OF SCHOLARS",
+          "conf": 0.756
+        },
+        {
+          "text": "FURHA",
+          "conf": 0.997
+        },
+        {
+          "text": "A COMMENTARY ON AL-NAWAWI'S HADITH",
+          "conf": 0.95
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 48.22,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0012.png",
+      "frame_ref": "frames/000205.jpg",
+      "box": [
+        185.2,
+        19.3,
+        379.5,
+        717.2
+      ]
+    },
+    {
+      "id": 13,
+      "status": "read",
+      "text": "REPEMTANCE",
+      "lines": [
+        {
+          "text": "REPEMTANCE",
+          "conf": 0.812
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 8.12,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0013.png",
+      "frame_ref": "frames/000165.jpg",
+      "box": [
+        814.5,
+        67.0,
+        862.5,
+        703.6
+      ]
+    },
+    {
+      "id": 14,
+      "status": "read",
+      "text": "The Qur'an",
+      "lines": [
+        {
+          "text": "The Qur'an",
+          "conf": 0.956
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 7.65,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0014.png",
+      "frame_ref": "frames/000199.jpg",
+      "box": [
+        0.2,
+        20.6,
+        197.2,
+        705.4
+      ]
+    },
+    {
+      "id": 15,
+      "status": "read",
+      "text": "SPOHR",
+      "lines": [
+        {
+          "text": "SPOHR",
+          "conf": 0.867
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 4.33,
+      "rotation": "none",
+      "fields": null,
+      "crop": "spine_crops/b0015.png",
+      "frame_ref": "frames/000238.jpg",
+      "box": [
+        72.3,
+        0.0,
+        475.5,
+        705.3
+      ]
+    },
+    {
+      "id": 16,
+      "status": "read",
+      "text": "ART IN MIND ooom DF SUFI",
+      "lines": [
+        {
+          "text": "ART",
+          "conf": 0.999
+        },
+        {
+          "text": "IN",
+          "conf": 0.999
+        },
+        {
+          "text": "MIND",
+          "conf": 1.0
+        },
+        {
+          "text": "ooom",
+          "conf": 0.578
+        },
+        {
+          "text": "DF SUFI",
+          "conf": 0.517
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 14.41,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0016.png",
+      "frame_ref": "frames/000238.jpg",
+      "box": [
+        1027.3,
+        0.0,
+        1237.5,
+        705.1
+      ]
+    },
+    {
+      "id": 17,
+      "status": "read",
+      "text": "MARWA ASSAR, PSYD",
+      "lines": [
+        {
+          "text": "MARWA ASSAR, PSYD",
+          "conf": 0.52
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 7.28,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0017.png",
+      "frame_ref": "frames/000238.jpg",
+      "box": [
+        648.5,
+        0.0,
+        841.8,
+        704.7
+      ]
+    },
+    {
+      "id": 18,
+      "status": "read",
+      "text": "RETS OF DIVINE LOV piritual Journey into the Heart of Islm",
+      "lines": [
+        {
+          "text": "RETS OF DIVINE LOV",
+          "conf": 0.86
+        },
+        {
+          "text": "piritual Journey into the Heart of Islm",
+          "conf": 0.595
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 32.53,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0018.png",
+      "frame_ref": "frames/000221.jpg",
+      "box": [
+        444.9,
+        0.0,
+        634.9,
+        660.3
+      ]
+    },
+    {
+      "id": 19,
+      "status": "read",
+      "text": "NAY OF SUFI CHIVALRY",
+      "lines": [
+        {
+          "text": "NAY OF SUFI CHIVALRY",
+          "conf": 0.941
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 16.0,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0019.png",
+      "frame_ref": "frames/000232.jpg",
+      "box": [
+        957.1,
+        0.0,
+        1073.3,
+        672.1
+      ]
+    },
+    {
+      "id": 20,
+      "status": "read",
+      "text": "d of White World Supremacy",
+      "lines": [
+        {
+          "text": "d of White World",
+          "conf": 0.762
+        },
+        {
+          "text": "Supremacy",
+          "conf": 1.0
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 18.91,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0020.png",
+      "frame_ref": "frames/000232.jpg",
+      "box": [
+        854.7,
+        0.0,
+        988.0,
+        665.3
+      ]
+    },
+    {
+      "id": 21,
+      "status": "read",
+      "text": "Seerah Storfes and Dua",
+      "lines": [
+        {
+          "text": "Seerah Storfes",
+          "conf": 0.7
+        },
+        {
+          "text": "and Dua",
+          "conf": 0.96
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 14.86,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0021.png",
+      "frame_ref": "frames/000266.jpg",
+      "box": [
+        507.3,
+        0.0,
+        702.0,
+        634.6
+      ]
+    },
+    {
+      "id": 22,
+      "status": "read",
+      "text": "The War Within Our HEART $ Ha",
+      "lines": [
+        {
+          "text": "The War Within Our HEART $",
+          "conf": 0.755
+        },
+        {
+          "text": "Ha",
+          "conf": 0.968
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 17.04,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0022.png",
+      "frame_ref": "frames/000260.jpg",
+      "box": [
+        419.6,
+        69.3,
+        510.9,
+        720.0
+      ]
+    },
+    {
+      "id": 23,
+      "status": "read",
+      "text": "A Guide to Personal Developme",
+      "lines": [
+        {
+          "text": "A Guide to Personal Developme",
+          "conf": 0.945
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 23.62,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0023.png",
+      "frame_ref": "frames/000266.jpg",
+      "box": [
+        171.2,
+        0.0,
+        310.4,
+        620.0
+      ]
+    },
+    {
+      "id": 24,
+      "status": "read",
+      "text": "FAZILET CALE",
+      "lines": [
+        {
+          "text": "FAZILET CALE",
+          "conf": 0.875
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 9.62,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0024.png",
+      "frame_ref": "frames/000266.jpg",
+      "box": [
+        706.8,
+        0.0,
+        955.9,
+        634.8
+      ]
+    },
+    {
+      "id": 25,
+      "status": "read",
+      "text": "REPENTANCE BREAI",
+      "lines": [
+        {
+          "text": "REPENTANCE",
+          "conf": 0.988
+        },
+        {
+          "text": "BREAI",
+          "conf": 0.699
+        }
+      ],
+      "engine": "easyocr",
+      "views_tried": 2,
+      "score": 13.37,
+      "rotation": "ccw",
+      "fields": null,
+      "crop": "spine_crops/b0025.png",
+      "frame_ref": "frames/000260.jpg",
+      "box": [
+        977.1,
+        316.5,
+        1076.6,
+        720.0
+      ]
+    }
+  ]
+}

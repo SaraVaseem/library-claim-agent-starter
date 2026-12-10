@@ -1,0 +1,41 @@
+{
+  "books": [
+    {
+      "id": "b0002",
+      "frame_ref": "frames/000254.jpg",
+      "status": "unidentified",
+      "spine_height_cm": 24.0,
+      "test": true
+    }
+  ],
+  "items": [
+    {
+      "id": "i0002",
+      "frame_ref": "frames/000254.jpg",
+      "status": "needs_appraisal",
+      "category": "framed art",
+      "description": "TEST RECORD",
+      "test": true
+    }
+  ],
+  "review": [
+    {
+      "ref_id": "b0002",
+      "reason": "TEST: spine unreadable",
+      "test": true
+    }
+  ],
+  "notes": [
+    {
+      "id": "n0001",
+      "text": "This portrait is a print.",
+      "near_frame_n": 87,
+      "during_sweep": false
+    }
+  ],
+  "n": {
+    "b": 2,
+    "i": 2,
+    "n": 1
+  }
+}

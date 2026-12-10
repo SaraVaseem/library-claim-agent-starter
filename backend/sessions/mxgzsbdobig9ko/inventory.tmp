@@ -1,0 +1,2867 @@
+{
+  "books": [
+    {
+      "id": "b0031",
+      "frame_ref": "frames/000024.jpg",
+      "status": "unidentified",
+      "track_id": 1,
+      "box": [
+        135.7,
+        62.5,
+        195.6,
+        325.3
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": null
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0032",
+      "frame_ref": "frames/000029.jpg",
+      "status": "unidentified",
+      "shelf": "S01",
+      "position": 1,
+      "track_id": 2,
+      "box": [
+        125.0,
+        121.4,
+        200.3,
+        416.8
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "2 books seen level together (2 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0033",
+      "frame_ref": "frames/000029.jpg",
+      "status": "unidentified",
+      "shelf": "S01",
+      "position": 2,
+      "track_id": 3,
+      "box": [
+        178.6,
+        131.9,
+        255.3,
+        429.0
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "2 books seen level together (2 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0034",
+      "frame_ref": "frames/000039.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 1,
+      "track_id": 4,
+      "box": [
+        14.7,
+        75.0,
+        195.9,
+        665.4
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 9,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0035",
+      "frame_ref": "frames/000046.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 9,
+      "track_id": 5,
+      "box": [
+        213.2,
+        106.6,
+        694.3,
+        647.6
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 6,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0036",
+      "frame_ref": "frames/000062.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 15,
+      "track_id": 6,
+      "box": [
+        702.5,
+        26.4,
+        814.6,
+        711.0
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0037",
+      "frame_ref": "frames/000062.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 22,
+      "track_id": 7,
+      "box": [
+        963.4,
+        204.9,
+        1224.2,
+        710.0
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0038",
+      "frame_ref": "frames/000062.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 18,
+      "track_id": 8,
+      "box": [
+        763.4,
+        66.7,
+        916.3,
+        709.4
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0039",
+      "frame_ref": "frames/000078.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 6,
+      "track_id": 9,
+      "box": [
+        663.2,
+        13.3,
+        935.2,
+        695.0
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 8,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0040",
+      "frame_ref": "frames/000062.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 21,
+      "track_id": 10,
+      "box": [
+        864.1,
+        58.0,
+        1018.2,
+        707.6
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0041",
+      "frame_ref": "frames/000056.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 7,
+      "track_id": 11,
+      "box": [
+        171.5,
+        8.2,
+        439.1,
+        720.0
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0042",
+      "frame_ref": "frames/000062.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 25,
+      "track_id": 12,
+      "box": [
+        1167.6,
+        0.0,
+        1280.0,
+        709.9
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0043",
+      "frame_ref": "frames/000084.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 26,
+      "track_id": 13,
+      "box": [
+        1078.1,
+        15.0,
+        1275.3,
+        720.0
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0044",
+      "frame_ref": "frames/000084.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 10,
+      "track_id": 14,
+      "box": [
+        259.6,
+        16.9,
+        391.6,
+        720.0
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0045",
+      "frame_ref": "frames/000084.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 16,
+      "track_id": 15,
+      "box": [
+        462.0,
+        17.5,
+        603.8,
+        720.0
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0046",
+      "frame_ref": "frames/000113.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 3,
+      "track_id": 16,
+      "box": [
+        210.6,
+        0.5,
+        584.5,
+        686.3
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 13,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0047",
+      "frame_ref": "frames/000078.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 23,
+      "track_id": 17,
+      "box": [
+        890.2,
+        0.0,
+        1009.8,
+        705.0
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0048",
+      "frame_ref": "frames/000078.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 4,
+      "track_id": 18,
+      "box": [
+        0.0,
+        0.0,
+        65.6,
+        707.5
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0049",
+      "frame_ref": "frames/000134.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 2,
+      "track_id": 19,
+      "box": [
+        167.0,
+        62.6,
+        339.1,
+        700.9
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 13,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0050",
+      "frame_ref": "frames/000118.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 8,
+      "track_id": 20,
+      "box": [
+        140.3,
+        4.9,
+        348.1,
+        712.0
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 9,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0051",
+      "frame_ref": "frames/000205.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 12,
+      "track_id": 21,
+      "box": [
+        630.7,
+        26.0,
+        829.1,
+        698.2
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 17,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0052",
+      "frame_ref": "frames/000101.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 17,
+      "track_id": 22,
+      "box": [
+        611.0,
+        26.8,
+        866.6,
+        710.1
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 22,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0053",
+      "frame_ref": "frames/000101.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 19,
+      "track_id": 23,
+      "box": [
+        549.4,
+        31.5,
+        750.2,
+        706.6
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 9,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0054",
+      "frame_ref": "frames/000145.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 20,
+      "track_id": 24,
+      "box": [
+        982.1,
+        1.1,
+        1228.5,
+        717.3
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 17,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0055",
+      "frame_ref": "frames/000145.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 13,
+      "track_id": 25,
+      "box": [
+        422.9,
+        2.0,
+        569.0,
+        717.4
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 4,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0056",
+      "frame_ref": "frames/000129.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 27,
+      "track_id": 26,
+      "box": [
+        1111.7,
+        12.4,
+        1280.0,
+        720.0
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 4,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0057",
+      "frame_ref": "frames/000145.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 5,
+      "track_id": 27,
+      "box": [
+        4.0,
+        5.2,
+        213.4,
+        711.8
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0058",
+      "frame_ref": "frames/000159.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 28,
+      "track_id": 28,
+      "box": [
+        954.1,
+        34.0,
+        1217.2,
+        720.0
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 10,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0059",
+      "frame_ref": "frames/000158.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 14,
+      "track_id": 29,
+      "box": [
+        170.0,
+        11.2,
+        619.7,
+        712.3
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 12,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0060",
+      "frame_ref": "frames/000183.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 11,
+      "track_id": 30,
+      "box": [
+        89.3,
+        12.5,
+        367.3,
+        716.4
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 11,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0061",
+      "frame_ref": "frames/000193.jpg",
+      "status": "unidentified",
+      "shelf": "S02",
+      "position": 24,
+      "track_id": 31,
+      "box": [
+        1106.4,
+        37.5,
+        1211.2,
+        711.2
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "28 books seen level together (589 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0062",
+      "frame_ref": "frames/000240.jpg",
+      "status": "unidentified",
+      "shelf": "S03",
+      "position": 4,
+      "track_id": 32,
+      "box": [
+        435.6,
+        0.0,
+        673.8,
+        707.0
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 7,
+        "sources": [],
+        "shelf_basis": "10 books seen level together (298 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0063",
+      "frame_ref": "frames/000240.jpg",
+      "status": "unidentified",
+      "shelf": "S03",
+      "position": 5,
+      "track_id": 33,
+      "box": [
+        626.3,
+        0.0,
+        820.9,
+        708.2
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 7,
+        "sources": [],
+        "shelf_basis": "10 books seen level together (298 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0064",
+      "frame_ref": "frames/000240.jpg",
+      "status": "unidentified",
+      "shelf": "S03",
+      "position": 2,
+      "track_id": 34,
+      "box": [
+        179.6,
+        0.0,
+        343.0,
+        702.7
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 7,
+        "sources": [],
+        "shelf_basis": "10 books seen level together (298 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0065",
+      "frame_ref": "frames/000294.jpg",
+      "status": "unidentified",
+      "shelf": "S03",
+      "position": 1,
+      "track_id": 35,
+      "box": [
+        733.3,
+        32.0,
+        939.5,
+        669.5
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 10,
+        "sources": [],
+        "shelf_basis": "10 books seen level together (298 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0066",
+      "frame_ref": "frames/000246.jpg",
+      "status": "unidentified",
+      "shelf": "S03",
+      "position": 3,
+      "track_id": 36,
+      "box": [
+        332.9,
+        8.4,
+        471.2,
+        711.4
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 7,
+        "sources": [],
+        "shelf_basis": "10 books seen level together (298 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0067",
+      "frame_ref": "frames/000240.jpg",
+      "status": "unidentified",
+      "shelf": "S03",
+      "position": 6,
+      "track_id": 37,
+      "box": [
+        757.0,
+        0.0,
+        1059.9,
+        708.3
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 7,
+        "sources": [],
+        "shelf_basis": "10 books seen level together (298 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0068",
+      "frame_ref": "frames/000258.jpg",
+      "status": "unidentified",
+      "shelf": "S03",
+      "position": 10,
+      "track_id": 38,
+      "box": [
+        1081.9,
+        7.9,
+        1213.5,
+        711.6
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 7,
+        "sources": [],
+        "shelf_basis": "10 books seen level together (298 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0069",
+      "frame_ref": "frames/000240.jpg",
+      "status": "unidentified",
+      "shelf": "S03",
+      "position": 8,
+      "track_id": 39,
+      "box": [
+        1010.5,
+        0.0,
+        1183.5,
+        704.4
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 7,
+        "sources": [],
+        "shelf_basis": "10 books seen level together (298 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0070",
+      "frame_ref": "frames/000252.jpg",
+      "status": "unidentified",
+      "shelf": "S03",
+      "position": 7,
+      "track_id": 40,
+      "box": [
+        964.2,
+        5.3,
+        1099.7,
+        716.6
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 6,
+        "sources": [],
+        "shelf_basis": "10 books seen level together (298 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0071",
+      "frame_ref": "frames/000269.jpg",
+      "status": "unidentified",
+      "shelf": "S03",
+      "position": 9,
+      "track_id": 41,
+      "box": [
+        1036.3,
+        26.7,
+        1146.0,
+        708.6
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 6,
+        "sources": [],
+        "shelf_basis": "10 books seen level together (298 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0072",
+      "frame_ref": "frames/000311.jpg",
+      "status": "unidentified",
+      "shelf": "S04",
+      "position": 10,
+      "track_id": 42,
+      "box": [
+        814.2,
+        13.3,
+        1146.1,
+        720.0
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 6,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0073",
+      "frame_ref": "frames/000294.jpg",
+      "status": "unidentified",
+      "shelf": "S04",
+      "position": 9,
+      "track_id": 43,
+      "box": [
+        592.3,
+        9.4,
+        880.8,
+        719.8
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 6,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0074",
+      "frame_ref": "frames/000332.jpg",
+      "status": "unidentified",
+      "shelf": "S04",
+      "position": 7,
+      "track_id": 44,
+      "box": [
+        774.1,
+        94.7,
+        1073.0,
+        720.0
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 13,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0075",
+      "frame_ref": "frames/000294.jpg",
+      "status": "unidentified",
+      "shelf": "S04",
+      "position": 8,
+      "track_id": 45,
+      "box": [
+        395.4,
+        10.2,
+        612.4,
+        716.8
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 6,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0076",
+      "frame_ref": "frames/000332.jpg",
+      "status": "unidentified",
+      "shelf": "S04",
+      "position": 2,
+      "track_id": 46,
+      "box": [
+        259.6,
+        46.3,
+        516.9,
+        670.6
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 9,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0077",
+      "frame_ref": "frames/000294.jpg",
+      "status": "unidentified",
+      "shelf": "S04",
+      "position": 6,
+      "track_id": 47,
+      "box": [
+        260.9,
+        12.2,
+        379.9,
+        706.4
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 6,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0078",
+      "frame_ref": "frames/000311.jpg",
+      "status": "unidentified",
+      "shelf": "S04",
+      "position": 14,
+      "track_id": 48,
+      "box": [
+        1131.3,
+        235.1,
+        1280.0,
+        710.7
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0079",
+      "frame_ref": "frames/000311.jpg",
+      "status": "unidentified",
+      "shelf": "S04",
+      "position": 12,
+      "track_id": 49,
+      "box": [
+        1043.3,
+        102.1,
+        1204.7,
+        711.5
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 4,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0080",
+      "frame_ref": "frames/000311.jpg",
+      "status": "unidentified",
+      "shelf": "S04",
+      "position": 3,
+      "track_id": 50,
+      "box": [
+        108.5,
+        12.2,
+        182.9,
+        712.6
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 5,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0081",
+      "frame_ref": "frames/000332.jpg",
+      "status": "unidentified",
+      "shelf": "S04",
+      "position": 5,
+      "track_id": 51,
+      "box": [
+        592.5,
+        66.0,
+        862.3,
+        688.8
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 14,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0082",
+      "frame_ref": "frames/000311.jpg",
+      "status": "unidentified",
+      "shelf": "S04",
+      "position": 1,
+      "track_id": 52,
+      "box": [
+        39.4,
+        3.7,
+        129.3,
+        714.8
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 5,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0083",
+      "frame_ref": "frames/000332.jpg",
+      "status": "unidentified",
+      "shelf": "S04",
+      "position": 4,
+      "track_id": 53,
+      "box": [
+        452.5,
+        66.1,
+        692.7,
+        668.4
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 9,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0084",
+      "frame_ref": "frames/000338.jpg",
+      "status": "unidentified",
+      "shelf": "S04",
+      "position": 11,
+      "track_id": 54,
+      "box": [
+        873.9,
+        13.1,
+        1073.3,
+        674.3
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 6,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0085",
+      "frame_ref": "frames/000343.jpg",
+      "status": "unidentified",
+      "shelf": "S04",
+      "position": 13,
+      "track_id": 55,
+      "box": [
+        982.4,
+        45.6,
+        1212.7,
+        713.1
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 4,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0086",
+      "frame_ref": "frames/000354.jpg",
+      "status": "unidentified",
+      "shelf": "S04",
+      "position": 15,
+      "track_id": 56,
+      "box": [
+        1154.8,
+        59.9,
+        1279.2,
+        717.5
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "15 books seen level together (322 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0087",
+      "frame_ref": "frames/000414.jpg",
+      "status": "unidentified",
+      "shelf": "S05",
+      "position": 4,
+      "track_id": 57,
+      "box": [
+        164.8,
+        0.0,
+        308.7,
+        712.5
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 4,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0088",
+      "frame_ref": "frames/000402.jpg",
+      "status": "unidentified",
+      "shelf": "S05",
+      "position": 9,
+      "track_id": 58,
+      "box": [
+        447.9,
+        15.1,
+        637.6,
+        720.0
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 4,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0089",
+      "frame_ref": "frames/000427.jpg",
+      "status": "unidentified",
+      "shelf": "S05",
+      "position": 1,
+      "track_id": 59,
+      "box": [
+        105.2,
+        0.0,
+        430.9,
+        720.0
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 10,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0090",
+      "frame_ref": "frames/000419.jpg",
+      "status": "unidentified",
+      "shelf": "S05",
+      "position": 2,
+      "track_id": 60,
+      "box": [
+        494.0,
+        25.0,
+        630.8,
+        657.3
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 8,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0091",
+      "frame_ref": "frames/000444.jpg",
+      "status": "unidentified",
+      "shelf": "S05",
+      "position": 3,
+      "track_id": 61,
+      "box": [
+        551.5,
+        0.0,
+        722.9,
+        705.9
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 5,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0092",
+      "frame_ref": "frames/000444.jpg",
+      "status": "unidentified",
+      "shelf": "S05",
+      "position": 5,
+      "track_id": 62,
+      "box": [
+        728.9,
+        136.7,
+        817.3,
+        707.2
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 5,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0093",
+      "frame_ref": "frames/000444.jpg",
+      "status": "unidentified",
+      "shelf": "S05",
+      "position": 10,
+      "track_id": 63,
+      "box": [
+        862.6,
+        55.6,
+        1022.5,
+        706.7
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 5,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0094",
+      "frame_ref": "frames/000444.jpg",
+      "status": "unidentified",
+      "shelf": "S05",
+      "position": 7,
+      "track_id": 64,
+      "box": [
+        814.7,
+        97.7,
+        874.0,
+        706.7
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 4,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0095",
+      "frame_ref": "frames/000492.jpg",
+      "status": "unidentified",
+      "shelf": "S05",
+      "position": 8,
+      "track_id": 65,
+      "box": [
+        890.7,
+        122.6,
+        1112.0,
+        684.2
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 4,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0096",
+      "frame_ref": "frames/000457.jpg",
+      "status": "unidentified",
+      "shelf": "S05",
+      "position": 6,
+      "track_id": 66,
+      "box": [
+        57.9,
+        0.0,
+        226.7,
+        720.0
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0097",
+      "frame_ref": "frames/000465.jpg",
+      "status": "unidentified",
+      "shelf": "S06",
+      "position": 1,
+      "track_id": 67,
+      "box": [
+        445.9,
+        99.1,
+        868.9,
+        688.4
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "2 books seen level together (3 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0098",
+      "frame_ref": "frames/000465.jpg",
+      "status": "unidentified",
+      "shelf": "S06",
+      "position": 2,
+      "track_id": 68,
+      "box": [
+        831.1,
+        113.5,
+        1265.0,
+        697.0
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "2 books seen level together (3 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0099",
+      "frame_ref": "frames/000492.jpg",
+      "status": "unidentified",
+      "shelf": "S05",
+      "position": 11,
+      "track_id": 69,
+      "box": [
+        1012.2,
+        95.3,
+        1207.6,
+        703.3
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 3,
+        "sources": [],
+        "shelf_basis": "11 books seen level together (91 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0100",
+      "frame_ref": "frames/001004.jpg",
+      "status": "unidentified",
+      "shelf": "S07",
+      "position": 1,
+      "track_id": 70,
+      "box": [
+        675.6,
+        35.5,
+        755.9,
+        407.7
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "2 books seen level together (2 frame votes)"
+      },
+      "pipeline": true
+    },
+    {
+      "id": "b0101",
+      "frame_ref": "frames/001004.jpg",
+      "status": "unidentified",
+      "shelf": "S07",
+      "position": 2,
+      "track_id": 71,
+      "box": [
+        735.5,
+        22.9,
+        834.0,
+        398.0
+      ],
+      "evidence": {
+        "ocr_text": "",
+        "ocr_crop": null,
+        "sightings": 2,
+        "sources": [],
+        "shelf_basis": "2 books seen level together (2 frame votes)"
+      },
+      "pipeline": true
+    }
+  ],
+  "items": [
+    {
+      "id": "i0001",
+      "frame_ref": "frames/000608.jpg",
+      "status": "unpriced",
+      "category": "decor",
+      "label": "vase",
+      "description": "vase",
+      "confidence": 0.811,
+      "track_id": 257,
+      "box": [
+        530.6,
+        281.8,
+        663.9,
+        461.2
+      ],
+      "live": true
+    },
+    {
+      "id": "i0002",
+      "frame_ref": "frames/000616.jpg",
+      "status": "unpriced",
+      "category": "electronics",
+      "label": "laptop",
+      "description": "laptop",
+      "confidence": 0.898,
+      "track_id": 258,
+      "box": [
+        447.6,
+        375.1,
+        728.6,
+        464.8
+      ],
+      "live": true
+    },
+    {
+      "id": "i0003",
+      "frame_ref": "frames/000644.jpg",
+      "status": "unpriced",
+      "category": "electronics",
+      "label": "laptop",
+      "description": "laptop",
+      "confidence": 0.938,
+      "track_id": 262,
+      "box": [
+        389.5,
+        330.7,
+        788.1,
+        674.4
+      ],
+      "live": true
+    },
+    {
+      "id": "i0004",
+      "frame_ref": "frames/000644.jpg",
+      "status": "unpriced",
+      "category": "furniture",
+      "label": "chair",
+      "description": "chair",
+      "confidence": 0.724,
+      "track_id": 263,
+      "box": [
+        78.7,
+        254.9,
+        760.0,
+        686.4
+      ],
+      "live": true
+    }
+  ],
+  "review": [
+    {
+      "ref_id": "b0031",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0031",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0032",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0032",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0033",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0033",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0034",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0034",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0035",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0035",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0036",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0036",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0037",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0037",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0038",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0038",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0039",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0039",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0040",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0040",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0041",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0041",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0041",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0042",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0042",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0042",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0043",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0043",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0043",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0044",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0044",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0044",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0045",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0045",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0045",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0046",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0046",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0046",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0047",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0047",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0047",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0048",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0048",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0048",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0049",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0049",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0050",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0050",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0050",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0051",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0051",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0052",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0052",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0053",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0053",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0054",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0054",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0054",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0055",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0055",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0055",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0056",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0056",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0056",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0057",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0057",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0057",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0058",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0058",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0058",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0059",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0059",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0060",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0060",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0060",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0061",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0061",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0062",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0062",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0062",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0063",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0063",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0063",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0064",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0064",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0064",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0065",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0065",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0066",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0066",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0067",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0067",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0067",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0068",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0068",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0069",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0069",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0069",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0070",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0070",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0070",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0071",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0071",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0072",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0072",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0072",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0073",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0073",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0073",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0074",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0074",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0074",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0075",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0075",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0075",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0076",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0076",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0077",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0077",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0078",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0078",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0078",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0079",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0079",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0080",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0080",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0081",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0081",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0082",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0082",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0082",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0083",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0083",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0084",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0084",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0085",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0085",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0085",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0086",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0086",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0086",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0087",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0087",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0087",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0088",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0088",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0088",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0089",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0089",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0089",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0090",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0090",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0091",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0091",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0091",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0092",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0092",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0093",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0093",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0094",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0094",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0095",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0095",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0096",
+      "reason": "only ever seen cut off by the frame edge",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0096",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0096",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0097",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0097",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0098",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0098",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0099",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0099",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0100",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0100",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0101",
+      "reason": "spine text unreadable",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0101",
+      "reason": "no dimensions: no database size and no identified books in its frames to measure against",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0031",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0032",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0033",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0034",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0035",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0036",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0037",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0038",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0039",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0040",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0041",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0042",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0043",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0044",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0045",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0046",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0047",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0048",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0049",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0050",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0051",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0052",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0053",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0054",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0055",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0056",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0057",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0058",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0059",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0060",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0061",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0062",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0063",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0064",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0065",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0066",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0067",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0068",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0069",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0070",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0071",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0072",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0073",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0074",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0075",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0076",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0077",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0078",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0079",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0080",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0081",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0082",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0083",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0084",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0085",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0086",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0087",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0088",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0089",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0090",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0091",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0092",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0093",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0094",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0095",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0096",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0097",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0098",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    },
+    {
+      "ref_id": "b0099",
+      "reason": "not identified: not priced",
+      "pipeline": true
+    }
+  ],
+  "notes": [],
+  "n": {
+    "b": 101,
+    "i": 4,
+    "n": 0
+  }
+}
