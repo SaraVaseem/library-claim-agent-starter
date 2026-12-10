@@ -28,7 +28,7 @@ def load(name):
 
 
 def rows(name):
-    p = BASE / "ground_truth" / name
+    p = Path() / "ground_truth" / name
     if not p.exists():
         return []
     with open(p, newline="", encoding="utf-8-sig") as f:
@@ -96,7 +96,7 @@ def main():
     a = ap.parse_args()
 
     sc, us = load("scoring"), load("usage")
-    sdir = BASE / "sessions" / a.session
+    sdir = Path() / "sessions" / a.session
     packet = jload(sdir / "claim_packet.json")
     if not packet:
         raise SystemExit(f"no claim_packet.json in {sdir}: run build_packet.py (or run_pipeline.py) first")
@@ -133,7 +133,7 @@ def main():
     results.append(sc.score_time(timing, packet))
     results.append(sc.score_contract(packet))
 
-    rates = us.load_rates(BASE / "cost_rates.json")
+    rates = us.load_rates(Path() / "cost_rates.json")
     end_ms = (datetime.fromisoformat(sweep["ended_at"]).timestamp() * 1000) if sweep.get("ended_at") else None
     costs = us.cost(sdir, {"id": sweep.get("id"), "end_ms": end_ms}, rates)
     total_usd = round(sum(c["usd"] or 0 for c in costs), 4)
