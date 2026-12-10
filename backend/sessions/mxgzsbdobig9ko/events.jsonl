@@ -1450,3 +1450,35 @@
 {"since_voice_ms": 6761, "kind": "agent_first_audio", "server_ts": 1796873443003}
 {"who": "agent", "text": "process.", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796873443138}
 {"input": {"text": 4458, "audio": 4088, "image": 19140}, "output": {"audio": 33}, "kind": "live_usage", "server_ts": 1796873444319}
+{"sweep_n": 1, "kind": "packet_ready", "server_ts": 1796874457112}
+{"who": "agent", "text": "Your claim packet ", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874459199}
+{"who": "agent", "text": "is ready.", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874459323}
+{"who": "agent", "text": "I counted", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874459999}
+{"who": "agent", "text": " 71 books:", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874461004}
+{"who": "agent", "text": " 0 identified", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874461985}
+{"who": "agent", "text": " and 71", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874462982}
+{"who": "agent", "text": " I could not read,", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874463988}
+{"who": "agent", "text": " which are listed for review.", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874464990}
+{"who": "agent", "text": " No book", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874465982}
+{"who": "agent", "text": " could be priced from a sourced", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874466984}
+{"who": "agent", "text": " listing. I could", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874467987}
+{"who": "agent", "text": " not measure the room", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874468985}
+{"who": "agent", "text": " from this sweep.", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874469985}
+{"who": "agent", "text": " Some processing", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874470982}
+{"who": "agent", "text": " did not finish", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874471982}
+{"who": "agent", "text": " (reading spines, pricing", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874472983}
+{"who": "agent", "text": " books, identifying", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874473983}
+{"who": "agent", "text": " and pricing", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874474979}
+{"who": "agent", "text": " other items, measuring", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874475982}
+{"who": "agent", "text": " the room), so", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874476982}
+{"who": "agent", "text": " this packet is incomplete;", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874477989}
+{"who": "agent", "text": " the affected", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874478989}
+{"who": "agent", "text": " lines are marked for review.", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874479981}
+{"who": "agent", "text": " 71", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874480985}
+{"who": "agent", "text": " lines are left out of the", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874481985}
+{"who": "agent", "text": " totals, and 75", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874482981}
+{"who": "agent", "text": " lines are in the", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874483982}
+{"who": "agent", "text": " review queue for the adjuster.", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874484979}
+{"who": "agent", "text": " The full", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874485984}
+{"who": "agent", "text": " report is on your screen.", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874487033}
+{"input": {"text": 4575, "audio": 4121, "image": 19140}, "output": {"audio": 757}, "kind": "live_usage", "server_ts": 1796874489263}
