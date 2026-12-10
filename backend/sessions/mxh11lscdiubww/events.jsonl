@@ -1,0 +1,44 @@
+{"client_ts": 1796875106738, "kind": "connect", "server_ts": 1796875106745}
+{"you": "agent_20261209-195840_you.wav", "agent": "agent_20261209-195840_agent.wav", "kind": "agent_audio_files", "server_ts": 1796875120596}
+{"model": "gemini-4-live", "kind": "agent_connected", "server_ts": 1796875121204}
+{"who": "agent", "text": "Hello. I will ", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875121936}
+{"who": "agent", "text": "help you document", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875122234}
+{"who": "agent", "text": " the contents of your", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875122695}
+{"who": "agent", "text": " library for an insurance", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875123706}
+{"who": "agent", "text": " claim. Which", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875124703}
+{"who": "agent", "text": " country are you in,", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875125703}
+{"who": "agent", "text": " and which currency", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875126698}
+{"who": "agent", "text": " would you like the values in?", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875127862}
+{"input": {"text": 2565}, "output": {"audio": 206}, "kind": "live_usage", "server_ts": 1796875129930}
+{"who": "you", "text": "USA and US dollars.", "kind": "transcript", "server_ts": 1796875133825}
+{"who": "agent", "text": "To confirm, you are ", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875133848}
+{"since_voice_ms": 1188, "kind": "agent_first_audio", "server_ts": 1796875133849}
+{"who": "agent", "text": "in the United", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875134019}
+{"who": "agent", "text": " States and want values", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875134625}
+{"name": "set_locale", "args": {"country": "United States", "currency": "USD"}, "kind": "tool_call", "server_ts": 1796875135301}
+{"country": "United States", "currency": "USD", "kind": "locale", "server_ts": 1796875135302}
+{"who": "agent", "text": " calculated in US", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875135622}
+{"who": "agent", "text": " dollars?", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875136620}
+{"who": "agent", "text": " Please confirm,", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875137634}
+{"who": "agent", "text": " and I will set our location.", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875138628}
+{"input": {"text": 2604, "audio": 272}, "output": {"audio": 190}, "kind": "live_usage", "server_ts": 1796875141213}
+{"who": "agent", "text": "Location set. ", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875142093}
+{"since_voice_ms": 113, "kind": "agent_first_audio", "server_ts": 1796875142094}
+{"kind": "agent_interrupted", "server_ts": 1796875142148}
+{"input": {"text": 2650, "audio": 462}, "output": {"audio": 25}, "kind": "live_usage", "server_ts": 1796875142149}
+{"who": "you", "text": "That's correct.", "kind": "transcript", "server_ts": 1796875143548}
+{"who": "agent", "text": "Please brace your ", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875143995}
+{"since_voice_ms": 1813, "kind": "agent_first_audio", "server_ts": 1796875143996}
+{"who": "agent", "text": "phone by resting", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875144786}
+{"who": "agent", "text": " it on your hand", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875145283}
+{"input": {"text": 2659, "audio": 513}, "output": {"audio": 568}, "kind": "live_usage", "server_ts": 1796875166888}
+{"who": "you", "text": "I am ready.", "kind": "transcript", "server_ts": 1796875171581}
+{"name": "start_sweep", "args": {}, "kind": "tool_call", "server_ts": 1796875172838}
+{"input": {"text": 2674, "audio": 1121}, "output": {"total": 6}, "kind": "live_usage", "server_ts": 1796875173238}
+{"who": "agent", "text": "I cannot see ", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875174752}
+{"since_voice_ms": 4341, "kind": "agent_first_audio", "server_ts": 1796875174752}
+{"who": "agent", "text": "anything yet.", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875177013}
+{"who": "agent", "text": " Please make sure", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875178034}
+{"who": "agent", "text": " to start your camera", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875178759}
+{"who": "agent", "text": " so I can see the room.", "near_frame_n": 0, "kind": "transcript", "server_ts": 1796875179200}
+{"input": {"text": 2697, "audio": 1121}, "output": {"audio": 127}, "kind": "live_usage", "server_ts": 1796875181282}

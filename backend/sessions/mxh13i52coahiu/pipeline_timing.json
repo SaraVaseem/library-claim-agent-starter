@@ -1,0 +1,49 @@
+{
+  "session": "mxh13i52coahiu",
+  "sweep": 1,
+  "finished_at": "2026-12-10T04:27:36.990314+00:00",
+  "stages": [
+    {
+      "stage": "replay_quality",
+      "seconds": 39.0,
+      "exit_code": 0
+    },
+    {
+      "stage": "count_books",
+      "seconds": 261.1,
+      "exit_code": 0
+    },
+    {
+      "stage": "read_spines",
+      "seconds": 48.7,
+      "exit_code": 1
+    },
+    {
+      "stage": "build_books",
+      "seconds": 0.9,
+      "exit_code": 1
+    },
+    {
+      "stage": "price_books",
+      "seconds": 0.6,
+      "exit_code": 1
+    },
+    {
+      "stage": "build_items",
+      "seconds": 342.2,
+      "exit_code": 1
+    },
+    {
+      "stage": "build_room",
+      "seconds": 600.0,
+      "exit_code": null
+    },
+    {
+      "stage": "build_packet",
+      "seconds": 0.6,
+      "exit_code": 0
+    }
+  ],
+  "total_seconds": 1293.0,
+  "seconds_after_sweep": 1294
+}

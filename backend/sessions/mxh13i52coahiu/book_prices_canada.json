@@ -1,0 +1,13 @@
+{
+  "country": "Canada",
+  "currency": "CAD",
+  "domain": "amazon.ca",
+  "replacement_total": 0,
+  "used_total": 0,
+  "books_with_replacement": 0,
+  "books_with_used": 0,
+  "needs_appraisal": 0,
+  "not_priced": 0,
+  "comparison": [],
+  "books": []
+}

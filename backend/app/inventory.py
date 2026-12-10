@@ -1,4 +1,4 @@
-import json, os
+import json, os, time
 from pathlib import Path
 
 BOOK_FIELDS = {"shelf", "position", "title", "author", "edition", "isbn",
@@ -50,11 +50,23 @@ class Inventory:
             self._load()
 
     def _save(self):
-        tmp = self.path.with_suffix(".tmp")
-        tmp.write_text(json.dumps({
+        text = json.dumps({
             "books": self.books, "items": self.items, "review": self.review,
-            "notes": self.notes, "n": self.n}, indent=2), encoding="utf-8")
-        os.replace(tmp, self.path)
+            "notes": self.notes, "n": self.n}, indent=2)
+        # one temp name per process: the server and a pipeline stage may save at the same time
+        tmp = self.path.with_name(f"{self.path.stem}.{os.getpid()}.tmp")
+        tmp.write_text(text, encoding="utf-8")
+        for attempt in range(20):
+            try:
+                os.replace(tmp, self.path)
+                break
+            except PermissionError:
+                # Windows: the server is reading inventory.json right now (or antivirus is);
+                # the lock lasts milliseconds, so wait and try again
+                time.sleep(0.05 * (attempt + 1))
+        else:
+            self.path.write_text(text, encoding="utf-8")   # last resort: overwrite in place
+            tmp.unlink(missing_ok=True)
         self._mtime = self.path.stat().st_mtime_ns
 
     def _check_frame(self, frame_ref):

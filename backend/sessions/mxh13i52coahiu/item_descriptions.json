@@ -1,0 +1,387 @@
+{
+ "frames/000050.jpg:2,0,1273,720": {
+  "item": 1,
+  "real": true,
+  "category": "electronics",
+  "description": "Silver HP laptop computer open with visible keyboard, trackpad, and screen",
+  "material": "plastic",
+  "brand": "HP",
+  "model": "",
+  "search_query": "HP silver laptop",
+  "artwork_kind": "",
+  "size_cm": {
+   "width": 36.0,
+   "height": 2.0,
+   "depth": 25.0
+  },
+  "confidence": 0.95
+ },
+ "frames/000065.jpg:1105,550,1280,719": {
+  "item": 2,
+  "real": false,
+  "category": "decor",
+  "description": "Unidentifiable blurred vertical brown shape",
+  "material": "",
+  "brand": "",
+  "model": "",
+  "search_query": "brown vase",
+  "artwork_kind": "",
+  "size_cm": {
+   "width": 10.0,
+   "height": 20.0,
+   "depth": 10.0
+  },
+  "confidence": 0.2
+ },
+ "frames/000093.jpg:392,0,1280,720": {
+  "item": 3,
+  "real": true,
+  "category": "shelving",
+  "description": "Dark wood multi-cubby bookcase filled with books and decorative items",
+  "material": "wood",
+  "brand": "",
+  "model": "",
+  "search_query": "dark wood bookcase bookshelf with cubbies",
+  "artwork_kind": "",
+  "size_cm": {
+   "width": 120.0,
+   "height": 180.0,
+   "depth": 35.0
+  },
+  "confidence": 0.95
+ },
+ "frames/000066.jpg:929,543,979,625": {
+  "item": 4,
+  "real": true,
+  "category": "decor",
+  "description": "Small brass or gold-toned metal decorative figurine sculpture",
+  "material": "metal",
+  "brand": "",
+  "model": "",
+  "search_query": "brass decorative figurine sculpture",
+  "artwork_kind": "artwork",
+  "size_cm": {
+   "width": 8.0,
+   "height": 15.0,
+   "depth": 8.0
+  },
+  "confidence": 0.7
+ },
+ "frames/000093.jpg:0,0,109,136": {
+  "item": 5,
+  "real": false,
+  "category": "decor",
+  "description": "Whiteboard with a black eraser attached to its surface",
+  "material": "",
+  "brand": "",
+  "model": "",
+  "search_query": "framed whiteboard with magnetic eraser",
+  "artwork_kind": "",
+  "size_cm": {
+   "width": 45.0,
+   "height": 60.0,
+   "depth": 3.0
+  },
+  "confidence": 0.85
+ },
+ "frames/000093.jpg:0,355,190,718": {
+  "item": 6,
+  "real": true,
+  "category": "furniture",
+  "description": "White wooden desk or console table with drawer and square legs",
+  "material": "wood",
+  "brand": "",
+  "model": "",
+  "search_query": "white writing desk with drawer",
+  "artwork_kind": "",
+  "size_cm": {
+   "width": 90.0,
+   "height": 75.0,
+   "depth": 45.0
+  },
+  "confidence": 0.9
+ },
+ "frames/000093.jpg:7,296,55,381": {
+  "item": 7,
+  "real": true,
+  "category": "decor",
+  "description": "Small translucent green glass decorative bottle or vase",
+  "material": "glass",
+  "brand": "",
+  "model": "",
+  "search_query": "small green glass vase bottle",
+  "artwork_kind": "",
+  "size_cm": {
+   "width": 8.0,
+   "height": 14.0,
+   "depth": 8.0
+  },
+  "confidence": 0.75
+ },
+ "frames/000211.jpg:6,0,1280,720": {
+  "item": 8,
+  "real": false,
+  "category": "shelving",
+  "description": "Close-up view of books arranged upright on a bookshelf",
+  "material": "",
+  "brand": "",
+  "model": "",
+  "search_query": "hardcover and paperback books on shelf",
+  "artwork_kind": "",
+  "size_cm": {
+   "width": 40.0,
+   "height": 28.0,
+   "depth": 20.0
+  },
+  "confidence": 0.95
+ },
+ "frames/000236.jpg:6,0,1280,720": {
+  "item": 1,
+  "real": true,
+  "category": "shelving",
+  "description": "Dark wood bookcase shelf filled with books",
+  "material": "wood",
+  "search_query": "dark wood bookcase",
+  "size_cm": {
+   "width": 80.0,
+   "height": 35.0,
+   "depth": 28.0
+  },
+  "confidence": 0.9
+ },
+ "frames/000344.jpg:1066,438,1234,718": {
+  "item": 2,
+  "real": true,
+  "category": "decor",
+  "description": "Small white ceramic vase",
+  "material": "ceramic",
+  "search_query": "small white ceramic vase",
+  "size_cm": {
+   "width": 10.0,
+   "height": 18.0,
+   "depth": 10.0
+  },
+  "confidence": 0.95
+ },
+ "frames/000344.jpg:617,0,1182,719": {
+  "item": 3,
+  "real": false,
+  "category": "lighting",
+  "description": "Red portable LED camping lantern",
+  "material": "plastic",
+  "search_query": "red portable led camping lantern",
+  "size_cm": {
+   "width": 14.0,
+   "height": 26.0,
+   "depth": 14.0
+  },
+  "confidence": 0.98
+ },
+ "frames/000344.jpg:1065,0,1280,717": {
+  "item": 4,
+  "real": true,
+  "category": "decor",
+  "description": "Artificial green plant in a small white vase",
+  "material": "plastic",
+  "search_query": "artificial plant in white ceramic vase",
+  "size_cm": {
+   "width": 15.0,
+   "height": 30.0,
+   "depth": 15.0
+  },
+  "confidence": 0.9
+ },
+ "frames/000344.jpg:57,552,561,718": {
+  "item": 5,
+  "real": false,
+  "category": "electronics",
+  "description": "HDX tape measure tool",
+  "material": "plastic",
+  "brand": "HDX",
+  "search_query": "HDX tape measure",
+  "size_cm": {
+   "width": 8.0,
+   "height": 8.0,
+   "depth": 4.0
+  },
+  "confidence": 0.99
+ },
+ "frames/000538.jpg:12,0,1280,720": {
+  "item": 6,
+  "real": true,
+  "category": "shelving",
+  "description": "Dark wood bookshelf unit with books",
+  "material": "wood",
+  "search_query": "dark wood bookshelf",
+  "size_cm": {
+   "width": 75.0,
+   "height": 40.0,
+   "depth": 30.0
+  },
+  "confidence": 0.88
+ },
+ "frames/000539.jpg:0,130,1277,373": {
+  "item": 7,
+  "real": false,
+  "category": "decor",
+  "description": "Spine of a blue and gold patterned book",
+  "material": "leatherette",
+  "search_query": "islamic book with gold foil cover",
+  "size_cm": {
+   "width": 5.0,
+   "height": 26.0,
+   "depth": 18.0
+  },
+  "confidence": 0.99
+ },
+ "frames/000631.jpg:248,357,735,718": {
+  "item": 8,
+  "real": true,
+  "category": "furniture",
+  "description": "White upholstered desk chair",
+  "material": "fabric",
+  "search_query": "white upholstered desk chair armless",
+  "size_cm": {
+   "width": 55.0,
+   "height": 85.0,
+   "depth": 58.0
+  },
+  "confidence": 0.95
+ },
+ "frames/000631.jpg:467,416,690,631": {
+  "item": 1,
+  "real": true,
+  "category": "electronics",
+  "description": "silver laptop computer open on a chair",
+  "material": "aluminum",
+  "brand": "",
+  "model": "",
+  "search_query": "silver laptop computer",
+  "artwork_kind": "",
+  "size_cm": {
+   "width": 32.0,
+   "height": 22.0,
+   "depth": 22.0
+  },
+  "confidence": 0.95
+ },
+ "frames/000631.jpg:479,356,1117,719": {
+  "item": 2,
+  "real": true,
+  "category": "furniture",
+  "description": "modern white writing desk with two drawers and gold-tone metal frame",
+  "material": "wood, metal",
+  "brand": "",
+  "model": "",
+  "search_query": "white writing desk 2 drawers gold metal legs",
+  "artwork_kind": "",
+  "size_cm": {
+   "width": 105.0,
+   "height": 76.0,
+   "depth": 50.0
+  },
+  "confidence": 0.95
+ },
+ "frames/000631.jpg:847,307,900,388": {
+  "item": 3,
+  "real": true,
+  "category": "decor",
+  "description": "clear glass flower vase containing stems",
+  "material": "glass",
+  "brand": "",
+  "model": "",
+  "search_query": "clear glass flower vase",
+  "artwork_kind": "",
+  "size_cm": {
+   "width": 12.0,
+   "height": 20.0,
+   "depth": 12.0
+  },
+  "confidence": 0.9
+ },
+ "frames/000631.jpg:962,341,1001,420": {
+  "item": 4,
+  "real": true,
+  "category": "decor",
+  "description": "small dark green glass bud vase",
+  "material": "glass",
+  "brand": "",
+  "model": "",
+  "search_query": "small green glass bud vase",
+  "artwork_kind": "",
+  "size_cm": {
+   "width": 7.0,
+   "height": 14.0,
+   "depth": 7.0
+  },
+  "confidence": 0.85
+ },
+ "frames/000631.jpg:1048,81,1085,161": {
+  "item": 5,
+  "real": true,
+  "category": "electronics",
+  "description": "black vertical rectangular portable speaker",
+  "material": "plastic",
+  "brand": "",
+  "model": "",
+  "search_query": "black portable bluetooth speaker rectangular",
+  "artwork_kind": "",
+  "size_cm": {
+   "width": 6.0,
+   "height": 14.0,
+   "depth": 5.0
+  },
+  "confidence": 0.7
+ },
+ "frames/000631.jpg:549,282,693,358": {
+  "item": 6,
+  "real": true,
+  "category": "decor",
+  "description": "blush pink perforated plastic storage bin with handles",
+  "material": "plastic",
+  "brand": "",
+  "model": "",
+  "search_query": "pink perforated plastic storage basket organizer",
+  "artwork_kind": "",
+  "size_cm": {
+   "width": 28.0,
+   "height": 15.0,
+   "depth": 18.0
+  },
+  "confidence": 0.95
+ },
+ "frames/000631.jpg:594,347,826,397": {
+  "item": 7,
+  "real": true,
+  "category": "electronics",
+  "description": "closed silver laptop with black power adapter resting on top",
+  "material": "aluminum",
+  "brand": "",
+  "model": "",
+  "search_query": "slim silver laptop computer",
+  "artwork_kind": "",
+  "size_cm": {
+   "width": 32.0,
+   "height": 2.0,
+   "depth": 22.0
+  },
+  "confidence": 0.95
+ },
+ "frames/000631.jpg:596,346,740,379": {
+  "item": 8,
+  "real": true,
+  "category": "electronics",
+  "description": "closed slim silver laptop",
+  "material": "aluminum",
+  "brand": "",
+  "model": "",
+  "search_query": "slim silver laptop",
+  "artwork_kind": "",
+  "size_cm": {
+   "width": 32.0,
+   "height": 2.0,
+   "depth": 22.0
+  },
+  "confidence": 0.95
+ }
+}

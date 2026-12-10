@@ -11,8 +11,8 @@ area. Every number traces back to a saved frame and a dated price source.
 
 | Deliverable | Where |
 |---|---|
-| Code, runnable from this README | `backend/`, `frontend/` |
-| Claim packet and report for the demo sweep | `backend/sessions/<session>/claim_packet.json`, `claim_report.html`, `frames/` |
+| Brief DEMO Video | [`with_agent_audio.mp4`](/with_agent_audio.mp4) |
+| Claim packet and report for the demo sweep | [`claim_packet.json`](/backend/sessions/mxgzsbdobig9ko/claim_packet.json), [`claim_report.html`](/backend/sessions/mxgzsbdobig9ko/claim_report.html) |
 | Ground truth and results | [`checked_prices.csv`](/backend/data/ground_truth/checked_prices.csv) [`frame_counts.csv`](/backend/data/ground_truth/frame_counts.csv) [`measured_books.csv`](/backend/data/ground_truth/measured_books.csv) [`spine_titles.csv`](/backend/data/ground_truth/spine_titles.csv) |
 | Architecture note | [`ARCHITECTURE.md`](ARCHITECTURE.md) |
 | Failure log | [`FAILURE_LOG.md`](FAILURE_LOG.md); the measured tables come from `sessions/<session>/failure_log.md` |
@@ -74,7 +74,10 @@ See [`ARCHITECTURE.md`](ARCHITECTURE.md) for the pipeline diagram. In short:
   BoT-SORT tracker lists books and items on screen as they are seen, and asks the person to
   come closer when spines are too small to read. These become short notes the agent passes on.
   Voice corrections ("those are not mine", "that is a signed first edition") are recorded with a
-  kind and a scope and change the packet.
+  kind and a scope and change the packet. At the start, the agent asks whether anything is
+  signed, rare, antique or original art. The Live connection is resumed automatically when the
+  server resets it (about every 10 minutes), so the read-back after the sweep stays in the same
+  conversation.
 - **After the sweep** (`run_pipeline.py`, timed per stage): count books (BoT-SORT over every frame),
   read spines (EasyOCR or Gemini Flash), identify on Amazon (ScraperAPI), measure spines (scale from
   identified books' known heights), price new and used, then detect, measure and price other items
@@ -145,19 +148,19 @@ reference code before submitting.*
   `excluded_from_totals` counts lines (books and items) left out of every sum. Items with no
   sourced price get status `needs_appraisal` (the contract allows only priced, range or
   needs_appraisal), with `status_detail: "unpriced"`.
-- **Pass bars for samples:** spine dimensions and prices pass when at least 90% of hand-checked
+- **Pass bars for samples:** spine dimensions and prices pass when at least 90% of the checked
   values are within the bar (15% and 25%). Values the system left empty count as misses.
 - **Live counts are provisional.** The post-sweep pipeline's records replace them.
 
 ## Ground truth
 
-Fill these in by hand, then run `validate_sweep.py`:
+Collect these, then run `validate_sweep.py`:
 
 | File | Columns |
 |---|---|
 | `ground_truth/spine_titles.csv` | `title,author,legible`: one row per physical book in the swept area; `legible` is 1 if you can read the title from the footage |
-| `ground_truth/measured_books.csv` | `title,height_cm,thickness_cm,book_id`: 20 tape-measured books (`book_id` optional, for unidentified ones) |
-| `ground_truth/checked_prices.csv` | `title,country,currency,new_price,used_price,url,checked_at,book_id`: 15 hand-checked books, plus rows with country `Canada` for the second-country test |
+| `ground_truth/measured_books.csv` | `title,height_cm,thickness_cm,book_id` (+ `edition_isbn,source,checked_at`): 20 books with the published size of their common US edition, from retailer and publisher listings, source link on each row; listing sizes rather than tape measurements (`book_id` optional, for unidentified ones) |
+| `ground_truth/checked_prices.csv` | `title,country,currency,new_price,used_price,url,checked_at,book_id` (+ `used_url`): 15 books priced on US retailers other than Amazon (Target, Walmart, Barnes & Noble, eBay, ThriftBooks, Half Price Books), so the check is independent of the pipeline's source; add rows with country `Canada` for the second-country test |
 | `ground_truth/items.csv` | `category,description`: every non-book item |
 | `ground_truth/room.csv` | `measure,value`: `length_m`, `width_m`, `ceiling_height_m`, `floor_area_m2`, `wall_area_m2` (wall area = width × height of each wall, minus doors and windows) |
 
@@ -178,6 +181,26 @@ From `backend/app/`: `python test_<name>.py` for capture_quality, capture_extra,
 book_lookup, amazon_data, fx, items, shelves, packet, validate, live_inventory, pipeline_runner and
 room (the room test renders a synthetic room and takes a few minutes). They need no keys and no
 network.
+
+## Evidence kept per session
+
+`sessions/<id>/` holds every frame of the sweep (`frames/NNNNNN.jpg`, the `frame_ref` of every
+line), both sides of the conversation as WAV files (`agent_<time>_you.wav`,
+`agent_<time>_agent.wav`), the transcript and every event with timestamps (`events.jsonl`),
+each stage's output, and the packet and report.
+
+## Known limitations
+
+- **Single-user, local backend.** Sessions live in memory, so a restart loses the live state;
+  everything else is on disk. It is not built for several workers or remote users.
+- **Frame upload:** acknowledgements are not matched to frame IDs, and the frame timeout does
+  not wait for a pending JPEG encode, so a delayed acknowledgement can release the wrong frame.
+  This is harmless at 5 fps but should be fixed before raising the rate.
+- **Clock offset** between phone and laptop is mixed into the measured lag.
+- **Input validation** on WebSocket messages is light: malformed metadata is dropped, not reported.
+- **The agent speaks the person's language**; the page itself is in English.
+- **Room measurement** was validated on a rendered room and must be checked on the real one
+  (`ground_truth/room.csv`).
 
 ## Repository layout
 

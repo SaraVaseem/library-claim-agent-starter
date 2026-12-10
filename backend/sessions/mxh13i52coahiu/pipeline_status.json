@@ -1,0 +1,54 @@
+{
+  "stages": [
+    {
+      "stage": "replay_quality",
+      "status": "ok",
+      "seconds": 39.0
+    },
+    {
+      "stage": "count_books",
+      "status": "ok",
+      "seconds": 261.1
+    },
+    {
+      "stage": "read_spines",
+      "status": "failed",
+      "seconds": 48.7,
+      "detail": "exit 1: AttributeError: module 'spine_ocr' has no attribute 'good'",
+      "output": "empty stand-in written"
+    },
+    {
+      "stage": "build_books",
+      "status": "failed",
+      "seconds": 0.9,
+      "detail": "exit 1: PermissionError: [WinError 5] Access is denied: 'C:\\\\Users\\\\tahse\\\\Downloads\\\\library-claim-agent-starter\\\\backend\\\\sessions\\\\mxh13i52coahiu\\\\inventory.tmp' -> 'C:\\\\Users\\\\tahse\\\\Downloads\\\\library-cl",
+      "output": "partial output from this run kept"
+    },
+    {
+      "stage": "price_books",
+      "status": "failed",
+      "seconds": 0.6,
+      "detail": "exit 1: PermissionError: [WinError 5] Access is denied: 'C:\\\\Users\\\\tahse\\\\Downloads\\\\library-claim-agent-starter\\\\backend\\\\sessions\\\\mxh13i52coahiu\\\\inventory.tmp' -> 'C:\\\\Users\\\\tahse\\\\Downloads\\\\library-cl",
+      "output": "partial output from this run kept"
+    },
+    {
+      "stage": "build_items",
+      "status": "failed",
+      "seconds": 342.2,
+      "detail": "exit 1: google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.'",
+      "output": "empty stand-in written"
+    },
+    {
+      "stage": "build_room",
+      "status": "timed_out",
+      "seconds": 600.0,
+      "detail": "stopped after 600 s (time limit)",
+      "output": "empty stand-in written"
+    },
+    {
+      "stage": "build_packet",
+      "status": "ok",
+      "seconds": 0.6
+    }
+  ]
+}

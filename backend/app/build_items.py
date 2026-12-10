@@ -151,6 +151,9 @@ def main():
                 desc_path.write_text(json.dumps(descs, indent=1))
         except so.QuotaExhausted:
             quota_note = "Gemini quota ran out: some items not described yet (re-run later)"
+        except Exception as e:            # e.g. 503 "high demand" after every retry: carry on
+            quota_note = f"Gemini unavailable ({e.__class__.__name__}): some items not described yet (re-run later)"
+            print(f"WARNING: {quota_note}")
         print(f"described {sum(1 for k in keys if k in descs)}/{len(keys)} new items "
               f"with Gemini ({engine.requests} requests)")
         u = load("usage")

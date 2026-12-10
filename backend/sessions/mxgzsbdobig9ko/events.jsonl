@@ -1482,3 +1482,16 @@
 {"who": "agent", "text": " The full", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874485984}
 {"who": "agent", "text": " report is on your screen.", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796874487033}
 {"input": {"text": 4575, "audio": 4121, "image": 19140}, "output": {"audio": 757}, "kind": "live_usage", "server_ts": 1796874489263}
+{"you": "agent_20261209-195806_you.wav", "agent": "agent_20261209-195806_agent.wav", "kind": "agent_audio_files", "server_ts": 1796875086770}
+{"model": "gemini-4-live", "kind": "agent_connected", "server_ts": 1796875087413}
+{"who": "agent", "text": "Hello. I am ", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796875088022}
+{"who": "agent", "text": "here to help", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796875088251}
+{"who": "agent", "text": " you document the contents", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796875088736}
+{"who": "agent", "text": " of your library", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796875089735}
+{"who": "agent", "text": " for an insurance claim.", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796875090752}
+{"who": "agent", "text": " To get started,", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796875091741}
+{"who": "agent", "text": " could you please tell me", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796875092738}
+{"who": "agent", "text": " which country you are", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796875093753}
+{"who": "agent", "text": " in, and which currency", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796875094749}
+{"who": "agent", "text": " you would like", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796875095739}
+{"who": "agent", "text": " values in?", "near_frame_n": 1028, "kind": "transcript", "server_ts": 1796875096826}
