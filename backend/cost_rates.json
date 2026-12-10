@@ -1,0 +1,30 @@
+{
+  "_note": "USD rates used by validate_sweep.py for cost per sweep. Checked 2026-12-09; update from your own billing pages. null = unknown (that line is reported without a cost).",
+  "scraperapi": {
+    "usd_per_credit": 0.00049,
+    "source": "ScraperAPI Hobby plan: $49 / month for 100,000 credits (scraperapi.com/pricing). Amazon structured requests cost 5 credits each."
+  },
+  "rainforest": {
+    "usd_per_request": null,
+    "source": "fill in from your Rainforest plan if you switch back"
+  },
+  "gemini": {
+    "gemini-3.8-flash": {
+      "input_per_m": 0.75,
+      "output_per_m": 3.75,
+      "source": "Google introductory price through 2026-12-31; from 2027-01-01 $1.50 in / $7.50 out per 1M tokens"
+    }
+  },
+  "gemini_live": {
+    "model": "",
+    "input_text_per_m": 0.75,
+    "input_image_per_m": 1.0,
+    "input_video_per_m": 1.0,
+    "input_audio_per_m": 3.0,
+    "output_text_per_m": 4.5,
+    "output_audio_per_m": 12.0,
+    "input_total_per_m": null,
+    "output_total_per_m": null,
+    "source": "Vertex AI pricing, Gemini 3.8 Live API (non-global). Audio is billed at 25 tokens per second. Audio output $12.00 per 1M tokens (paid tier), from the Gemini API pricing as summarised by developersdigest.tech (verified 2026-10-20); confirm on your billing page. model blank = use GEMINI_LIVE_MODEL from .env."
+  }
+}
