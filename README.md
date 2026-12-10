@@ -13,7 +13,7 @@ area. Every number traces back to a saved frame and a dated price source.
 |---|---|
 | Code, runnable from this README | `backend/`, `frontend/` |
 | Claim packet and report for the demo sweep | `backend/sessions/<session>/claim_packet.json`, `claim_report.html`, `frames/` |
-| Ground truth and results | `backend/ground_truth/*.csv` (hand-collected) and `sessions/<session>/ground_truth_results.md` (generated) |
+| Ground truth and results | `backend/data/ground_truth/*.csv` |
 | Architecture note | [`ARCHITECTURE.md`](ARCHITECTURE.md) |
 | Failure log | [`FAILURE_LOG.md`](FAILURE_LOG.md); the measured tables come from `sessions/<session>/failure_log.md` |
 
