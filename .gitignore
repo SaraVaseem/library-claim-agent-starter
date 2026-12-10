@@ -32,9 +32,6 @@ dist/
 Thumbs.db
 
 # Application data
-ground_truth/sessions/
-ground_truth/frames/
-ground_truth/vis/
 backend/sessions/
 data/
 uploads/
