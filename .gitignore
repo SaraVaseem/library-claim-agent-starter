@@ -33,7 +33,6 @@ Thumbs.db
 
 # Application data
 backend/sessions/
-data/
 uploads/
 temp/
 tmp/
