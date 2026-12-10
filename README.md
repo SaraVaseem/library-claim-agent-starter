@@ -14,8 +14,8 @@ area. Every number traces back to a saved frame and a dated price source.
 | Brief DEMO Video | [`with_agent_audio.mp4`](/with_agent_audio.mp4) |
 | Claim packet and report for the demo sweep | [`claim_packet.json`](/backend/sessions/mxgzsbdobig9ko/claim_packet.json), [`claim_report.html`](/backend/sessions/mxgzsbdobig9ko/claim_report.html) |
 | Ground truth and results | [`checked_prices.csv`](/backend/data/ground_truth/checked_prices.csv) [`frame_counts.csv`](/backend/data/ground_truth/frame_counts.csv) [`measured_books.csv`](/backend/data/ground_truth/measured_books.csv) [`spine_titles.csv`](/backend/data/ground_truth/spine_titles.csv) |
-| Architecture note | [`ARCHITECTURE.md`](ARCHITECTURE.md) |
-| Failure log | [`FAILURE_LOG.md`](FAILURE_LOG.md); the measured tables come from `sessions/<session>/failure_log.md` |
+| Architecture note | [`ARCHITECTURE.md`](/backend/ARCHITECTURE.md) |
+| Failure log | [`FAILURE_LOG.md`](/backend/FAILURE_LOG.md); the measured tables come from `sessions/<session>/failure_log.md` |
 
 ## Quick start (about 15 minutes, plus model downloads)
 
