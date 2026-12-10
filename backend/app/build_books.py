@@ -18,15 +18,18 @@ sessions/<id>/book_records.json:
 
 Set GOOGLE_BOOKS_API_KEY in .env (free) or Google limits anonymous use quickly.
 """
-# imports
 import argparse, importlib.util, json, os, statistics, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+BASE = Path(__file__).resolve().parents[1]  # backend folder, wherever this is run from
+
 
 def load(name):
-    p = next(iter(sorted(Path(".").glob(f"*/{name}.py"))), Path(f"{name}.py"))
-    sys.path.insert(0, str(p.parent))  # rainforest.py imports book_lookup
+    p = next(iter(sorted(BASE.glob(f"*/{name}.py"))), None)
+    if p is None:
+        raise SystemExit(f"missing backend/app/{name}.py: copy that file into the app folder")
+    sys.path.insert(0, str(p.parent))  # amazon_data.py imports book_lookup
     spec = importlib.util.spec_from_file_location(name, p)
     m = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(m)
@@ -75,43 +78,52 @@ def measure(books, records):
                                      f"identified-book heights in the same frames"}
     return out, scale
 
+
 def sweep_country(sdir):
     sweeps = sorted(sdir.glob("sweep_*.json"), key=lambda p: int(p.stem.split("_")[1]))
     for p in reversed(sweeps):
         c = json.loads(p.read_text()).get("country")
         if c:
             return c
-    raise SystemExit("no sweep with a confirmed country: pass --country")
+    c = os.environ.get("DEFAULT_COUNTRY") or os.environ.get("FALLBACK_COUNTRY") or "United States"
+    print(f"WARNING: no sweep with a confirmed country: identifying against {c}")
+    return c
+
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("session", nargs="?")
     ap.add_argument("--write-inventory", action="store_true")
-    ap.add_argument("--google", action="store_true", help="use Google Books even if Rainforest is set up")
+    ap.add_argument("--google", action="store_true", help="use Google Books even if an Amazon key is set")
     ap.add_argument("--country", help="Amazon marketplace to identify against (default: the sweep's country)")
-
     a = ap.parse_args()
 
     bl = load("book_lookup")
-    root = Path("sessions")
+    root = BASE / "sessions"
     sid = a.session or max(root.iterdir(), key=lambda p: p.stat().st_mtime).name
     sdir = root / sid
-    books = json.loads((sdir / "book_count.json").read_text())["books"]
-    spines = {s["id"]: s for s in json.loads((sdir / "spines.json").read_text())["spines"]}
-    
+    def doc(name, key):               # a missing or broken input counts as empty, not fatal
+        try:
+            return json.loads((sdir / name).read_text()).get(key) or []
+        except (OSError, ValueError) as e:
+            print(f"WARNING: {name} unusable ({e.__class__.__name__}): carrying on without it")
+            return []
+    books = doc("book_count.json", "books")
+    spines = {s["id"]: s for s in doc("spines.json", "spines")}
     from dotenv import load_dotenv
-    load_dotenv(Path(".env"))
+    load_dotenv(BASE / ".env")
     load_dotenv()
     if (os.environ.get("SCRAPERAPI_KEY") or os.environ.get("RAINFOREST_API_KEY")) and not a.google:
         rfm = load("amazon_data")
         country = a.country or sweep_country(sdir)
-        lookup = rfm.AmazonLookup(rfm.make_client(Path() / "cache"), rfm.domain_for(country))
+        lookup = rfm.AmazonLookup(rfm.make_client(BASE / "cache"), rfm.domain_for(country))
         print(f"identifying against {lookup.domain} via {type(lookup.rf).__name__}")
         workers = int(os.environ.get("LOOKUP_WORKERS", 4))
     else:
-        lookup = bl.BookLookup()
+        lookup = bl.BookLookup(cache_dir=BASE / "cache" / "book_lookup")
         workers = 1  # Google's daily quota punishes bursts
 
+    # all lookups first, in parallel; each one is a few network round trips
     jobs = {}
     for b in books:
         sp = spines.get(b["id"], {})
@@ -129,7 +141,8 @@ def main():
         text = sp.get("text", "") if sp.get("status") == "read" else ""
         r = {"id": f"b{b['id']:04d}", "track_id": b["id"],
              "shelf": placed.get(b["id"], {}).get("shelf"),
-             "position": placed.get(b["id"], {}).get("position"), "sweep_order": pos,             "frame_ref": sp.get("frame_ref") or b["best"]["file"],
+             "position": placed.get(b["id"], {}).get("position"), "sweep_order": pos,
+             "frame_ref": sp.get("frame_ref") or b["best"]["file"],
              "box": sp.get("box") or b["best"]["box"],
              "status": "unidentified", "title": None, "author": None, "publisher": None,
              "edition": None, "isbn": None, "spine_height_cm": None,
@@ -143,21 +156,8 @@ def main():
         if not text:
             r["review"].append("spine text unreadable")
         else:
-
-            try:
-                res = results[b["id"]]
-            except Exception as e:
-                print(f"  {r['id']}: lookup failed: {e}")
-                res = {
-                    "status": "unidentified",
-                    "candidates": [],
-                    "reasons": [f"lookup failed: {e}"]
-                }
-
+            res = results[b["id"]]
             r["evidence"]["candidates"] = res["candidates"][:4]
-            if res.get("listing"):  # the Amazon listing matched; price_books.py prices it
-                    r["evidence"]["amazon_listing"] = res["listing"]
-
             if res["status"] == "identified":
                 r.update(status="identified", title=res["title"],
                          author="; ".join(res["authors"]), id_confidence=res["id_confidence"],
@@ -166,6 +166,8 @@ def main():
                 r["evidence"]["sources"] = res["sources"]
                 r["evidence"]["edition_basis"] = res["edition_basis"]
                 r["evidence"]["identified_by"] = res.get("identified_by")
+                if res.get("listing"):  # the Amazon listing matched; price_books.py prices it
+                    r["evidence"]["amazon_listing"] = res["listing"]
                 r["_editions"] = res["edition_candidates"]
                 if res["dims"]:
                     r["_db_dims"], r["_db_basis"] = res["dims"], res["dims_basis"]
@@ -245,10 +247,10 @@ def main():
     if hasattr(lookup, "rf"):
         u = load("usage")
         u.record(sdir, "build_books", amazon=u.amazon(lookup.rf))   # cost per sweep
-        
+
     if a.write_inventory:
         import sys
-        sys.path.insert(0, str(next(iter(sorted(Path(".").glob("*/inventory.py")))).parent))
+        sys.path.insert(0, str(next(iter(sorted(BASE.glob("*/inventory.py")))).parent))
         from inventory import Inventory
         inv = Inventory(sdir)
         inv.clear_pipeline()

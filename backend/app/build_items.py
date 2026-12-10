@@ -16,13 +16,18 @@
 Detections and descriptions are cached in the session folder, so re-runs cost nothing and a
 Gemini quota stop can be resumed. Writes sessions/<id>/items.json and item_crops/.
 """
-import argparse, csv, importlib.util, json, os, statistics, sys, time
+import argparse, csv, hashlib, importlib.util, json, os, statistics, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import cv2
 
+BASE = Path(__file__).resolve().parents[1]  # backend folder, wherever this is run from
+
+
 def load(name):
-    p = next(iter(sorted(Path().glob(f"*/{name}.py"))), Path(f"{name}.py"))
+    p = next(iter(sorted(BASE.glob(f"*/{name}.py"))), None)
+    if p is None:
+        raise SystemExit(f"missing backend/app/{name}.py: copy that file into the app folder")
     sys.path.insert(0, str(p.parent))
     spec = importlib.util.spec_from_file_location(name, p)
     m = importlib.util.module_from_spec(spec)
@@ -53,7 +58,10 @@ def pick_frames(sdir, sweep, frame_set):
     elif frames and col in frames[-1]:
         keep = {f["file"] for f in frames if f.get(col)}
     else:
-        raise SystemExit(f"no quality data: run python replay_quality.py {sdir.name} first")
+        keep = set()
+    if not keep:                      # no grading (replay_quality failed): every 5th frame instead
+        print("NOTE: no frame-quality data; using every 5th frame of the sweep")
+        keep = {f["file"] for f in frames[::5]}
     return [f for f in frames if f["file"] in keep]
 
 
@@ -73,16 +81,18 @@ def main():
     a = ap.parse_args()
 
     from dotenv import load_dotenv
-    load_dotenv(Path() / ".env")
+    load_dotenv(BASE / ".env")
     load_dotenv()
     it, bt = load("items"), load("book_tracker")
-    sdir = Path() / "sessions" / a.session
+    sdir = BASE / "sessions" / a.session
     frames = pick_frames(sdir, a.sweep, a.frames)
     if not frames:
         raise SystemExit("no frames")
 
     # ---- 6A: detect (cached) ------------------------------------------------------------
-    cache_path = sdir / f"detections_items_{Path(a.model).stem}_{a.imgsz}.json"
+    # keyed by the prompt list too: new prompts mean new detections, not the old cache
+    vocab = hashlib.sha1("|".join(sorted(it.ITEM_PROMPTS)).encode()).hexdigest()[:8]
+    cache_path = sdir / f"detections_items_{Path(a.model).stem}_{a.imgsz}_{vocab}.json"
     cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
     todo = [f for f in frames if f["file"] not in cache]
     if todo:
@@ -201,13 +211,23 @@ def main():
                 r["_query"] = f"framed art print{size}"
         records.append(r)
 
+    # one bookcase seen as several detections ("cabinet" here, "bookcase" there): merge the
+    # shelving records that hold the same books, before anything is priced twice
+    if (sdir / "book_count.json").exists():
+        dup = it.merge_shelving(records, json.loads((sdir / "book_count.json").read_text())["books"])
+        if dup:
+            records = [r for r in records if all(r is not d for d in dup)]
+            print(f"merged {len(dup)} duplicate shelving detection(s) holding the same books")
+
     if not a.no_price:
         country, currency = sweep_locale(sdir)
         country, currency = a.country or country, (a.currency or currency or "").upper()
-        if not country or not currency:
-            raise SystemExit("no confirmed country/currency in the sweep: pass --country and --currency")
+        if not country or not currency:   # no locale: describe the items, leave prices to an appraiser
+            print("WARNING: no confirmed country/currency and none passed: items are not priced")
+            a.no_price = True
+    if not a.no_price:
         ad = load("amazon_data")
-        client = ad.make_client(Path() / "cache")
+        client = ad.make_client(BASE / "cache")
         domain = ad.domain_for(country)
 
         def price_one(r):
@@ -231,7 +251,7 @@ def main():
             list(ex.map(price_one, records))
         print(f"{client.requests} {type(client).__name__} requests, about {client.credits_used} credits")
         u = load("usage")
-        u.record(sdir, "build_items", amazon=u.amazon(client))   # cost per sweep        
+        u.record(sdir, "build_items", amazon=u.amazon(client))   # cost per sweep
     for r in records:
         r["status"] = r["status"] or "unpriced"
 
@@ -255,7 +275,7 @@ def main():
           f"replacement {tot} (range {low}-{high}) -> {sdir / 'items.json'}")
 
     if a.write_inventory:
-        sys.path.insert(0, str(next(iter(sorted(Path().glob("*/inventory.py")))).parent))
+        sys.path.insert(0, str(next(iter(sorted(BASE.glob("*/inventory.py")))).parent))
         from inventory import Inventory
         inv = Inventory(sdir)
         inv.clear_pipeline("items")

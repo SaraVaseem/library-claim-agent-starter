@@ -9,6 +9,7 @@ import json
 from datetime import datetime, timezone
 import cv2
 
+
 load_dotenv()
 MODEL = os.environ["GEMINI_LIVE_MODEL"]
 client = genai.Client(

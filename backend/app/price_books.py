@@ -20,8 +20,13 @@ import argparse, importlib.util, json, os, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+BASE = Path(__file__).resolve().parents[1]  # backend folder, wherever this is run from
+
+
 def load(name):
-    p = next(iter(sorted(Path().glob(f"*/{name}.py"))), Path(f"{name}.py"))
+    p = next(iter(sorted(BASE.glob(f"*/{name}.py"))), None)
+    if p is None:
+        raise SystemExit(f"missing backend/app/{name}.py: copy that file into the app folder")
     sys.path.insert(0, str(p.parent))
     spec = importlib.util.spec_from_file_location(name, p)
     m = importlib.util.module_from_spec(spec)
@@ -140,16 +145,22 @@ def main():
     a = ap.parse_args()
 
     from dotenv import load_dotenv
-    load_dotenv(Path() / ".env")
+    load_dotenv(BASE / ".env")
     load_dotenv()
     rfm = load("amazon_data")
-    sdir = Path() / "sessions" / a.session
-    recs = json.loads((sdir / "book_records.json").read_text())["books"]
+    sdir = BASE / "sessions" / a.session
+    try:
+        recs = json.loads((sdir / "book_records.json").read_text()).get("books") or []
+    except (OSError, ValueError) as e:
+        print(f"WARNING: book_records.json unusable ({e.__class__.__name__}): nothing to price")
+        recs = []
     country, currency = sweep_locale(sdir)
     country, currency = a.country or country, (a.currency or currency or "").upper()
     if not country or not currency:
-        raise SystemExit("no confirmed country/currency in the sweep: pass --country and --currency")
-    rf = rfm.make_client(Path() / "cache", max_age_days=a.max_age_days)
+        country = country or os.environ.get("DEFAULT_COUNTRY") or os.environ.get("FALLBACK_COUNTRY") or "United States"
+        currency = currency or (os.environ.get("DEFAULT_CURRENCY") or "USD").upper()
+        print(f"WARNING: no confirmed country/currency in the sweep: pricing as {country} / {currency}")
+    rf = rfm.make_client(BASE / "cache", max_age_days=a.max_age_days)
     workers = int(os.environ.get("LOOKUP_WORKERS", 4))
 
     fallback = None
@@ -157,7 +168,7 @@ def main():
         fdom = rfm.domain_for(a.fallback_country)
         fx_mod = load("fx")
         fallback = (fdom, rfm.CURRENCY[rfm.tld_of(fdom)],
-                    lambda src, dst: fx_mod.rate(src, dst, Path() / "cache" / "fx"), fx_mod.convert)
+                    lambda src, dst: fx_mod.rate(src, dst, BASE / "cache" / "fx"), fx_mod.convert)
 
     def run(rows, ctry, cur):
         domain = rfm.domain_for(ctry)
@@ -207,7 +218,7 @@ def main():
                   f"{ot['new'] if ot['new'] is not None else '-':>7} / {ot['used'] if ot['used'] is not None else '-'}")
 
     if a.write_inventory:
-        sys.path.insert(0, str(next(iter(sorted(Path().glob("*/inventory.py")))).parent))
+        sys.path.insert(0, str(next(iter(sorted(BASE.glob("*/inventory.py")))).parent))
         from inventory import Inventory
         inv = Inventory(sdir)
         by_track = {b.get("track_id"): b for b in inv.books if b.get("pipeline")}

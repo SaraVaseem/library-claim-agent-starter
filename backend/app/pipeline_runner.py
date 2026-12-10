@@ -16,6 +16,7 @@ import threading
 import time
 from pathlib import Path
 
+BASE = Path(__file__).resolve().parents[1]  # backend folder
 HEARTBEAT_S = 15     # report "still running" after this long without output
 STALL_S = 300        # no output for this long: tell the page it may be stuck
 
@@ -70,6 +71,12 @@ def summary_text(packet):
         parts.append(room + ".")
     else:
         parts.append("I could not measure the room from this sweep.")
+    broken = [x["stage"] for x in packet.get("pipeline") or []
+              if x.get("status") in ("failed", "timed_out", "skipped") and x.get("detail") != "skipped on request"]
+    if broken:
+        names = ", ".join(STAGE_LABELS.get(b, b).lower() for b in broken)
+        parts.append(f"Some processing did not finish ({names}), so this packet is incomplete; "
+                     f"the affected lines are marked for review.")
     parts.append(f"{_n(t['excluded_from_totals'], 'line')} {'is' if t['excluded_from_totals'] == 1 else 'are'} "
                  f"left out of the totals, and {_n(len(packet['review_queue']), 'line')} "
                  f"{'is' if len(packet['review_queue']) == 1 else 'are'} in the review queue for the adjuster. "
@@ -82,15 +89,15 @@ def _spawn(script, session_id, sweep_n):
     --reload) runs a selector event loop, where asyncio subprocesses raise NotImplementedError."""
     env = dict(os.environ, PYTHONUTF8="1", PYTHONIOENCODING="utf-8")   # titles print on Windows too
     return subprocess.Popen([sys.executable, "-u", str(script), session_id, "--sweep", str(sweep_n)],
-                            cwd=str(Path()), env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+                            cwd=str(BASE), env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
 
 
 async def run_after_sweep(session_id, sweep_n, notify, script=None):
     """Run run_pipeline.py for this sweep. notify(dict) sends progress to the page.
     Returns (summary text or None, packet or None)."""
-    script = script or next(iter(sorted(Path().glob("*/run_pipeline.py"))), None)
+    script = script or next(iter(sorted(BASE.glob("*/run_pipeline.py"))), None)
     if script is None:
-        print("[pipeline] run_pipeline.py not found under", Path())
+        print("[pipeline] run_pipeline.py not found under", BASE)
         await notify({"type": "pipeline", "state": "error", "detail": "run_pipeline.py not found"})
         return None, None
     t0 = time.time()
@@ -140,14 +147,22 @@ async def run_after_sweep(session_id, sweep_n, notify, script=None):
             await notify({"type": "pipeline", "state": "running", "stage": stage, "label": label,
                           "seconds": round(time.time() - t0), "quiet_s": 0, "stalled": False,
                           "last_line": last_line})
-    packet_path = Path() / "sessions" / session_id / "claim_packet.json"
-    if proc.returncode != 0 or not packet_path.exists():   # an old packet must not pass as new
+    packet_path = BASE / "sessions" / session_id / "claim_packet.json"
+    # run_pipeline.py always writes a packet, even when stages fail (it lists them inside);
+    # success is a packet from this run, so an older one never passes as new
+    fresh = packet_path.exists() and packet_path.stat().st_mtime >= t0 - 1
+    if not fresh:
         await notify({"type": "pipeline", "state": "error",
                       "detail": f"the pipeline stopped (exit {proc.returncode}); see the server log"})
         print(f"[pipeline] stopped with exit code {proc.returncode}; no new claim packet")
         return None, None
     packet = json.loads(packet_path.read_text(encoding="utf-8"))
-    summary = summary_text(packet)
+    try:
+        summary = summary_text(packet)
+    except Exception as e:                # an odd packet must not stop the read-back
+        print(f"[pipeline] summary failed: {e!r}")
+        summary = ("Your claim packet is ready, but I could not build the spoken summary from it. "
+                   "The full report is on your screen.")
     base = f"/sessions/{session_id}"
     await notify({"type": "packet_ready", "summary": summary, "seconds": round(time.time() - t0),
                   "report_url": f"{base}/claim_report.html", "packet_url": f"{base}/claim_packet.json",

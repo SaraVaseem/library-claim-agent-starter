@@ -15,24 +15,26 @@ Writes:
   sessions/<id>/spines.json      one record per book: text, lines, confidence, which frame
   sessions/<id>/spine_crops/     the crop that was read, turned the way it was read (evidence)
 """
-import argparse, importlib.util, json, statistics, time
+import argparse, importlib.util, json, os, statistics, time
 from pathlib import Path
 import cv2
 
+BASE = Path(__file__).resolve().parents[1]  # backend folder, wherever this is run from
+
 ap = argparse.ArgumentParser()
 ap.add_argument("session", nargs="?")
-ap.add_argument("--engine", choices=["easyocr", "gemini"], default="easyocr")
+ap.add_argument("--engine", choices=["easyocr", "gemini"], default=os.environ.get("OCR_ENGINE") or "easyocr")
 ap.add_argument("--views", type=int, default=2, help="sightings to try per book")
 ap.add_argument("--limit", type=int, help="only the first N books (quick tests)")
 ap.add_argument("--fresh", action="store_true", help="re-read every book instead of resuming")
 a = ap.parse_args()
 
-mod = next(iter(sorted(Path().glob("*/spine_ocr.py"))), Path("spine_ocr.py"))
+mod = next(iter(sorted(BASE.glob("*/spine_ocr.py"))), Path("spine_ocr.py"))
 spec = importlib.util.spec_from_file_location("spine_ocr", mod)
 so = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(so)
 
-root = Path() / "sessions"
+root = BASE / "sessions"
 sid = a.session or max(root.iterdir(), key=lambda p: p.stat().st_mtime).name
 sdir = root / sid
 count_path = sdir / "book_count.json"
@@ -44,6 +46,9 @@ if a.limit:
 
 PARTIAL = 0.55   # a box shorter than this x the frame's typical spine is only part of a book
 EDGE = 0.01      # a box this close (fraction of the frame) to any border is cut off
+# when Gemini is overloaded or out of quota: "easyocr" reads the rest locally (the sweep still
+# finishes), "pending" leaves them for a later re-run with the same command
+FALLBACK = os.environ.get("OCR_FALLBACK", "easyocr").strip().lower()
 
 engine = so.EasyOCREngine() if a.engine == "easyocr" else so.GeminiEngine()
 crops = sdir / "spine_crops"
@@ -53,10 +58,14 @@ images, t0 = {}, time.time()
 # Resume: keep books already attempted with this engine.
 done = {}
 prev = sdir / "spines.json"
-if prev.exists() and not a.fresh:
-    old = json.loads(prev.read_text())
+# only readings made after this book count: a new count renumbers the books
+if prev.exists() and not a.fresh and prev.stat().st_mtime >= count_path.stat().st_mtime:
+    try:
+        old = json.loads(prev.read_text())
+    except ValueError:
+        old = {}
     if old.get("engine") == engine.name:
-        done = {s["id"]: s for s in old["spines"] if s["status"] != "pending"}
+        done = {s["id"]: s for s in old.get("spines", []) if s.get("status") != "pending"}
 
 
 def image(f):
@@ -79,20 +88,20 @@ typical = {n: statistics.median(v) for n, v in typical.items()}
 def whole(s):
     if not s.get("sharp", True):   # BoT-SORT keeps blurry sightings; OCR never reads them
         return False
+    img = image(s["file"])
+    if img is None:
+        return False
+    h, w = img.shape[:2]
+    x1, y1, x2, y2 = s["box"]
+    if x1 <= EDGE * w or y1 <= EDGE * h or x2 >= (1 - EDGE) * w or y2 >= (1 - EDGE) * h:
+        return False
+    return length(s["box"]) >= PARTIAL * typical[s["n"]]
 
 
 def area(s):
     x1, y1, x2, y2 = s["box"]
     return (x2 - x1) * (y2 - y1)
 
-def sharpness(s):
-    img = image(s["file"])
-    x1, y1, x2, y2 = map(int, s["box"])
-    crop = img[y1:y2, x1:x2]
-    if crop.size == 0:
-        return 0
-    gray = cv2.cvtColor(crop, cv2.COLOR_BGR2GRAY)
-    return cv2.Laplacian(gray, cv2.CV_64F).var()
 
 def record(b, best=None, view=None, crop_img=None, tried=0, status=None, reason=None):
     rec = {"id": b["id"], "status": status or "unreadable", "text": "", "lines": [],
@@ -115,47 +124,75 @@ out, todo = dict(done), []
 for b in books:
     if b["id"] in done:
         continue
-    views = sorted(
-        (s for s in b["sightings"] if image(s["file"]) is not None),
-    key=lambda s: (
-        -sharpness(s),
-        -s["conf"],
-        -area(s),
-)
-    )
-
+    views = sorted((s for s in b["sightings"] if whole(s)), key=lambda s: -s["conf"] * area(s))
     if not views:
         out[b["id"]] = record(b, reason="only seen cut off by the frame, partly detected or blurry")
     else:
         todo.append((b, views[:a.views]))
 
-stopped = None
-if a.engine == "easyocr":
-    for b, views in todo:
+def save_partial():
+    """Write what is read so far: a run stopped by the time limit keeps its readings, and the
+    next run resumes after them."""
+    rows = [out[k] for k in sorted(out)]
+    prev.write_text(json.dumps({"session": sid, "engine": engine.name, "partial": True,
+                                "books": len(rows), "read": sum(r["status"] == "read" for r in rows),
+                                "spines": rows}, indent=2))
+
+
+def read_easyocr(items, eng):
+    """EasyOCR on the CPU or GPU: each book's best views, three rotations each."""
+    t1 = time.time()
+    print(f"reading {len(items)} books with EasyOCR, up to {a.views} views x 3 rotations each "
+          f"(stops early on a clear reading)",
+          flush=True)
+    for k, (b, views) in enumerate(items, 1):
+        if k == 1 or k % 5 == 0:            # progress, so a slow CPU run never looks stuck
+            el = time.time() - t1
+            eta = el / max(1, k - 1) * (len(items) - k + 1) if k > 1 else 0
+            print(f"  ... book {k}/{len(items)}, {el:.0f}s so far"
+                  + (f", about {eta / 60:.0f} min left" if k > 1 else ""), flush=True)
         best = None
         for v in views:
             c = so.crop_views(image(v["file"]), v["box"])
             if not c:
                 continue
-            r = engine.read(c)
+            r = eng.read(c)
             if best is None or r["score"] > best[0]["score"]:
                 best = (r, v, c[r["rotation"]])
+            if so.good(best[0]):
+                break                       # read clearly from this view: skip the next one
         out[b["id"]] = record(b, *best, tried=len(views)) if best else record(b, tried=len(views))
+        out[b["id"]]["engine"] = eng.name
+        if k % 10 == 0:
+            save_partial()
+
+
+stopped = None
+if a.engine == "easyocr":
+    read_easyocr(todo, engine)
 else:
     for k in range(0, len(todo), engine.batch_size):
         chunk = todo[k:k + engine.batch_size]
         crops_ = [so.crop_views(image(views[0]["file"]), views[0]["box"]) for _, views in chunk]
         try:
             results = engine.read_batch(crops_)
-        except so.QuotaExhausted as e:
+        except (so.QuotaExhausted, so.GeminiUnavailable) as e:
             stopped = str(e)
-            for b, _ in todo[k:]:
-                out[b["id"]] = record(b, status="pending", reason="Gemini quota ran out")
+            rest = todo[k:]
+            if FALLBACK == "easyocr":
+                # finish the sweep anyway: the remaining books are read locally
+                print(f"Gemini unavailable ({stopped[:120]}); reading the other {len(rest)} books "
+                      f"with EasyOCR instead", flush=True)
+                read_easyocr(rest, so.EasyOCREngine())
+            else:
+                for b, _ in rest:
+                    out[b["id"]] = record(b, status="pending", reason="Gemini unavailable or quota ran out")
             break
         for (b, views), c, r in zip(chunk, crops_, results):
             out[b["id"]] = record(b, r, views[0], c[r["rotation"]], tried=1)
         print(f"  ... {min(k + engine.batch_size, len(todo))}/{len(todo)} books, "
-              f"{engine.requests} requests")
+              f"{engine.requests} requests", flush=True)
+        save_partial()
 
 out = [out[k] for k in sorted(out)]
 secs = time.time() - t0

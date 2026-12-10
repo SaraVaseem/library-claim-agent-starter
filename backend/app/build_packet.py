@@ -13,8 +13,13 @@ Exits with status 1 if the evidence check finds problems (the files are still wr
 import argparse, importlib.util, json, sys
 from pathlib import Path
 
+BASE = Path(__file__).resolve().parents[1]  # backend folder, wherever this is run from
+
+
 def load(name):
-    p = next(iter(sorted(Path().glob(f"*/{name}.py"))), Path(f"{name}.py"))
+    p = next(iter(sorted(BASE.glob(f"*/{name}.py"))), None)
+    if p is None:
+        raise SystemExit(f"missing backend/app/{name}.py: copy that file into the app folder")
     sys.path.insert(0, str(p.parent))
     spec = importlib.util.spec_from_file_location(name, p)
     m = importlib.util.module_from_spec(spec)
@@ -29,12 +34,18 @@ def main():
     a = ap.parse_args()
 
     pk = load("packet")
-    sdir = Path() / "sessions" / a.session
+    sdir = BASE / "sessions" / a.session
     packet = pk.build(sdir, a.sweep)
     check = pk.validate(packet, sdir)
     packet["validation"] = {"valid": not check["errors"], **check}
     (sdir / "claim_packet.json").write_text(json.dumps(packet, indent=2), encoding="utf-8")
-    (sdir / "claim_report.html").write_text(pk.render_html(packet, sdir, check), encoding="utf-8")
+    try:                                  # the JSON is the deliverable: a report error must not lose it
+        html = pk.render_html(packet, sdir, check)
+    except Exception as e:
+        print(f"  WARNING: the HTML report failed ({e!r}); claim_packet.json is complete")
+        html = (f"<!doctype html><meta charset='utf-8'><h1>Claim report unavailable</h1>"
+                f"<p>The report could not be drawn ({e!r}). claim_packet.json holds every line.</p>")
+    (sdir / "claim_report.html").write_text(html, encoding="utf-8")
 
     t, cur = packet["totals"], packet["totals"]["currency"]
     print(f"books {t['book_count']} ({t['books_identified']} identified, of which "
@@ -47,8 +58,6 @@ def main():
     if r.get("floor_area_m2") is not None:
         print(f"room: floor {r['floor_area_m2']} m2, walls {r['wall_area_m2']} m2, height {r['height_m']} m, "
               f"confidence {r['confidence']}")
-        r = packet["room"]
-        print(f"room: floor {r['floor_area_m2']} m2, walls {r['wall_area_m2']} m2, ceiling {r['ceiling_height_m']} m")
     print(f"{len(packet['exclusions'])} exclusions, {len(packet['review_queue'])} lines to review")
     if packet["seconds_after_sweep"] is not None:
         print(f"generated {packet['seconds_after_sweep']} s after the sweep ended (target {pk.DEADLINE_S} s)")
