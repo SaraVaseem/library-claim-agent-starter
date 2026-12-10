@@ -1,7 +1,7 @@
 import json, sys
 from pathlib import Path
 
-root = Path("sessions")
+root = Path(__file__).resolve().parents[1] / "sessions"
 sid = sys.argv[1] if len(sys.argv) > 1 else max(root.iterdir(), key=lambda p: p.stat().st_mtime).name
 ev = [json.loads(l) for l in (root / sid / "events.jsonl").read_text().splitlines() if l.strip()]
 

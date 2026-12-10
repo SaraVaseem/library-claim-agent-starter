@@ -4,8 +4,10 @@ from google import genai
 
 load_dotenv()
 MODEL = os.environ["GEMINI_LIVE_MODEL"]
-client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-
+client = genai.Client(
+    api_key=os.environ["GEMINI_API_KEY"],
+    http_options={"api_version": "v1beta"}
+)
 
 async def main():
     pcm = bytearray()
