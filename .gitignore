@@ -1,3 +1,71 @@
-sessions/
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets/
+
+# Python
 __pycache__/
+*.py[cod]
+.venv/
+venv/
+cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node
 node_modules/
+dist/
+.next/
+.turbo/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Application data
+ground_truth/sessions/
+ground_truth/frames/
+ground_truth/vis/
+backend/sessions/
+data/
+uploads/
+temp/
+tmp/
+logs/
+backend/mobileclip2_b
+backend/yolo26x-seg.pt
+backend/yolo26x.pt
+backend/yoloe-26x-seg.pt
+
+
+
+# Machine learning models
+*.pt
+*.pth
+*.onnx
+*.engine
+backend/mobileclip2_b.ts
+
+# Generated data
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Python build artifacts
+build/
+*.egg-info/
